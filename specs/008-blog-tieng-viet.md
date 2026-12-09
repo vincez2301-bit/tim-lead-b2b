@@ -14,16 +14,14 @@
 3. Việt không phải làm gì thêm. Muốn sửa một bài thì sửa tệp chữ của bài đó (hoặc nhờ Claude).
 
 ## Cách làm cho nhanh và nhẹ
-- **Lấy nội dung:** xin đội blog Epidemic Sound một bản xuất nội dung (Ghost → Settings → Export, một tệp JSON). Đây là cách nhanh và sạch nhất. Không tự lấy dữ liệu từ API của blog khi chưa được cấp.
-- **Dịch:** script gọi Claude API, có bảng thuật ngữ cố định (claim, safelist, Content ID, stems…). Chạy thử 5 bài để đo chi phí thật, báo Việt trước khi chạy hết.
+- **Chọn bài:** Việt và Claude tự chọn lọc theo từng đợt; không dịch hết 618 bài. Bỏ bài xếp hạng theo số liệu và bài so sánh với bên khác.
+- **Lấy nội dung:** đọc trang bài công khai trên blog (như trình duyệt), chuyển sang Markdown sạch bằng script trong scratchpad (không nằm trong repo). Không dùng API của blog.
+- **Dịch:** Claude dịch ngay trong phiên (agent phụ), theo bảng thuật ngữ cố định. Không cần API key, không tốn tiền API; chỉ tốn hạn mức sử dụng của phiên Claude.
 - **Website nhẹ:**
-  - Mỗi bài là một tệp chữ Markdown, chỉ có chữ. Cả 618 bài khoảng 5 MB.
-  - Ảnh không chép vào repo; dùng thẳng ảnh trên máy chủ ảnh của blog Epidemic Sound, tải chậm (lazy) khi cuộn tới.
-  - Video YouTube chỉ tải khi bấm (như Showreel).
-  - Trang tĩnh, không thêm JavaScript cho blog.
-- **GitHub nhẹ:**
-  - Thư mục `site/` không kích hoạt GitHub Actions (CI chỉ chạy cho `web/`, `supabase/` trên `main`).
-  - Gom mỗi đợt dịch vào một commit, đẩy một lần.
+  - Mỗi bài là một tệp Markdown trong `site/src/content/blog/`, chỉ có chữ (khoảng 10 KB/bài).
+  - Ảnh không chép vào repo; dùng thẳng ảnh trên `storage.ghost.io` (máy chủ ảnh của blog Epidemic Sound), có sẵn kích thước để không xô lệch, tải khi cuộn tới.
+  - Video YouTube thành link. Trang tĩnh, không thêm JavaScript cho blog.
+- **GitHub nhẹ:** thư mục `site/` không chạy GitHub Actions; mỗi đợt dịch một commit.
 
 ## Tiêu chí nghiệm thu
 - [ ] Trang Blog có danh sách bài, phân trang, lọc theo chủ đề.
@@ -40,16 +38,17 @@
 
 ## Ảnh hưởng & chi phí
 - **Dữ liệu:** không có dữ liệu cá nhân.
-- **Tiền:** phí Claude API theo số chữ dịch; đo bằng 5 bài thử rồi báo con số trước khi dịch hết. Vercel gói miễn phí vẫn đủ (trang tĩnh).
+- **Tiền:** không tốn thêm (dịch trong phiên Claude, không dùng API). Vercel gói miễn phí vẫn đủ (trang tĩnh).
 - **Triển khai:** chỉ nhánh `website-es-vn`, không đụng Bigfish hay `main`.
 
-## Câu hỏi còn mở
-- Epidemic Sound đã đồng ý cho dịch và đăng lại blog trên trang này chưa? Xin được bản xuất JSON từ đội blog không?
-- Dịch bằng Claude API (cần một API key, nhập qua form bảo mật, không dán vào chat) được không?
-- Thứ tự: đợt 1 các chủ đề gần khách doanh nghiệp (bản quyền, nhạc bản quyền và cấp phép, doanh nghiệp, kiếm tiền, marketing, YouTube), đợt 2 phần còn lại?
-- Bài xếp hạng theo số liệu (vd. "kênh nhiều người theo dõi nhất") lỗi thời nhanh: vẫn dịch, hay bỏ qua?
+## Đã chốt (Việt trả lời 09/12/2026)
+- Epidemic Sound đồng ý cho dịch và đăng lại; không có API hay bản xuất cho nội dung blog. Tự chọn lọc và đăng bài.
+- Không dùng API key (key hiện có chỉ dành cho app). Dịch trong phiên Claude.
+- Đợt 1: chủ đề gần khách doanh nghiệp (bản quyền, cấp phép, doanh nghiệp, kiếm tiền, marketing, YouTube).
+- Bỏ qua bài xếp hạng theo số liệu.
+- Không nêu tên thư viện nhạc / dịch vụ cạnh tranh trong bản dịch.
 
 ## Kế hoạch (Claude điền sau khi duyệt)
-- **Tệp sửa:** …
-- **Thứ tự làm:** …
-- **Kiểm tra:** …
+- **Tệp sửa:** `site/src/content.config.ts`, `site/src/data/blog.ts`, `site/src/pages/blog/` (danh sách, chủ đề, bài), `site/src/components/` (PostCard, TopicNav, BlogList), menu, `llms.txt`, CSP ảnh trong `site/vercel.json`.
+- **Thứ tự làm:** khung trang + 2 bài dịch thử → Việt duyệt chất lượng và danh sách đợt 1 → dịch phần còn lại theo đợt.
+- **Kiểm tra:** build, không tràn ngang, không lỗi CSP ảnh, Lighthouse trang bài, grep tên đối thủ trong bản dịch.

@@ -15,6 +15,7 @@ export const GET: APIRoute = ({ site }) => {
     "## Trang",
     `- [Doanh nghiệp](${u("/doanh-nghiep/")}): giải pháp cho thương hiệu, agency, đài truyền hình và OTT; chi phí tuỳ lượng nội dung sản xuất, liên hệ để được tư vấn.`,
     `- [Bảng giá](${u("/bang-gia/")}): giá các gói Creator, Pro, Pro Plus, Business, Business Plus, Enterprise theo epidemicsound.com.`,
+    `- [Blog](${u("/blog/")}): bài viết về nhạc bản quyền, cấp phép, YouTube, dịch từ blog Epidemic Sound.`,
     `- [Nhà sáng tạo](${u("/nha-sang-tao/")}): đăng ký trên epidemicsound.com.`,
     `- [Câu hỏi thường gặp](${u("/cau-hoi-thuong-gap/")}): bản quyền, claim.`,
     `- [Liên hệ](${u("/lien-he/")}): nhận tư vấn hoặc gửi link video để thử nhạc miễn phí.`,

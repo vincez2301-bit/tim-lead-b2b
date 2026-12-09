@@ -1,0 +1,46 @@
+---
+import { TOPICS, type Topic } from "../data/blog";
+
+interface Props {
+  counts: Partial<Record<Topic, number>>;
+  current?: Topic;
+}
+const { counts, current } = Astro.props;
+const shown = (Object.keys(TOPICS) as Topic[]).filter((t) => counts[t]);
+---
+
+<nav class="topics" aria-label="Chủ đề">
+  <a class="chip" href="/blog/" aria-current={!current ? "page" : undefined}>Tất cả</a>
+  {
+    shown.map((t) => (
+      <a class="chip" href={`/blog/chu-de/${t}/`} aria-current={current === t ? "page" : undefined}>
+        {TOPICS[t]}
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+  }
+  .chip {
+    border: 1px solid var(--fg);
+    border-radius: 999px;
+    padding: 10px 18px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    color: var(--fg);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .chip:hover,
+  .chip[aria-current="page"] {
+    background: var(--fg);
+    color: var(--bg);
+  }
+</style>

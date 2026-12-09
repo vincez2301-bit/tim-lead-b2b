@@ -1,0 +1,148 @@
+---
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Cta from "../../components/Cta.astro";
+import { TOPICS, fmtDateVi, readingMinutes } from "../../data/blog";
+import { ES_ORG, ldJson } from "../../lib/jsonld";
+
+export async function getStaticPaths() {
+  return (await getCollection("blog")).map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props as { post: CollectionEntry<"blog"> };
+const d = post.data;
+const { Content } = await render(post);
+const minutes = readingMinutes(post.body);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: d.title,
+  description: d.description,
+  inLanguage: "vi",
+  url,
+  ...(d.cover ? { image: d.cover } : {}),
+  datePublished: d.date.toISOString().slice(0, 10),
+  ...(d.updated ? { dateModified: d.updated.toISOString().slice(0, 10) } : {}),
+  author: ES_ORG,
+  publisher: ES_ORG,
+  translationOfWork: { "@type": "BlogPosting", url: d.source, inLanguage: "en" },
+};
+---
+
+<Base title={d.title} description={d.description} image={d.cover} ogType="article">
+  <script is:inline slot="head" type="application/ld+json" set:html={ldJson(ld)} />
+  <article>
+    <header class="wrap post-head">
+      <p class="crumbs small">
+        <a href="/blog/">Blog</a> / <a href={`/blog/chu-de/${d.topic}/`}>{TOPICS[d.topic]}</a>
+      </p>
+      <h1>{d.title}</h1>
+      <p class="lead">{d.description}</p>
+      <p class="meta small muted">
+        Cập nhật {fmtDateVi(d.updated ?? d.date)} · {minutes} phút đọc · Dịch từ{" "}
+        <a href={d.source} rel="noopener" hreflang="en">bài gốc của Epidemic Sound</a>
+      </p>
+    </header>
+    {
+      d.cover && (
+        <div class="wrap cover">
+          <img src={d.cover} alt="" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </div>
+      )
+    }
+    <div class="wrap">
+      <div class="prose">
+        <Content />
+      </div>
+    </div>
+  </article>
+
+  <Cta title="Cần nhạc bản quyền cho video?" text="Để lại thông tin, đội ngũ tại Việt Nam tư vấn gói phù hợp." />
+</Base>
+
+<style>
+  .post-head {
+    max-width: calc(760px + 2 * var(--gutter));
+    padding-block: 48px 32px;
+  }
+  .crumbs {
+    margin: 0 0 16px;
+  }
+  .crumbs a {
+    color: inherit;
+  }
+  .post-head h1 {
+    font-size: clamp(2rem, 2.4vw + 1.2rem, 3.2rem);
+  }
+  .meta a {
+    color: inherit;
+  }
+  .cover {
+    max-width: calc(1000px + 2 * var(--gutter));
+  }
+  .cover img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--ui-radius);
+    background: var(--surface);
+  }
+  .prose {
+    max-width: 760px;
+    margin: 40px auto 80px;
+    font-size: 1.08rem;
+    line-height: 1.7;
+  }
+  .prose :global(h2) {
+    font-size: clamp(1.5rem, 1vw + 1.1rem, 2rem);
+    margin: 2.2em 0 0.6em;
+  }
+  .prose :global(h3) {
+    margin: 1.8em 0 0.5em;
+  }
+  .prose :global(p),
+  .prose :global(ul),
+  .prose :global(ol) {
+    margin: 0 0 1.1em;
+  }
+  .prose :global(li) {
+    margin-bottom: 0.4em;
+  }
+  .prose :global(a) {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prose :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--ui-radius);
+    margin: 2em 0 0.6em;
+    background: var(--surface);
+  }
+  .prose :global(blockquote) {
+    margin: 0 0 1.4em;
+    padding: 18px 22px;
+    background: var(--surface);
+    border-left: 4px solid var(--c-yellow);
+    border-radius: var(--ui-radius);
+  }
+  .prose :global(blockquote p:last-child) {
+    margin-bottom: 0;
+  }
+  .prose :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    display: block;
+    overflow-x: auto;
+    margin-bottom: 1.4em;
+  }
+  .prose :global(th),
+  .prose :global(td) {
+    border-bottom: 1px solid var(--line);
+    padding: 8px 10px;
+    text-align: left;
+  }
+</style>

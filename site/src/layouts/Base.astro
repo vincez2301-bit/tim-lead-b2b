@@ -10,11 +10,15 @@ interface Props {
   description?: string;
   /** Ẩn khỏi máy tìm kiếm (trang lỗi). */
   noindex?: boolean;
+  /** Ảnh chia sẻ riêng (URL tuyệt đối), vd. ảnh bìa bài blog. */
+  image?: string;
+  /** "article" cho bài blog. */
+  ogType?: "website" | "article";
 }
-const { title, description = SITE.description, noindex = false } = Astro.props;
+const { title, description = SITE.description, noindex = false, image, ogType = "website" } = Astro.props;
 const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL("/og.png", Astro.site);
+const ogImage = image ? new URL(image) : new URL("/og.png", Astro.site);
 ---
 
 <!doctype html>
@@ -29,15 +33,15 @@ const ogImage = new URL("/og.png", Astro.site);
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#fbfbf9" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:locale" content="vi_VN" />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    {!image && <meta property="og:image:width" content="1200" />}
+    {!image && <meta property="og:image:height" content="630" />}
     <meta name="twitter:card" content="summary_large_image" />
     <slot name="head" />
   </head>
