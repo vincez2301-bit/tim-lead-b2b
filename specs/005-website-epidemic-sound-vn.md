@@ -115,3 +115,8 @@
 - Không nêu tên gói nào trên web; chữ "báo giá" đổi thành "tư vấn" (form, trang liên hệ, chính sách bảo mật, `/llms.txt`).
 - [x] Không còn tên gói, mức giá hay bảng so sánh gói; build đạt, 6/6 test form, không tràn ngang ở 375px, không lỗi trên trang.
 - Chi phí chỉ nói chung một câu: tuỳ vào lượng nội dung khách sản xuất (cuối trang Doanh nghiệp, Câu hỏi thường gặp, `/llms.txt`). Chi tiết bàn khi tư vấn.
+
+## Đợt 6 (09/12/2026, Việt: thêm đồ hoạ chuyển động)
+- Sóng nhạc ở đầu trang (trang chủ, Doanh nghiệp, Nhà sáng tạo); dải chữ chạy nơi dùng nhạc (trang chủ nền tối, Doanh nghiệp nền vàng); nội dung hiện dần khi cuộn; số liệu đếm lên.
+- Tắt hết khi người xem bật "giảm chuyển động"; không có JavaScript thì trang hiện tĩnh như cũ.
+- [x] Lighthouse điện thoại: trang chủ 97, Doanh nghiệp 96, các mục khác 100, CLS 0; không tràn ngang, không lỗi trên trang.

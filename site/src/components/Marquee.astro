@@ -1,0 +1,76 @@
+---
+// Dải chữ chạy ngang. Bản thứ hai chỉ để nối vòng, ẩn với trình đọc màn hình.
+interface Props {
+  items: string[];
+  label: string;
+  /** Nền vàng khi khối kế tiếp đã là nền tối. */
+  tone?: "dark" | "yellow";
+}
+const { items, label, tone = "dark" } = Astro.props;
+---
+
+<div class:list={["marquee", tone]} role="region" aria-label={label}>
+  <div class="track">
+    <ul>{items.map((t) => <li>{t}</li>)}</ul>
+    <ul aria-hidden="true">{items.map((t) => <li>{t}</li>)}</ul>
+  </div>
+</div>
+
+<style>
+  .marquee {
+    overflow: hidden;
+    background: var(--fg);
+    color: var(--bg);
+    padding-block: 18px;
+  }
+  .track {
+    display: flex;
+    width: max-content;
+    animation: run 32s linear infinite;
+  }
+  .marquee.yellow {
+    background: var(--c-yellow);
+    color: var(--fg);
+  }
+  .yellow li::after,
+  .yellow li:nth-child(3n + 2)::after,
+  .yellow li:nth-child(3n)::after {
+    background: var(--fg);
+  }
+  .marquee:hover .track {
+    animation-play-state: paused;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+  li {
+    font-size: clamp(1.4rem, 1.6vw + 0.8rem, 2.2rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    padding-right: 1.1em;
+  }
+  li::after {
+    content: "";
+    display: inline-block;
+    width: 0.42em;
+    height: 0.42em;
+    margin-left: 1.1em;
+    border-radius: 50%;
+    background: var(--c-yellow);
+    vertical-align: middle;
+  }
+  li:nth-child(3n + 2)::after { background: var(--c-blue); }
+  li:nth-child(3n)::after { background: var(--c-pink); }
+  @keyframes run {
+    to { transform: translateX(-50%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .track { animation: none; width: auto; }
+    ul { flex-wrap: wrap; row-gap: 8px; padding-inline: 16px; }
+    ul[aria-hidden] { display: none; }
+  }
+</style>

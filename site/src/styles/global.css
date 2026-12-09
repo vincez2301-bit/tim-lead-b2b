@@ -339,6 +339,23 @@ a:hover .media img {
   }
 }
 
+/* Hiện dần khi cuộn (scripts/motion.ts chỉ thêm .motion khi người xem không tắt chuyển động) */
+.motion .rv {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms);
+}
+.motion .rv.in {
+  opacity: 1;
+  transform: none;
+}
+.stats dd,
+.metric {
+  font-variant-numeric: tabular-nums;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

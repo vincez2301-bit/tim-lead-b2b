@@ -2,6 +2,8 @@
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
+import Equalizer from "../components/Equalizer.astro";
+import Marquee from "../components/Marquee.astro";
 import Showreel from "../components/Showreel.astro";
 import Proof from "../components/Proof.astro";
 import { SITE } from "../data/site";
@@ -54,6 +56,7 @@ const support = [
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
+        <Equalizer />
         <span class="kicker">Cho doanh nghiệp</span>
         <h1>Một giấy phép cho mọi kênh phát hành</h1>
         <p class="lead">Mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
@@ -73,6 +76,12 @@ const support = [
       </div>
     </div>
   </section>
+
+  <Marquee
+    label="Nơi phát hành"
+    tone="yellow"
+    items={["Mạng xã hội", "Quảng cáo", "Phát sóng", "OTT", "Sự kiện", "Nội dung KOL", "Podcast"]}
+  />
 
   <Showreel frames="business" title="Showreel 2026" text="Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung thương hiệu trên toàn cầu." />
 

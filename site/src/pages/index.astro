@@ -6,6 +6,8 @@ import Results from "../components/Results.astro";
 import Positioning from "../components/Positioning.astro";
 import ToolsGraphic from "../components/ToolsGraphic.astro";
 import Cta from "../components/Cta.astro";
+import Equalizer from "../components/Equalizer.astro";
+import Marquee from "../components/Marquee.astro";
 import { SITE, STATS } from "../data/site";
 import heroImg from "../assets/img/tv-head-green.jpg";
 import businessImg from "../assets/img/clapperboard-orange.jpg";
@@ -35,6 +37,7 @@ const ld = {
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
+        <Equalizer />
         <h1>Nhạc bản quyền cho mọi video</h1>
         <p class="lead">
           Giấy phép trực tiếp từ Epidemic Sound. Không trả thêm tiền tác quyền.
@@ -56,6 +59,11 @@ const ld = {
       </div>
     </div>
   </section>
+
+  <Marquee
+    label="Nơi dùng nhạc"
+    items={["YouTube", "TikTok", "Facebook", "Instagram", "Podcast", "Quảng cáo", "Truyền hình", "OTT", "Sự kiện"]}
+  />
 
   <section class="stats-band" aria-label="Số liệu">
     <div class="wrap">
