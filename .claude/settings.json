@@ -1,4 +1,6 @@
 {
+  "model": "sonnet",
+  "advisorModel": "opus",
   "permissions": {
     "deny": [
       "mcp__Canva",

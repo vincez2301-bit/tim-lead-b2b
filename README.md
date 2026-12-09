@@ -45,7 +45,6 @@ Dùng chung cho cả nhóm (ai cũng xem và cập nhật được deal của nh
 │     ├─ _tests/               # deno test
 │     └─ estimate | discover | find_website | profile | enrich_youtube | enrich_contact | score | cohort_query | export
 ├─ web/                        # React + Vite + TypeScript (xem web/README.md)
-├─ site/                       # website Epidemic Sound Việt Nam, Astro tĩnh + form liên hệ (xem site/README.md)
 ├─ tests/sql/                  # test SQL: RLS, trigger, chấm điểm, cohort, hạn mức
 ├─ scripts/test-db.sh          # chạy migration + test SQL trên Postgres thường
 └─ .github/workflows/          # CI tách theo phần (functions, database, web), chỉ chạy khi phần đó đổi
