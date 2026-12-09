@@ -7,7 +7,7 @@ interface Props {
   title: string;
   text?: string;
   videos: Video[];
-  more?: { href: string; label: string };
+  more?: { href: string; label: string }[];
   surface?: boolean;
 }
 const { id, title, text, videos, more, surface } = Astro.props;
@@ -20,7 +20,11 @@ const { id, title, text, videos, more, surface } = Astro.props;
         <h2 id={id}>{title}</h2>
         {text && <p class="lead">{text}</p>}
       </div>
-      {more && <a class="link" href={more.href} rel={more.href.startsWith("http") ? "noopener" : undefined}>{more.label}</a>}
+      {more && (
+        <div class="vmore">
+          {more.map((m) => <a class="link" href={m.href} rel={m.href.startsWith("http") ? "noopener" : undefined}>{m.label}</a>)}
+        </div>
+      )}
     </div>
     <ul class="vgrid">{videos.map((v) => <VideoCard {...v} />)}</ul>
   </div>
@@ -36,6 +40,12 @@ const { id, title, text, videos, more, surface } = Astro.props;
   }
   .vhead h2 {
     margin: 0;
+  }
+  .vmore {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    flex-shrink: 0;
   }
   .vhead .lead {
     margin: 12px 0 0;

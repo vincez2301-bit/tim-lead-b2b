@@ -3,18 +3,18 @@ import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
 import Equalizer from "../components/Equalizer.astro";
 import VideoGrid from "../components/VideoGrid.astro";
-import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL } from "../data/videos";
+import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE_IT_IG_URL, MADE_IT_URL } from "../data/videos";
 ---
 
 <Base
   title="Video"
-  description="Video từ kênh YouTube của Epidemic Sound: tính năng AI mới (Studio, Adapt, trợ lý AI, Voices) và loạt phim Create it Anyway."
+  description="Video từ kênh YouTube của Epidemic Sound: tính năng AI mới (Studio, Adapt, trợ lý AI, Voices), loạt phim Create it Anyway và chiến dịch I Made It Anyway."
 >
   <section class="hero">
     <div class="wrap">
       <Equalizer />
       <h1>Video</h1>
-      <p class="lead">Tính năng AI mới và loạt phim Create it Anyway, từ kênh YouTube của Epidemic Sound.</p>
+      <p class="lead">Tính năng AI mới, loạt phim Create it Anyway và chiến dịch I Made It Anyway, từ kênh YouTube của Epidemic Sound.</p>
       <p class="note">Video tiếng Anh, có phụ đề. Phụ đề tự bật và ưu tiên tiếng Việt khi YouTube hỗ trợ.</p>
     </div>
   </section>
@@ -24,7 +24,7 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL } from "../dat
     title="Tính năng AI mới"
     text="Tải video lên là có bản nháp nhạc nền. Đổi tâm trạng, thể loại của bài nhạc, hỏi trợ lý để tìm nhạc, lồng tiếng bằng AI."
     videos={AI_VIDEOS}
-    more={{ href: CHANNEL_URL, label: "Kênh YouTube Epidemic Sound" }}
+    more={[{ href: CHANNEL_URL, label: "Kênh YouTube Epidemic Sound" }]}
   />
 
   <VideoGrid
@@ -32,8 +32,19 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL } from "../dat
     title="Create it Anyway"
     text="Loạt phim ngắn: nhà sáng tạo ở nhiều nước kể chuyện cầu toàn, gặp trở ngại, ngại xuất hiện, và cách họ vẫn tiếp tục làm."
     videos={CREATE_ANYWAY}
-    more={{ href: CREATE_ANYWAY_URL, label: "Xem cả loạt trên YouTube" }}
+    more={[{ href: CREATE_ANYWAY_URL, label: "Xem cả loạt trên YouTube" }]}
     surface
+  />
+
+  <VideoGrid
+    id="i-made-it-anyway"
+    title="I Made It Anyway"
+    text="Chiến dịch năm 2026: nhà sáng tạo nhìn lại một năm làm nghề và những tác phẩm họ vẫn làm ra."
+    videos={MADE_IT}
+    more={[
+      { href: MADE_IT_URL, label: "Xem trên YouTube" },
+      { href: MADE_IT_IG_URL, label: "#imadeitanyway trên Instagram" },
+    ]}
   />
 
   <Cta title="Muốn dùng nhạc Epidemic Sound cho video của bạn?" text="Để lại thông tin, đội ngũ tại Việt Nam tư vấn gói phù hợp." />

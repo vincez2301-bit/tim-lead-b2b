@@ -133,3 +133,4 @@
 - Video chỉ tải khi bấm (youtube-nocookie); ảnh bìa lấy từ YouTube (`i.ytimg.com`), không chép vào repo.
 - Đầu trang chủ: nền động bằng ảnh collage của Epidemic Sound trôi chậm (như ảnh GIF, nhưng nhẹ hơn và nét hơn), có nút "Tạm dừng"; tắt khi người xem bật "giảm chuyển động".
 - [x] Lighthouse điện thoại: trang chủ 97, Video 98; CLS 0; không tràn ngang; bấm video phát đúng chỗ.
+- Thêm mục "I Made It Anyway" (chiến dịch 2026) trên trang Video: 6 video từ danh sách phát YouTube chính thức, kèm link hashtag #imadeitanyway trên Instagram. Không nhúng bài Instagram (tải script của Instagram, chậm trang và theo dõi người xem; hashtag không có cách nhúng chính thức).
