@@ -40,7 +40,7 @@ Cách này hợp với một số đơn vị, nhưng thường phức tạp. Tr�
 
 Nghe qua thì royalty-free là cách thay thế tốt. Nhưng các công ty nhạc royalty-free không phải lúc nào cũng nắm toàn bộ quyền với nhạc trong kho, nên bạn vẫn có thể gặp rắc rối về bản quyền.
 
-Ví dụ là quyền biểu diễn công cộng, tức quyền cần có để phát nhạc hợp pháp ở nơi công cộng. Quyền này hiếm khi nằm trong giấy phép royalty-free. Thiếu nó, bạn có thể phải trả những khoản phí không lường trước, bị gỡ nội dung, bị [kiện](https://www.epidemicsound.com/blog/avoid-music-lawsuits/), hoặc bị tổ chức quản lý tập thể quyền tác giả yêu cầu trả tiền tác quyền.
+Ví dụ là quyền biểu diễn công cộng, tức quyền cần có để phát nhạc hợp pháp ở nơi công cộng. Quyền này hiếm khi nằm trong giấy phép royalty-free. Thiếu nó, bạn có thể phải trả những khoản phí không lường trước, bị gỡ nội dung, bị [kiện](/blog/tranh-bi-kien-vi-dung-nhac/), hoặc bị tổ chức quản lý tập thể quyền tác giả yêu cầu trả tiền tác quyền.
 
 ## Nhạc royalty-free có những loại nào?
 
@@ -63,7 +63,7 @@ Như đã nói, các công ty nhạc royalty-free thường không nắm toàn b
 
 Vì vậy, khách hàng có thể phải tự lo những quyền không có trong giấy phép, như quyền biểu diễn công cộng. Giấy phép royalty-free không mặc nhiên gồm quyền này, nên bạn vẫn có thể phải trả tiền tác quyền khi đăng nội dung có nhạc. Phần lớn khách hàng không biết điều này.
 
-[Giấy phép trực tiếp](https://www.epidemicsound.com/blog/direct-licensing-explained/) (direct license) gồm mọi quyền cần thiết, kể cả quyền biểu diễn công cộng. Bạn đăng nội dung trong phạm vi giấy phép mà không phải lo về bản quyền hay tiền tác quyền. Epidemic Sound sở hữu toàn bộ quyền với nhạc trong kho, nên người đăng ký được cấp phép trực tiếp.
+[Giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) gồm mọi quyền cần thiết, kể cả quyền biểu diễn công cộng. Bạn đăng nội dung trong phạm vi giấy phép mà không phải lo về bản quyền hay tiền tác quyền. Epidemic Sound sở hữu toàn bộ quyền với nhạc trong kho, nên người đăng ký được cấp phép trực tiếp.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2025/12/a-cat-sat-in-front-of-a-microphone--1-.webp" alt="Một chú mèo ngồi trước micro" width="1600" height="1000" loading="lazy" decoding="async" />
 

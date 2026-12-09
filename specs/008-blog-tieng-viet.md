@@ -24,12 +24,12 @@
 - **GitHub nhẹ:** thư mục `site/` không chạy GitHub Actions; mỗi đợt dịch một commit.
 
 ## Tiêu chí nghiệm thu
-- [ ] Trang Blog có danh sách bài, phân trang, lọc theo chủ đề.
-- [ ] Mỗi bài có link bài gốc và ghi rõ là bản dịch.
+- [x] Trang Blog có danh sách bài, phân trang (12 bài/trang), lọc theo chủ đề.
+- [x] Mỗi bài có link bài gốc và ghi rõ là bản dịch.
 - [ ] Thuật ngữ dịch thống nhất theo bảng thuật ngữ; Việt kiểm tra ngẫu nhiên 10 bài đạt.
-- [ ] Lighthouse điện thoại trang bài ≥ 95; không tràn ngang ở 375px.
-- [ ] Repo tăng dưới 10 MB cho toàn bộ blog.
-- [ ] Trên điện thoại đọc tốt.
+- [x] Lighthouse điện thoại trang bài ≥ 95; không tràn ngang ở 375px. (Bài dài nhất: 98; 14 bài không tràn.)
+- [x] Repo tăng dưới 10 MB cho toàn bộ blog. (14 bài: 236 KB.)
+- [x] Trên điện thoại đọc tốt.
 
 ## Không làm (lần này)
 - Tự động dịch bài mới hằng ngày (làm sau nếu cần, chạy theo lịch).
@@ -52,3 +52,10 @@
 - **Tệp sửa:** `site/src/content.config.ts`, `site/src/data/blog.ts`, `site/src/pages/blog/` (danh sách, chủ đề, bài), `site/src/components/` (PostCard, TopicNav, BlogList), menu, `llms.txt`, CSP ảnh trong `site/vercel.json`.
 - **Thứ tự làm:** khung trang + 2 bài dịch thử → Việt duyệt chất lượng và danh sách đợt 1 → dịch phần còn lại theo đợt.
 - **Kiểm tra:** build, không tràn ngang, không lỗi CSP ảnh, Lighthouse trang bài, grep tên đối thủ trong bản dịch.
+
+## Đợt 1 đã đăng (09/12/2026)
+- 12 bài: nhạc không bản quyền, 10 hiểu lầm khi cấp phép, tránh bị kiện, thương hiệu dùng nhạc trên mạng xã hội, rủi ro trên mạng xã hội, luật sư hướng dẫn thương hiệu, giấy phép trực tiếp, nhạc AI và các vụ kiện, thương hiệu có nên dùng nhạc AI, kiếm tiền trên YouTube 2026, DMCA, nhạc có bản quyền trên Instagram. Cộng 2 bài thử: 14 bài.
+- Tên dịch vụ/thư viện nhạc khác và công ty tạo nhạc AI được nói chung chung (ví dụ "nền tảng A, nền tảng B" trong bài vụ kiện).
+- Link giữa các bài đã dịch trỏ về bản tiếng Việt.
+- Còn: Việt đọc kiểm tra ngẫu nhiên.
+

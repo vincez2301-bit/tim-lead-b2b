@@ -12,11 +12,11 @@ cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/co
 
 ## Cấp phép nhạc cho YouTube là gì?
 
-[Cấp phép nhạc](https://www.epidemicsound.com/how-it-works/music-licensing/) cho [YouTube](https://www.epidemicsound.com/youtube/) là việc chủ sở hữu quyền cho phép bạn dùng nhạc của họ trong video YouTube. Đây là thoả thuận có giá trị pháp lý, giúp bạn đăng và [kiếm tiền từ video](https://www.epidemicsound.com/blog/youtube-monetization/) mà không lo bị khiếu nại bản quyền hay gặp rắc rối pháp lý.
+[Cấp phép nhạc](https://www.epidemicsound.com/how-it-works/music-licensing/) cho [YouTube](https://www.epidemicsound.com/youtube/) là việc chủ sở hữu quyền cho phép bạn dùng nhạc của họ trong video YouTube. Đây là thoả thuận có giá trị pháp lý, giúp bạn đăng và [kiếm tiền từ video](/blog/kiem-tien-tren-youtube-2026/) mà không lo bị khiếu nại bản quyền hay gặp rắc rối pháp lý.
 
 Thường bạn phải trả một khoản phí cho chủ sở hữu quyền. Đổi lại, bạn được dùng nhạc trong phạm vi giấy phép, ở đây là trên YouTube.
 
-Nếu không có giấy phép, hệ thống Content ID của YouTube có thể hạn chế, tắt tiếng hoặc tắt kiếm tiền video. Vì vậy nhiều nhà sáng tạo dùng thư viện nhạc miễn phí có sẵn trên YouTube. Thư viện này ít bài, nhưng là [nhạc không bản quyền](https://www.epidemicsound.com/blog/what-is-copyright-free-music/).
+Nếu không có giấy phép, hệ thống Content ID của YouTube có thể hạn chế, tắt tiếng hoặc tắt kiếm tiền video. Vì vậy nhiều nhà sáng tạo dùng thư viện nhạc miễn phí có sẵn trên YouTube. Thư viện này ít bài, nhưng là [nhạc không bản quyền](/blog/nhac-khong-ban-quyen-la-gi/).
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/person-picking-flowers.webp" alt="Một người chọn hoa ở quầy" width="1920" height="1280" loading="lazy" decoding="async" />
 
@@ -58,7 +58,7 @@ Nếu muốn mạnh tay hơn, chủ sở hữu quyền có thể gửi yêu cầ
 
 ## Bị gậy bản quyền trên YouTube thì sao?
 
-Bị gậy bản quyền nghĩa là chủ sở hữu quyền đã gửi yêu cầu gỡ video hợp lệ vì vi phạm bản quyền. Đây là chế tài theo luật bản quyền số của Mỹ ([DMCA](https://www.epidemicsound.com/blog/what-is-the-dmca/)), có thể ảnh hưởng nặng tới kênh.
+Bị gậy bản quyền nghĩa là chủ sở hữu quyền đã gửi yêu cầu gỡ video hợp lệ vì vi phạm bản quyền. Đây là chế tài theo luật bản quyền số của Mỹ ([DMCA](/blog/dmca-la-gi/)), có thể ảnh hưởng nặng tới kênh.
 
 YouTube áp dụng quy tắc ba gậy. Gậy đầu tiên nhẹ nhất: video bị gỡ, gậy nằm trên kênh 90 ngày, và bạn phải học khoá Copyright School của YouTube.
 
