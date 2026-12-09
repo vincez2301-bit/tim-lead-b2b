@@ -1,4 +1,4 @@
-// Website Epidemic Sound Việt Nam — trang tĩnh. Form liên hệ là hàm Vercel riêng ở api/contact.js.
+// Website Epidemic Sound Việt Nam: trang tĩnh, không có form; khách liên hệ qua email/Zalo.
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 

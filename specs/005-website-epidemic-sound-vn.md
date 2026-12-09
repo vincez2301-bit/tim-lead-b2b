@@ -35,7 +35,7 @@
 
 ## Tiêu chí nghiệm thu
 - [x] Đủ 6 trang tiếng Việt, đúng nhận diện Epidemic Sound (logo Việt gửi, chuyển sang SVG; nền sáng, ảnh collage của Epidemic Sound; font Geist).
-- [ ] Gửi form → email tới hộp thư của Việt trong vòng 1 phút, đủ các trường; khách thấy thông báo "Đã nhận". *(Đã thử ở chế độ không gửi; chờ cài Resend trên Vercel để thử thật.)*
+- [x] ~~Gửi form → email tới hộp thư của Việt.~~ Bỏ ở đợt 11: không dùng form, khách nhắn thẳng qua email/Zalo.
 - [x] Không gửi được form khi thiếu email hoặc chưa tick đồng ý.
 - [x] Có chặn spam cơ bản: ô bẫy cho bot và giới hạn số lần gửi.
 - [ ] Nút cho nhà sáng tạo mở đúng link đăng ký Việt cung cấp. *(Đang dùng trang giá chính thức; đổi bằng `PUBLIC_CREATOR_URL`.)*
@@ -147,3 +147,9 @@
   - "Nghệ sĩ sáng tác cho Epidemic Sound": 6 nghệ sĩ trên trang chính, cuộn ngang (vuốt trên điện thoại, nút trước/sau trên máy tính), kèm số lượt xem, lượt nghe Epidemic Sound công bố.
 - Ảnh bìa, ảnh nghệ sĩ lưu trong repo (khoảng 1,2 MB ảnh gốc, Astro nén khi build).
 - [x] Lighthouse điện thoại trang chủ 95, CLS 0; không tràn ngang ở 375/1280/1600 px; nút cuộn nghệ sĩ chạy đúng.
+
+## Đợt 11 (09/12/2026, Việt: không dùng Resend, khách nhắn thẳng)
+- Bỏ form liên hệ, hàm `api/contact.js`, trang `/lien-he/da-gui/` và test form. Không cần biến môi trường nào để deploy.
+- Trang Liên hệ: nút "Gửi email tư vấn" và "Gửi link video" (thử nhạc) mở ứng dụng email với tiêu đề, nội dung gợi ý, gửi tới `viet@epidemicsound.com.sg` (đổi được bằng `PUBLIC_CONTACT_EMAIL`); nút "Nhắn Zalo" khi có `PUBLIC_ZALO`.
+- Chính sách bảo mật viết lại: website không thu thập dữ liệu; chỉ nhận những gì khách tự gửi qua email/Zalo.
+- Vercel: project `epidemic-sound-vn` (tài khoản Vincez2301, nhánh `website-es-vn`, thư mục `site`).

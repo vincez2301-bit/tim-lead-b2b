@@ -8,7 +8,7 @@ export const SITE = {
   shortName: "Epidemic Sound",
   description:
     "Nhạc và hiệu ứng âm thanh bản quyền cho doanh nghiệp, đài truyền hình, agency và nhà sáng tạo tại Việt Nam. Một giấy phép, đã gồm mọi quyền.",
-  contactEmail: String(env.PUBLIC_CONTACT_EMAIL ?? ""),
+  contactEmail: String(env.PUBLIC_CONTACT_EMAIL || "viet@epidemicsound.com.sg"),
   zaloUrl: zaloDigits ? `https://zalo.me/${zaloDigits}` : "",
   creatorUrl: String(env.PUBLIC_CREATOR_URL || "https://www.epidemicsound.com/pricing/"),
   officialUrl: "https://www.epidemicsound.com/",
