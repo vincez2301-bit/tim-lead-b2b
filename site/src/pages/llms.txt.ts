@@ -13,7 +13,7 @@ export const GET: APIRoute = ({ site }) => {
     `Trang tiếng Việt giới thiệu Epidemic Sound cho khách hàng tại Việt Nam. Trang chính thức: ${SITE.officialUrl}`,
     "",
     "## Trang",
-    `- [Doanh nghiệp](${u("/doanh-nghiep/")}): giải pháp cho thương hiệu, agency, đài truyền hình và OTT; liên hệ để được tư vấn.`,
+    `- [Doanh nghiệp](${u("/doanh-nghiep/")}): giải pháp cho thương hiệu, agency, đài truyền hình và OTT; chi phí tuỳ lượng nội dung sản xuất, liên hệ để được tư vấn.`,
     `- [Nhà sáng tạo](${u("/nha-sang-tao/")}): đăng ký trên epidemicsound.com.`,
     `- [Câu hỏi thường gặp](${u("/cau-hoi-thuong-gap/")}): bản quyền, claim.`,
     `- [Liên hệ](${u("/lien-he/")}): nhận tư vấn hoặc gửi link video để thử nhạc miễn phí.`,

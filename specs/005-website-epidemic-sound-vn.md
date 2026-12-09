@@ -114,3 +114,4 @@
 - Bỏ mọi bảng gói và giá: khối "Báo giá riêng" (Doanh nghiệp), bảng so sánh gói cá nhân (Nhà sáng tạo), các câu hỏi về gói, giá, thanh toán, số kênh theo gói. Thay đợt 4.
 - Không nêu tên gói nào trên web; chữ "báo giá" đổi thành "tư vấn" (form, trang liên hệ, chính sách bảo mật, `/llms.txt`).
 - [x] Không còn tên gói, mức giá hay bảng so sánh gói; build đạt, 6/6 test form, không tràn ngang ở 375px, không lỗi trên trang.
+- Chi phí chỉ nói chung một câu: tuỳ vào lượng nội dung khách sản xuất (cuối trang Doanh nghiệp, Câu hỏi thường gặp, `/llms.txt`). Chi tiết bàn khi tư vấn.

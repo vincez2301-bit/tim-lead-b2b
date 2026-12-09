@@ -45,6 +45,10 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
     title: "Tư vấn",
     items: [
       {
+        q: "Chi phí cho doanh nghiệp tính thế nào?",
+        a: `<p>Tuỳ vào lượng nội dung bạn sản xuất và phát hành. <a href="/lien-he/">Gửi nhu cầu</a> để được tư vấn cụ thể.</p>`,
+      },
+      {
         q: "Doanh nghiệp, cơ quan nhà nước, trường học dùng thế nào?",
         a: `<p><a href="/lien-he/">Gửi nhu cầu</a>, đội ngũ Epidemic Sound tại Việt Nam liên hệ tư vấn.</p>`,
       },
@@ -71,6 +75,7 @@ const strip = (html: string) =>
     .replace(/<li>/g, "• ")
     .replace(/<[^>]+>/g, " ")
     .replace(/\s+/g, " ")
+    .replace(/ ([,.;:])/g, "$1")
     .trim();
 
 const jsonLd = {
