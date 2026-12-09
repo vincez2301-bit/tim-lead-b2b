@@ -68,7 +68,7 @@ Mục tiêu:
 - Nâng cấp giữa kỳ: khách mua thêm top-up. Đây là cách giảm rủi ro duy nhất đưa vào báo giá và email.
 - Thuật ngữ bán hàng không đưa ra cho khách.
 - Số báo giá: chung một số, đuôi A/B (Claude chọn, vì khách dễ nhắc lại). Mỗi cặp A/B làm bỏ qua một số thứ tự (báo giá sau cặp 0012 là 0014); không ảnh hưởng gì, chỉ là số không liền nhau.
-- Cả hai phương án lấy từ bảng giá riêng của Việt (gói Enterprise / Business Pro báo giá riêng). Website không đăng bảng giá hay bảng so sánh gói.
+- Cả hai phương án lấy từ bảng giá riêng của Việt (gói Business Plus và Enterprise, báo giá riêng). Website không đăng bảng giá hay bảng so sánh gói.
 
 ## Kế hoạch (Claude điền sau khi duyệt)
 - **Tệp sửa:**
