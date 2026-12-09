@@ -1,0 +1,130 @@
+---
+// Lưới danh sách nhạc theo chủ đề (như trang chủ epidemicsound.com). Bấm mở danh sách trên epidemicsound.com.
+import { Image } from "astro:assets";
+import { THEMES, MUSIC_URL } from "../data/music";
+---
+
+<section class="themes" aria-labelledby="chu-de">
+  <div class="wrap">
+    <h2 id="chu-de">Chọn nhạc theo chủ đề</h2>
+    <p class="lead">Mỗi chủ đề là một danh sách nhạc do Epidemic Sound tuyển chọn.</p>
+    <ul class="tgrid">
+      {
+        THEMES.map((t) => (
+          <li>
+            <a class="tcard" href={t.href} rel="noopener">
+              <span class="tcover">
+                <Image src={t.img} alt="" widths={[240, 400, 600]} sizes="(max-width: 760px) 45vw, 280px" loading="lazy" />
+              </span>
+              <span class="tname">{t.name}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="tmore">
+      <a class="pill" href={MUSIC_URL} rel="noopener">Xem toàn bộ kho nhạc</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .themes {
+    background: var(--fg);
+    color: var(--bg);
+    padding-block: 96px;
+  }
+  .themes h2 {
+    color: var(--bg);
+    margin: 0;
+  }
+  .themes .lead {
+    color: color-mix(in srgb, var(--bg) 72%, transparent);
+    margin: 12px 0 40px;
+  }
+  .tgrid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .tcard {
+    display: block;
+    overflow: hidden;
+    border-radius: var(--ui-radius);
+    background: #26272b;
+    color: var(--bg);
+    text-decoration: none;
+  }
+  .tcover {
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+  }
+  .tcover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .tname {
+    display: block;
+    padding: 14px 16px 16px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .tcard:hover img {
+    transform: scale(1.04);
+  }
+  .tcard:hover .tname {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .tcard:focus-visible {
+    outline: 2px solid var(--c-yellow);
+    outline-offset: 3px;
+  }
+  .tmore {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 32px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 22px;
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--fg);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .pill:hover {
+    background: var(--c-yellow);
+  }
+  .pill:focus-visible {
+    outline: 2px solid var(--c-yellow);
+    outline-offset: 3px;
+  }
+  @media (max-width: 760px) {
+    .themes {
+      padding-block: 64px;
+    }
+    .tgrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .tname {
+      padding: 10px 12px 12px;
+      font-size: 1rem;
+    }
+    .tmore {
+      justify-content: flex-start;
+    }
+  }
+</style>

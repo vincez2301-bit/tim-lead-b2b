@@ -2,7 +2,6 @@
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Cta from "./Cta.astro";
-import Equalizer from "./Equalizer.astro";
 import PostCard from "./PostCard.astro";
 import TopicNav from "./TopicNav.astro";
 import { PER_PAGE, TOPICS, type Topic } from "../data/blog";
@@ -31,7 +30,6 @@ const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang
 >
   <section class="hero">
     <div class="wrap">
-      <Equalizer />
       <h1>{topic ? TOPICS[topic] : "Blog"}</h1>
       <p class="lead">Nhạc bản quyền, cấp phép, YouTube và làm nội dung. Dịch từ blog Epidemic Sound.</p>
       <TopicNav counts={counts} current={topic} />

@@ -2,12 +2,13 @@
 import { Image, getImage } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Showreel from "../components/Showreel.astro";
+import Themes from "../components/Themes.astro";
+import Artists from "../components/Artists.astro";
 import Results from "../components/Results.astro";
 import Positioning from "../components/Positioning.astro";
 import VideoGrid from "../components/VideoGrid.astro";
 import { AI_VIDEOS } from "../data/videos";
 import Cta from "../components/Cta.astro";
-import Equalizer from "../components/Equalizer.astro";
 import Marquee from "../components/Marquee.astro";
 import Mosaic from "../components/Mosaic.astro";
 import { SITE, STATS } from "../data/site";
@@ -44,7 +45,6 @@ const ld = {
   <section class="hero" data-anim>
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <Equalizer />
         <h1>Nhạc bản quyền cho mọi video</h1>
         <p class="lead">
           Giấy phép trực tiếp từ Epidemic Sound. Không trả thêm tiền tác quyền.
@@ -117,6 +117,10 @@ const ld = {
       </div>
     </div>
   </section>
+
+  <Themes />
+
+  <Artists />
 
   <Showreel />
 

@@ -139,3 +139,11 @@
 - Đầu trang chủ: nền là đoạn 9 giây không chữ (phong cảnh, thành phố) cắt từ video chính thức "Bring your story to life with Epidemic Sound" do Việt gửi. Tắt tiếng, phát lặp; máy tính bản 720p (1,4 MB), điện thoại 540p (0,9 MB); chỉ tải sau khi trang tải xong; có nút "Tạm dừng"; không phát khi bật "giảm chuyển động" hoặc tiết kiệm dữ liệu, khi đó chỉ hiện ảnh tĩnh.
 - Nền ảnh trôi cũ chuyển xuống khối "Thử nhạc trên chính video của bạn" cuối trang chủ, có nút "Tạm dừng" riêng.
 - [x] Lighthouse điện thoại trang chủ 96 (4 lần chạy), CLS 0; không tràn ngang; nút tạm dừng dừng/phát đúng.
+
+## Đợt 10 (09/12/2026, Việt: bỏ hình cột nhạc, thêm playlist và nghệ sĩ như trang chính)
+- Bỏ hình cột nhạc nhiều màu ở đầu các trang (Việt: "rất AI").
+- Trang chủ thêm 2 mục theo bố cục epidemicsound.com:
+  - "Chọn nhạc theo chủ đề": 8 danh sách nhạc (quảng cáo, vlog, điện ảnh, du lịch, doanh nghiệp, thể dục, thể thao, thiên nhiên) với ảnh bìa của Epidemic Sound, bấm mở danh sách trên epidemicsound.com. Web không phát nhạc.
+  - "Nghệ sĩ sáng tác cho Epidemic Sound": 6 nghệ sĩ trên trang chính, cuộn ngang (vuốt trên điện thoại, nút trước/sau trên máy tính), kèm số lượt xem, lượt nghe Epidemic Sound công bố.
+- Ảnh bìa, ảnh nghệ sĩ lưu trong repo (khoảng 1,2 MB ảnh gốc, Astro nén khi build).
+- [x] Lighthouse điện thoại trang chủ 95, CLS 0; không tràn ngang ở 375/1280/1600 px; nút cuộn nghệ sĩ chạy đúng.

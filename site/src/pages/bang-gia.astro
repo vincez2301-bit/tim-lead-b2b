@@ -1,7 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
-import Equalizer from "../components/Equalizer.astro";
 import { BUSINESS, CREDITS, PERSONAL, PRICING_SOURCE, PRICING_UPDATED, type Plan } from "../data/pricing";
 
 const groups: { id: string; title: string; lead: string; plans: Plan[] }[] = [
@@ -17,7 +16,6 @@ const colors = ["yellow", "blue", "green"] as const;
 >
   <section class="hero">
     <div class="wrap">
-      <Equalizer />
       <h1>Bảng giá</h1>
       <p class="lead">Nhạc bản quyền cho video, không bị claim, không bị tắt tiếng. Gói nào cũng tải không giới hạn.</p>
       <nav class="jump" aria-label="Chọn nhóm gói">
