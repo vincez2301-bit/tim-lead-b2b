@@ -27,16 +27,16 @@ Mục tiêu:
    - Một khối thứ hai lấy dòng từ bảng giá cho phương án **Khởi đầu** (ít người dùng hoặc ít kênh hơn).
    - Tối đa 2 phương án.
 3. Nhập 1 dòng **Vì sao khuyên dùng** (tối đa 200 ký tự). Nếu deal đã có SPICED (spec 006), app điền sẵn từ ô Vấn đề và Ảnh hưởng để sửa.
-4. Chọn 1–2 **cam kết giảm rủi ro** từ danh sách admin nhập ở Cài đặt → Bảng giá. Chỉ chọn được trong danh sách; danh sách trống thì mục này ẩn.
+4. Bật **Kèm ghi chú mở rộng** (mặc định bật khi có phương án Khởi đầu). Nội dung do admin nhập một lần ở Cài đặt → Bảng giá; cách đã chốt là khách bắt đầu với phương án nhỏ, cần nâng cấp giữa kỳ thì mua thêm **top-up**, không phải ký lại. Cài đặt trống thì mục này ẩn.
 5. PDF và email báo giá theo thứ tự:
    - Phương án Khuyên dùng (có nhãn và dòng "vì sao").
    - Phương án Khởi đầu.
-   - Cam kết giảm rủi ro.
+   - Ghi chú mở rộng (tiêu đề cho khách: "Mở rộng khi cần").
 6. Khi khách đồng ý, nút **Khách chọn** hỏi khách chọn phương án nào. Phương án còn lại tự chuyển "từ chối"; ARR của deal lấy theo phương án được chọn.
 7. **Email bước 18 "Trả lời băn khoăn"** (bộ mẫu v9):
    - Ghi nhận băn khoăn của khách, lưỡng lự là bình thường.
    - Nhắc lại đúng một khuyến nghị, không đưa lựa chọn mới.
-   - Nêu cam kết giảm rủi ro.
+   - Nhắc rằng có thể bắt đầu nhỏ, cần thêm giữa kỳ thì mua top-up.
    - Kết thúc bằng một bước nhỏ, ví dụ "Anh/chị trả lời OK, em gửi hợp đồng phương án khuyên dùng".
    - Cách dùng như bộ v7/v8: bấm "Dùng bộ mới", bộ cũ được sao lưu.
 
@@ -44,8 +44,9 @@ Mục tiêu:
 - [ ] Báo giá một phương án giữ nguyên như cũ (PDF, email, số báo giá).
 - [ ] Báo giá hai phương án: PDF và email đúng thứ tự, có nhãn Khuyên dùng; tổng tiền từng phương án do database tính.
 - [ ] Khách chọn một phương án thì phương án kia thành "từ chối", ARR của deal đúng phương án đã chọn.
-- [ ] Chỉ chọn được cam kết có trong Cài đặt; danh sách trống thì mục này ẩn.
-- [ ] Email bước 18 v9 xem trước được với khách thật, không hứa điều gì ngoài danh sách cam kết.
+- [ ] Ghi chú mở rộng lấy đúng nội dung trong Cài đặt; Cài đặt trống thì mục này ẩn.
+- [ ] Email bước 18 v9 xem trước được với khách thật; không hứa điều gì ngoài top-up.
+- [ ] Email và PDF gửi khách không có chữ JOLT hay thuật ngữ bán hàng; chỉ có "Khuyên dùng", "Khởi đầu", "Mở rộng khi cần".
 - [ ] Trên điện thoại vẫn tạo được báo giá.
 
 ## Không làm (lần này)
@@ -56,15 +57,17 @@ Mục tiêu:
 ## Ảnh hưởng & chi phí
 - **Dữ liệu:**
   - `quotes` thêm cột `variant` (khuyên dùng / khởi đầu; để trống là báo giá một phương án), `pair_id` (nối hai phương án), `reason` (tối đa 200 ký tự).
-  - `settings.price_book` thêm danh sách `risk_reducers`.
+  - Hai phương án dùng chung một số báo giá, thêm đuôi: BG-2026-0012-A (Khuyên dùng) và BG-2026-0012-B (Khởi đầu). Khách chỉ cần nói "chọn A" hoặc "chọn B".
+  - `settings.price_book` thêm ô chữ `upgrade_note` (ghi chú mở rộng), admin nhập trong app.
   - Mẫu email bước 18 v9.
   - RLS giữ như hiện nay.
 - **Hạn mức / tiền:** không tốn thêm.
 - **Triển khai:** 2 migration (báo giá, mẫu email v9) và sửa web. Đẩy `main` là chạy thật.
 
-## Câu hỏi còn mở
-- **Cam kết giảm rủi ro nào bạn được phép đưa ra?** Ví dụ: nâng cấp giữa kỳ chỉ trả phần chênh lệch; bắt đầu gói tháng rồi chuyển gói năm; dùng thử. Danh sách nhập trong Cài đặt nên nằm trong database, không ghi vào repo công khai.
-- **Số báo giá:** hai phương án dùng chung một số có đuôi A/B (đề xuất, khách dễ nhắc lại), hay hai số riêng?
+## Đã chốt (Việt trả lời 09/12/2026)
+- Nâng cấp giữa kỳ: khách mua thêm top-up. Đây là cách giảm rủi ro duy nhất đưa vào báo giá và email.
+- Thuật ngữ bán hàng không đưa ra cho khách.
+- Số báo giá: chung một số, đuôi A/B (Claude chọn, vì khách dễ nhắc lại).
 
 ## Kế hoạch (Claude điền sau khi duyệt)
 - **Tệp sửa:** …

@@ -30,15 +30,16 @@ Mục tiêu:
    - **I, Ảnh hưởng:** con số nếu có (số giờ, số tiền, số video bị chặn).
    - **CE, Mốc thời gian:** sự kiện bắt buộc phải xong trước, kèm ngày (ra mắt chiến dịch, hết hợp đồng nhà cung cấp cũ, mùa Tết…).
    - **D, Quyết định:** ai duyệt, quy trình duyệt, cần giấy tờ gì.
-4. Nhập ngày cho mốc thời gian thì app gợi ý **ngày chốt dự kiến** = 14 ngày trước mốc. Phải bấm "Dùng làm ngày chốt" mới lưu; app không tự ghi đè.
+4. Nhập ngày cho mốc thời gian thì app gợi ý **ngày chốt dự kiến**: 14 ngày trước mốc, riêng đài truyền hình 30 ngày (ký lâu hơn). Phải bấm "Dùng làm ngày chốt" mới lưu; app không tự ghi đè.
 5. Chuyển deal sang Đề xuất khi SPICED còn trống thì app nhắc, nhưng không chặn.
 
 ## Tiêu chí nghiệm thu
 - [ ] Deal sang Đã phản hồi thì thấy nút Chuẩn bị gọi. Trang chuẩn bị in vừa 1 trang A4.
 - [ ] Trang chuẩn bị chỉ hiện dữ liệu đã có. Mục trống ghi "chưa có" kèm câu hỏi gợi ý, không tự đặt ra nội dung.
 - [ ] Lưu SPICED rồi mở lại thấy đúng; mỗi ô tối đa 500 ký tự.
-- [ ] Khi có ngày mốc, nút "Dùng làm ngày chốt" điền ngày chốt dự kiến = ngày mốc − 14 ngày, không sớm hơn hôm nay.
+- [ ] Khi có ngày mốc, nút "Dùng làm ngày chốt" điền ngày chốt dự kiến = ngày mốc − 14 ngày (đài truyền hình − 30 ngày), không sớm hơn hôm nay.
 - [ ] Sang Đề xuất khi thiếu SPICED thì hiện nhắc, vẫn chuyển được.
+- [ ] Chữ SPICED và các thuật ngữ bán hàng chỉ hiện trong app, không xuất hiện trong email, báo giá hay tài liệu gửi khách.
 - [ ] Trên điện thoại vẫn đọc và nhập được.
 
 ## Không làm (lần này)
@@ -55,9 +56,9 @@ Mục tiêu:
 - **Hạn mức / tiền:** không tốn thêm (không gọi Google, YouTube hay AI).
 - **Triển khai:** 1 migration và sửa web. Đẩy `main` là chạy thật.
 
-## Câu hỏi còn mở
-- Nhãn hiển thị: giữ chữ viết tắt SPICED kèm tên tiếng Việt (như trên), hay chỉ dùng tiếng Việt?
-- Lùi 14 ngày trước mốc có hợp không? Với đài truyền hình, quy trình ký thường lâu hơn; có thể đặt riêng theo nhóm khách (ví dụ đài truyền hình 30 ngày).
+## Đã chốt (Việt trả lời 09/12/2026)
+- Thuật ngữ SPICED chỉ dùng nội bộ trong app, không đưa ra cho khách.
+- Đài truyền hình lùi 30 ngày trước mốc; nhóm khác 14 ngày.
 
 ## Kế hoạch (Claude điền sau khi duyệt)
 - **Tệp sửa:** …
