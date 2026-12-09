@@ -3,41 +3,41 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Showreel from "../components/Showreel.astro";
 import Results from "../components/Results.astro";
+import Positioning from "../components/Positioning.astro";
+import ToolsGraphic from "../components/ToolsGraphic.astro";
 import Cta from "../components/Cta.astro";
 import { SITE, STATS } from "../data/site";
 import heroImg from "../assets/img/tv-head-green.jpg";
 import businessImg from "../assets/img/clapperboard-orange.jpg";
 import creatorImg from "../assets/img/camera-girl-pink.jpg";
-import studioImg from "../assets/img/studio-create-soundtrack.jpg";
-import adaptImg from "../assets/img/waveform-hands-blue.jpg";
+import { ES_ORG, ldJson } from "../lib/jsonld";
 
-const reasons = [
-  {
-    title: "Epidemic Sound sở hữu 100% quyền",
-    text: "Giấy phép được cấp trực tiếp, đã gồm quyền biểu diễn công cộng. Không qua tổ chức quản lý tập thể nào.",
-  },
-  {
-    title: "Nội dung đã đăng được cấp phép vĩnh viễn",
-    text: "Video đăng trong thời gian còn thuê bao vẫn hợp lệ sau khi bạn ngừng dùng dịch vụ.",
-  },
-  {
-    title: "Một giấy phép cho nhiều nền tảng",
-    text: "YouTube, TikTok, Facebook, podcast, website. Gói doanh nghiệp mở rộng sang truyền hình, OTT và sự kiện.",
-  },
-  {
-    title: "Nhạc do nghệ sĩ sáng tác",
-    text: "Kho nhạc không có bài do AI tạo. Nhiều nghệ sĩ trong kho từng đoạt giải Grammy.",
-  },
-];
+const ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", name: SITE.name, url: Astro.site?.href, inLanguage: "vi", publisher: ES_ORG },
+    {
+      "@type": "Service",
+      name: "Giấy phép nhạc và hiệu ứng âm thanh Epidemic Sound",
+      serviceType: "Cấp phép nhạc bản quyền",
+      description: SITE.description,
+      provider: ES_ORG,
+      areaServed: { "@type": "Country", name: "Việt Nam" },
+      availableLanguage: "vi",
+    },
+  ],
+};
+
 ---
 
 <Base title={SITE.name}>
+  <script is:inline slot="head" type="application/ld+json" set:html={ldJson(ld)} />
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1>Nhạc bản quyền cho mọi video</h1>
         <p class="lead">
-          Giấy phép trực tiếp từ Epidemic Sound cho mạng xã hội, quảng cáo và truyền hình. Không trả thêm tiền tác quyền.
+          Giấy phép trực tiếp từ Epidemic Sound. Không trả thêm tiền tác quyền.
         </p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
@@ -87,7 +87,6 @@ const reasons = [
             />
           </div>
           <h3>Đài truyền hình, agency, thương hiệu</h3>
-          <p>Gói theo số người dùng, số kênh và nơi phát. Ký hợp đồng trực tiếp, có người hỗ trợ tại Việt Nam.</p>
           <span class="link">Giải pháp cho doanh nghiệp</span>
         </a>
         <a class="path" href="/nha-sang-tao/">
@@ -100,7 +99,6 @@ const reasons = [
             />
           </div>
           <h3>YouTuber, TikToker, podcaster</h3>
-          <p>Thuê bao tháng hoặc năm, tải không giới hạn, kết nối kênh để không bị claim.</p>
           <span class="link">Gói cho nhà sáng tạo</span>
         </a>
       </div>
@@ -111,71 +109,16 @@ const reasons = [
 
   <Results />
 
-  <section class="section surface">
-    <div class="wrap why">
-      <div class="why-head">
-        <h2>Vì sao chọn Epidemic Sound</h2>
-        <p class="lead">Bạn trả phí gói. Đăng, phát và kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
-      </div>
-      <ul class="rule-list">
-        {
-          reasons.map((r) => (
-            <li>
-              <h3>{r.title}</h3>
-              <p>{r.text}</p>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </section>
+  <Positioning />
 
-  <section class="section">
-    <div class="wrap">
-      <h2 class="section-title">Công cụ giúp làm nhạc nền nhanh hơn</h2>
-      <p class="lead tools-lead">Mọi bản nhạc vẫn đến từ kho do nghệ sĩ sáng tác và nằm trong giấy phép của bạn.</p>
-      <div class="bento">
-        <article class="cell cell-studio">
-          <div class="media">
-            <Image
-              src={studioImg}
-              alt="Giao diện Epidemic Sound Studio với nút Create soundtrack"
-              widths={[480, 800]}
-              sizes="(max-width: 760px) 100vw, 600px"
-            />
-          </div>
-          <div class="cell-text">
-            <h3>Studio</h3>
-            <p>Tải video lên, nhận bản nháp nhạc nền và hiệu ứng âm thanh khớp từng cảnh. Có plugin cho Premiere Pro và DaVinci Resolve.</p>
-          </div>
-        </article>
-        <article class="cell cell-adapt">
-          <div class="media">
-            <Image
-              src={adaptImg}
-              alt="Ảnh cắt ghép: các bàn tay quanh dải sóng âm trên nền xanh dương"
-              widths={[400, 700]}
-              sizes="(max-width: 760px) 100vw, 260px"
-            />
-          </div>
-          <div class="cell-text">
-            <h3>Adapt</h3>
-            <p>Chỉnh độ dài, cấu trúc và nhạc cụ của bài có sẵn cho vừa khung hình.</p>
-          </div>
-        </article>
-        <article class="cell cell-plain">
-          <h3>Assistant</h3>
-          <p>Mô tả dự án như khi trò chuyện, Assistant gợi ý bài phù hợp thay cho việc gõ từ khoá.</p>
-        </article>
-        <article class="cell cell-plain">
-          <h3>Epidemic Sound MCP</h3>
-          <p>Kết nối kho nhạc vào Claude, ChatGPT hoặc Cursor để tìm và cắt nhạc ngay trong cuộc trò chuyện.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+  <ToolsGraphic />
 
-  <Cta />
+  <Cta
+    title="Thử nhạc trên chính video của bạn"
+    text="Gửi link video, nhận lại bản có nhạc Epidemic Sound. Miễn phí."
+    primary={{ href: "/lien-he/?loai=thu-nhac", label: "Gửi video thử nhạc" }}
+    secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
+  />
 </Base>
 
 <style>
@@ -249,82 +192,19 @@ const reasons = [
   .path-wide .media {
     aspect-ratio: 4 / 3;
   }
-  .path p {
-    color: var(--muted);
-    margin-bottom: 8px;
-  }
   .path:hover h3 {
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 5px;
   }
 
-  .why {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 64px;
-    align-items: start;
-  }
-  .why-head {
-    position: sticky;
-    top: 110px;
-  }
-  .tools-lead {
-    margin-top: -24px;
-    margin-bottom: 40px;
-  }
-  .bento {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
-  }
-  .cell {
-    display: flex;
-    flex-direction: column;
-    background: var(--bg);
-  }
-  .cell p {
-    margin: 0;
-    color: var(--muted);
-  }
-  .cell-text {
-    padding: 24px 28px 28px;
-  }
-  .cell-studio {
-    grid-column: 1 / 3;
-    grid-row: 1 / 3;
-  }
-  .cell-studio .media {
-    aspect-ratio: 5 / 3;
-  }
-  .cell-adapt {
-    grid-column: 3 / 5;
-    flex-direction: row;
-  }
-  .cell-adapt .media {
-    flex: 0 0 44%;
-    aspect-ratio: 1 / 1;
-  }
-  .cell-adapt .cell-text {
-    align-self: center;
-  }
-  .cell-plain {
-    justify-content: flex-end;
-    min-height: 220px;
-    padding: 28px;
-  }
-
   @media (max-width: 900px) {
-    .hero-grid,
-    .why {
+    .hero-grid {
       grid-template-columns: minmax(0, 1fr);
       gap: 40px;
     }
     .hero-media {
       aspect-ratio: 4 / 3;
-    }
-    .why-head {
-      position: static;
     }
   }
   @media (max-width: 760px) {
@@ -342,20 +222,6 @@ const reasons = [
     .path .media,
     .path-wide .media {
       aspect-ratio: 4 / 3;
-    }
-    .bento {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    .cell-studio,
-    .cell-adapt {
-      grid-column: auto;
-      grid-row: auto;
-    }
-    .cell-adapt {
-      flex-direction: column;
-    }
-    .cell-plain {
-      min-height: 0;
     }
   }
 </style>

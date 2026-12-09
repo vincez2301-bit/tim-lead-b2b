@@ -93,3 +93,14 @@
 - [x] Bấm ảnh bìa showreel thì video phát ngay trên trang; không lỗi CSP. *(Đã thử: iframe youtube-nocookie hiện đúng chỗ, CSP cho phép. Máy cloud chặn YouTube nên chưa xem được video chạy; kiểm tra sau khi deploy.)*
 - [x] Mỗi số liệu khớp bài gốc và có link nguồn.
 - [x] Lighthouse điện thoại giữ tốc độ ≥ 95, các mục khác 100; không tràn ngang ở 375px. *(Trang chủ 98, Doanh nghiệp 97.)*
+
+## Đợt 3 (09/12/2026, Việt góp ý: quá nhiều chữ, thêm đồ hoạ)
+- **Bớt chữ:** trang chủ, Doanh nghiệp, Nhà sáng tạo giảm khoảng 40% số từ; câu dài thành nhãn ngắn.
+- **Đồ hoạ:** ảnh giao diện thật của Epidemic Sound (Studio, plugin Premiere, tìm bài tương tự, stems, làm việc nhóm); 3 bước bắt đầu thành sơ đồ màu; bảng so với cách khách đang làm (không nêu tên đối thủ).
+- **Thử nhạc:** form liên hệ thêm loại "Thử nhạc trên video" với ô link video; email báo về như form tư vấn.
+- **Cho AI đọc (B2A):** `/llms.txt` và JSON-LD trang chủ.
+
+### Nghiệm thu đợt 3
+- [x] Số từ: trang chủ 641 → 362, Doanh nghiệp 600 → 387, Nhà sáng tạo 461 → 297.
+- [x] Form thử nhạc: thiếu link hoặc link không phải http(s) thì không gửi; có link thì gửi được (đã thử ở chế độ không gửi email thật, 6/6 bài test).
+- [x] `/llms.txt` và JSON-LD sinh đúng; Lighthouse điện thoại ≥ 97, các mục khác 100; không tràn ngang ở 375px.

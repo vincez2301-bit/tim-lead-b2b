@@ -71,3 +71,17 @@ test("POST: thiếu cấu hình Resend báo lỗi 500", async () => {
   const res = await post(ok, { "x-forwarded-for": "1.1.1.4" });
   assert.equal(res.status, 500);
 });
+
+test("thử nhạc: cần link http(s), không cần mô tả", () => {
+  const trial = { ...ok, kind: "thu-nhac", message: "", video: "https://www.youtube.com/watch?v=abc" };
+  assert.equal(validate(trial), null);
+  assert.match(validate({ ...trial, video: "" }), /link video/);
+  assert.match(validate({ ...trial, video: "javascript:alert(1)" }), /https/);
+  assert.match(validate({ ...trial, video: "https://a.vn/" + "x".repeat(600) }), /Link video/);
+  assert.match(validate({ ...trial, video: "https://a.vn/a b" }), /Link video/);
+  assert.match(validate({ ...ok, kind: "la" }), /cần gì/);
+  assert.match(validate({ ...ok, message: "" }), /bắt buộc/);
+  const m = buildEmail(trial, { time: "now" });
+  assert.match(m.subject, /Thử nhạc/);
+  assert.ok(m.text.includes("Link video: https://www.youtube.com/watch?v=abc"));
+});

@@ -18,14 +18,30 @@ const segments = [
 >
   <section class="intro">
     <div class="wrap">
-      <h1>Nhận tư vấn gói và báo giá</h1>
-      <p class="lead">Cho chúng tôi biết bạn làm nội dung gì và đăng ở đâu. Đội ngũ tại Việt Nam sẽ liên hệ lại.</p>
+      <h1>Nhận tư vấn hoặc thử nhạc</h1>
+      <p class="lead">Đội ngũ tại Việt Nam sẽ liên hệ lại.</p>
     </div>
   </section>
 
   <section class="section form-section">
     <div class="wrap contact-grid">
       <form id="form" class="form" action="/api/contact" method="post">
+        <fieldset class="kind">
+          <legend>Bạn cần <span aria-hidden="true">*</span></legend>
+          <label class="choice">
+            <input type="radio" name="kind" value="tu-van" checked />
+            <span>Tư vấn, báo giá</span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="kind" value="thu-nhac" />
+            <span>Thử nhạc trên video</span>
+          </label>
+        </fieldset>
+        <div class="field" id="video-field">
+          <label for="video">Link video <span class="muted">(khi thử nhạc)</span></label>
+          <input id="video" name="video" type="url" inputmode="url" maxlength="500" placeholder="https://" aria-describedby="video-hint" />
+          <p id="video-hint" class="small muted">YouTube, Google Drive hoặc link tải. Miễn phí, chúng tôi gửi lại bản có nhạc.</p>
+        </div>
         <div class="row two">
           <div class="field">
             <label for="name">Họ và tên <span aria-hidden="true">*</span></label>
@@ -60,7 +76,7 @@ const segments = [
           </div>
         </div>
         <div class="field">
-          <label for="message">Nhu cầu của bạn <span aria-hidden="true">*</span></label>
+          <label for="message">Nhu cầu của bạn <span class="req-message" aria-hidden="true">*</span></label>
           <textarea
             id="message"
             name="message"
@@ -95,9 +111,9 @@ const segments = [
         <div class="side-block">
           <h2 class="side-title">Sau khi bạn gửi</h2>
           <ol class="flow">
-            <li>Chúng tôi đọc nhu cầu và liên hệ lại qua email hoặc điện thoại.</li>
-            <li>Tư vấn gói phù hợp, gửi báo giá và điều khoản.</li>
-            <li>Kích hoạt tài khoản, kết nối kênh và hướng dẫn đội của bạn sử dụng.</li>
+            <li>Liên hệ lại qua email hoặc điện thoại</li>
+            <li>Tư vấn gói, gửi báo giá</li>
+            <li>Kích hoạt và hướng dẫn đội của bạn</li>
           </ol>
         </div>
         {
@@ -121,7 +137,7 @@ const segments = [
         }
         <div class="side-block">
           <h2 class="side-title">Là nhà sáng tạo cá nhân?</h2>
-          <p class="muted">Bạn có thể đăng ký và dùng thử ngay trên trang chính thức, không cần chờ tư vấn.</p>
+          <p class="muted">Đăng ký và dùng thử ngay, không cần chờ tư vấn.</p>
           <a class="link" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
         </div>
       </aside>
@@ -139,6 +155,24 @@ const segments = [
   const nhom = new URLSearchParams(location.search).get("nhom");
   const select = document.getElementById("segment") as HTMLSelectElement | null;
   if (nhom && select && [...select.options].some((o) => o.value === nhom)) select.value = nhom;
+
+  // Thử nhạc: cần link video, mô tả không bắt buộc. Không có JS thì máy chủ vẫn kiểm tra.
+  const video = document.getElementById("video") as HTMLInputElement | null;
+  const videoField = document.getElementById("video-field");
+  const message = document.getElementById("message") as HTMLTextAreaElement | null;
+  const syncKind = () => {
+    const trial = (form?.querySelector("input[name=kind]:checked") as HTMLInputElement | null)?.value === "thu-nhac";
+    if (video) video.required = trial;
+    if (videoField) videoField.hidden = !trial;
+    if (message) message.required = !trial;
+    form?.classList.toggle("is-trial", trial);
+  };
+  if (new URLSearchParams(location.search).get("loai") === "thu-nhac") {
+    const r = form?.querySelector("input[name=kind][value=thu-nhac]") as HTMLInputElement | null;
+    if (r) r.checked = true;
+  }
+  form?.querySelectorAll("input[name=kind]").forEach((r) => r.addEventListener("change", syncKind));
+  syncKind();
 
   const show = (msg: string, ok: boolean) => {
     if (!status) return;
@@ -166,6 +200,7 @@ const segments = [
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
         form.reset();
+        syncKind();
         show("Đã gửi. Cảm ơn bạn, chúng tôi sẽ liên hệ lại sớm.", true);
       } else {
         show(data.error || "Chưa gửi được. Vui lòng thử lại sau ít phút.", false);
@@ -179,6 +214,51 @@ const segments = [
 </script>
 
 <style>
+  .kind {
+    border: 0;
+    margin: 0 0 4px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .kind legend {
+    padding: 0;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .choice {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 12px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--ui-radius);
+    background: #fff;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .choice:has(input:checked) {
+    border-color: var(--fg);
+    box-shadow: inset 0 0 0 1px var(--fg);
+  }
+  .choice input {
+    accent-color: var(--fg);
+    width: 18px;
+    height: 18px;
+    margin: 0;
+  }
+  #video-field[hidden] {
+    display: none;
+  }
+  #video-hint {
+    margin: 0;
+  }
+  .form.is-trial .req-message {
+    display: none;
+  }
   .intro {
     padding-block: 56px 8px;
   }
@@ -211,6 +291,7 @@ const segments = [
   input[type="text"],
   input[type="email"],
   input[type="tel"],
+  input[type="url"],
   select,
   textarea {
     width: 100%;

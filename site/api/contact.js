@@ -14,6 +14,8 @@ const SEGMENTS = {
   khac: "Khác",
 };
 
+const KINDS = { "tu-van": "Tư vấn, báo giá", "thu-nhac": "Thử nhạc trên video" };
+const VIDEO_MAX = 500;
 const LIMITS = { name: 120, email: 200, company: 200, role: 120, phone: 30, segment: 40, message: 3000 };
 const EMAIL_RE = /^[^\s@<>(),;:"]+@[^\s@<>(),;:"]+\.[^\s@<>(),;:"]{2,}$/;
 const MIN_FILL_MS = 3000;
@@ -51,6 +53,8 @@ async function readFields(request) {
     role: oneLine(get("role")),
     phone: oneLine(get("phone")),
     segment: oneLine(get("segment")),
+    kind: oneLine(get("kind")),
+    video: oneLine(get("video")),
     message: get("message").replace(/\r\n/g, "\n"),
     consent: get("consent"),
     website: get("website"),
@@ -59,9 +63,30 @@ async function readFields(request) {
 }
 
 /** Trả về thông báo lỗi (tiếng Việt) hoặc null nếu hợp lệ. */
+/** Link video chỉ nhận http(s); không bao giờ tải link này phía máy chủ, chỉ chép vào email. */
+export function videoError(video) {
+  if (video.length > VIDEO_MAX || /\s/.test(video)) return "Link video chưa đúng.";
+  try {
+    const u = new URL(video);
+    if (u.protocol !== "https:" && u.protocol !== "http:") return "Link video phải bắt đầu bằng https://";
+  } catch {
+    return "Link video chưa đúng.";
+  }
+  return null;
+}
+
 export function validate(f) {
-  if (!f.name || !f.email || !f.company || !f.role || !f.segment || !f.message) {
+  const kind = f.kind || "tu-van";
+  const video = f.video || "";
+  if (!(kind in KINDS)) return "Vui lòng chọn bạn cần gì.";
+  const trial = kind === "thu-nhac";
+  if (!f.name || !f.email || !f.company || !f.role || !f.segment || (!trial && !f.message)) {
     return "Vui lòng điền đủ các mục bắt buộc (có dấu *).";
+  }
+  if (trial && !video) return "Vui lòng dán link video cần thử nhạc.";
+  if (video) {
+    const err = videoError(video);
+    if (err) return err;
   }
   if (!(f.segment in SEGMENTS)) return "Vui lòng chọn nhóm khách hàng.";
   if (!EMAIL_RE.test(f.email)) return "Email chưa đúng định dạng.";
@@ -83,19 +108,22 @@ export function looksLikeBot(f, now = Date.now()) {
 export function buildEmail(f, meta) {
   const segment = SEGMENTS[f.segment] ?? (f.segment || "Chưa chọn");
   const who = f.company ? `${f.company} (${f.name})` : f.name;
+  const trial = f.kind === "thu-nhac";
   const rows = [
+    ["Cần", KINDS[f.kind] ?? KINDS["tu-van"]],
     ["Họ tên", f.name],
     ["Email", f.email],
     ["Công ty / kênh", f.company],
     ["Chức vụ", f.role],
     ["Số điện thoại", f.phone],
     ["Nhóm khách", segment],
+    ...(f.video ? [["Link video", f.video]] : []),
   ];
   const text = [
     ...rows.map(([k, v]) => `${k}: ${v || "-"}`),
     "",
     "Nhu cầu:",
-    f.message,
+    f.message || "-",
     "",
     `Gửi lúc: ${meta.time} · Đồng ý chính sách bảo mật: có`,
   ].join("\n");
@@ -106,10 +134,10 @@ export function buildEmail(f, meta) {
     )
     .join("")}</table>
 <p style="font-family:Arial,sans-serif;font-size:14px;color:#666">Nhu cầu:</p>
-<p style="font-family:Arial,sans-serif;font-size:15px;white-space:pre-wrap">${escapeHtml(f.message)}</p>
+<p style="font-family:Arial,sans-serif;font-size:15px;white-space:pre-wrap">${escapeHtml(f.message || "-")}</p>
 <p style="font-family:Arial,sans-serif;font-size:12px;color:#999">Gửi lúc: ${escapeHtml(meta.time)} · Đồng ý chính sách bảo mật: có</p>`;
   return {
-    subject: oneLine(`[Website] Yêu cầu tư vấn: ${who} · ${segment}`).slice(0, 200),
+    subject: oneLine(`[Website] ${trial ? "Thử nhạc" : "Yêu cầu tư vấn"}: ${who} · ${segment}`).slice(0, 200),
     text,
     html,
   };

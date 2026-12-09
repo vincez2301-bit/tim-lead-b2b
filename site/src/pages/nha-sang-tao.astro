@@ -4,13 +4,9 @@ import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
 import { SITE } from "../data/site";
 import introImg from "../assets/img/camcorder-blue.jpg";
-import toolsImg from "../assets/img/turntable-grey.jpg";
+import ToolsGraphic from "../components/ToolsGraphic.astro";
 
-const steps = [
-  { title: "Đăng ký dùng thử", text: "Chọn gói trên epidemicsound.com, dùng thử miễn phí trước khi trả phí." },
-  { title: "Kết nối kênh", text: "Kết nối YouTube, TikTok, Facebook, Instagram với tài khoản để nội dung được cấp phép." },
-  { title: "Tải nhạc và đăng", text: "Tải không giới hạn nhạc và hiệu ứng âm thanh, đăng và kiếm tiền như bình thường." },
-];
+const platforms = ["YouTube", "TikTok", "Facebook", "Instagram"];
 
 const rows = [
   { label: "Phù hợp với", values: ["Cá nhân làm nội dung cho kênh của mình", "Freelancer, người làm nghề", "Nhà sáng tạo có đội nhóm, phát hành lên OTT"] },
@@ -22,20 +18,14 @@ const rows = [
   { label: "Thành viên", values: ["1", "1", "2"] },
 ];
 
-const tools = [
-  { title: "Studio", text: "Tải video (MP4, MOV, WebM, tối đa 4 phút) để nhận bản nháp nhạc nền và hiệu ứng khớp từng cảnh." },
-  { title: "Adapt", text: "Cắt bài thành 15, 30, 60 giây hoặc độ dài tuỳ chọn, đổi cảm xúc, bỏ lời. Mỗi tháng có sẵn credit." },
-  { title: "Assistant", text: "Mô tả cảnh quay hoặc bài tham khảo bằng lời để nhận gợi ý nhạc. Có trong mọi gói." },
-];
-
 const faqs = [
   {
     q: "Huỷ gói thì video đã đăng có bị claim không?",
-    a: "Không. Nội dung đăng trong thời gian còn thuê bao được cấp phép vĩnh viễn. Sau khi hết hạn, bạn không dùng nhạc cho nội dung mới được nữa.",
+    a: "Không. Video đăng khi còn thuê bao được cấp phép vĩnh viễn.",
   },
-  { q: "Video kiếm tiền có phải trả thêm không?", a: "Không. Bạn chỉ trả phí thuê bao; đăng và kiếm tiền không phát sinh thêm chi phí." },
-  { q: "Dùng nhạc cho quảng cáo được không?", a: "Được với gói Pro trở lên. Gói Creator dành cho nội dung trên kênh của bạn, kể cả nội dung tài trợ." },
-  { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Toàn bộ nhạc do nghệ sĩ sáng tác. Công cụ AI chỉ giúp tìm và chỉnh nhạc có sẵn trong kho." },
+  { q: "Video kiếm tiền có phải trả thêm không?", a: "Không. Chỉ trả phí thuê bao." },
+  { q: "Dùng nhạc cho quảng cáo được không?", a: "Được, từ gói Pro trở lên." },
+  { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Toàn bộ nhạc do nghệ sĩ sáng tác." },
 ];
 ---
 
@@ -48,7 +38,7 @@ const faqs = [
       <div>
         <span class="kicker">Cho nhà sáng tạo</span>
         <h1>Làm video hay hơn, không lo bị claim</h1>
-        <p class="lead">Hơn 55.000 bản nhạc và 250.000 hiệu ứng âm thanh, tải không giới hạn. Kết nối kênh một lần là xong.</p>
+        <p class="lead">55.000 bản nhạc, 250.000 hiệu ứng âm thanh. Tải không giới hạn.</p>
         <div class="actions">
           <a class="btn" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
           <a class="link" href="#goi">So sánh các gói</a>
@@ -67,18 +57,25 @@ const faqs = [
     </div>
   </section>
 
-  <section class="section tight steps-band">
+  <section class="section tight steps-band" aria-labelledby="ba-buoc">
     <div class="wrap">
-      <ol class="steps">
-        {
-          steps.map((s, i) => (
-            <li>
-              <span class="num" aria-hidden="true">{i + 1}</span>
-              <h2 class="step-title">{s.title}</h2>
-              <p>{s.text}</p>
-            </li>
-          ))
-        }
+      <h2 id="ba-buoc" class="visually-hidden">Ba bước bắt đầu</h2>
+      <ol class="flow">
+        <li class="step c-yellow">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>Đăng ký dùng thử</h3>
+          <span class="badge">Miễn phí</span>
+        </li>
+        <li class="step c-blue">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>Kết nối kênh</h3>
+          <ul class="chips">{platforms.map((p) => <li>{p}</li>)}</ul>
+        </li>
+        <li class="step c-green">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>Đăng video</h3>
+          <span class="badge"><span class="tick" aria-hidden="true"></span>Không bị claim</span>
+        </li>
       </ol>
     </div>
   </section>
@@ -86,7 +83,7 @@ const faqs = [
   <section class="section surface" id="goi">
     <div class="wrap">
       <h2>So sánh các gói cá nhân</h2>
-      <p class="lead">Mọi gói đều tải không giới hạn và có bảo vệ bản quyền. Gói tháng huỷ được bất cứ lúc nào.</p>
+      <p class="lead">Gói nào cũng tải không giới hạn. Gói tháng huỷ lúc nào cũng được.</p>
       <div class="compare-scroll">
         <table class="compare">
           <thead>
@@ -118,31 +115,7 @@ const faqs = [
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap tools">
-      <div>
-        <h2>Tìm và chỉnh nhạc nhanh hơn</h2>
-        <ul class="rule-list">
-          {
-            tools.map((t) => (
-              <li>
-                <h3>{t.title}</h3>
-                <p>{t.text}</p>
-              </li>
-            ))
-          }
-        </ul>
-      </div>
-      <div class="media tools-media">
-        <Image
-          src={toolsImg}
-          alt="Ảnh cắt ghép: bàn tay đặt kim lên đĩa than trên mâm đĩa màu cam"
-          widths={[400, 700, 1000]}
-          sizes="(max-width: 900px) 100vw, 460px"
-        />
-      </div>
-    </div>
-  </section>
+  <ToolsGraphic title="Tìm và chỉnh nhạc nhanh hơn" />
 
   <section class="section surface" id="cau-hoi">
     <div class="wrap">
@@ -163,7 +136,7 @@ const faqs = [
 
   <Cta
     title="Dùng thử trước khi trả phí"
-    text="Đăng ký trên trang chính thức của Epidemic Sound. Cần nhiều tài khoản cho công ty hoặc MCN thì liên hệ chúng tôi."
+    text="Cần nhiều tài khoản cho công ty hoặc MCN? Liên hệ chúng tôi."
     primary={{ href: SITE.creatorUrl, label: "Dùng thử miễn phí", external: true }}
     secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
   />
@@ -188,47 +161,94 @@ const faqs = [
   .steps-band {
     border-top: 1px solid var(--line);
   }
-  .steps {
+  .flow {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 40px;
+    gap: 28px;
+  }
+  .step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 28px 28px 32px;
+    min-height: 220px;
+  }
+  .step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -24px;
+    width: 20px;
+    height: 20px;
+    border-top: 3px solid var(--fg);
+    border-right: 3px solid var(--fg);
+    transform: translateY(-50%) rotate(45deg);
+    z-index: 1;
   }
   .num {
-    display: block;
-    margin-bottom: 18px;
-    font-size: 3.2rem;
+    font-size: 4rem;
     font-weight: 600;
-    line-height: 1;
-    letter-spacing: -0.05em;
-    font-variant-numeric: tabular-nums;
+    line-height: 0.9;
+    letter-spacing: -0.06em;
   }
-  .step-title {
-    font-size: 1.3rem;
+  .step h3 {
+    margin: auto 0 0;
+    font-size: 1.35rem;
     letter-spacing: -0.02em;
-    margin-bottom: 8px;
   }
-  .steps p {
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background: var(--fg);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: var(--ui-radius);
+  }
+  .tick {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--c-green);
+    position: relative;
+  }
+  .tick::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid var(--fg);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  .chips {
+    list-style: none;
     margin: 0;
-    color: var(--muted);
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .chips li {
+    padding: 4px 10px;
+    background: #fff;
+    color: var(--fg);
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: var(--ui-radius);
   }
   .compare {
     margin-top: 32px;
     min-width: 640px;
-  }
-  .tools {
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: 64px;
-    align-items: center;
-  }
-  .tools h2 {
-    margin-bottom: 32px;
-  }
-  .tools-media {
-    aspect-ratio: 1 / 1;
   }
   .qa {
     display: grid;
@@ -248,8 +268,7 @@ const faqs = [
     max-width: 52ch;
   }
   @media (max-width: 900px) {
-    .hero-grid,
-    .tools {
+    .hero-grid {
       grid-template-columns: minmax(0, 1fr);
       gap: 40px;
     }
@@ -261,12 +280,18 @@ const faqs = [
     .hero {
       padding-block: 32px 56px;
     }
-    .steps,
+    .flow,
     .qa {
       grid-template-columns: minmax(0, 1fr);
     }
-    .steps {
-      gap: 32px;
+    .step {
+      min-height: 0;
+    }
+    .step:not(:last-child)::after {
+      top: auto;
+      bottom: -26px;
+      right: 50%;
+      transform: translateX(50%) rotate(135deg);
     }
   }
 </style>

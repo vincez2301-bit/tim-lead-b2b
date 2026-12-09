@@ -14,7 +14,7 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
   <div class="wrap">
     <div class="results-head">
       <h2 id="ket-qua">Kết quả doanh nghiệp đạt được</h2>
-      <p class="lead">Câu chuyện công khai của khách hàng Epidemic Sound trên thế giới, từ đài thể thao tới thương hiệu thời trang.</p>
+      <p class="lead">Khách hàng Epidemic Sound trên thế giới, theo câu chuyện họ công bố.</p>
     </div>
     <ul class="results">
       {
@@ -23,7 +23,6 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
             <a href={c.url} rel="noopener">
               <span class="metric">{c.metric}</span>
               <span class="text">{c.text}</span>
-              {i === 0 && c.quote && <span class="quote">{c.quote}</span>}
               <span class="who">
                 <strong>{c.name}</strong>
                 <span>{c.sector}</span>
@@ -33,7 +32,7 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
         ))
       }
     </ul>
-    <p class="small muted note">Số liệu do từng khách hàng công bố trên epidemicsound.com. Bấm vào ô để đọc bài gốc (tiếng Anh).</p>
+    <p class="small muted note">Nguồn: epidemicsound.com. Bấm vào ô để đọc bài gốc.</p>
   </div>
 </section>
 
@@ -87,14 +86,6 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
   }
   .result-lead .text {
     font-size: 1.3rem;
-  }
-  .quote {
-    margin-top: 32px;
-    padding-top: 20px;
-    max-width: 40ch;
-    border-top: 1px solid rgb(18 18 18 / 0.35);
-    font-size: 1.05rem;
-    line-height: 1.5;
   }
   .who {
     margin-top: auto;

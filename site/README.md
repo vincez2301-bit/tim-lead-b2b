@@ -3,7 +3,8 @@
 Website giới thiệu Epidemic Sound cho khách hàng tại Việt Nam và nhận yêu cầu tư vấn. Spec: [specs/005-website-epidemic-sound-vn.md](../specs/005-website-epidemic-sound-vn.md).
 
 - Astro xuất HTML tĩnh (`dist/`), không dùng adapter.
-- `api/contact.js`: Vercel Function nhận form, gửi email qua Resend. Không lưu dữ liệu.
+- `api/contact.js`: Vercel Function nhận form, gửi email qua Resend. Không lưu dữ liệu. Form có hai loại: tư vấn, hoặc thử nhạc (khách dán link video; máy chủ chỉ kiểm tra link http(s) và chép vào email, không tải link). Link `/lien-he/?loai=thu-nhac` chọn sẵn loại thử nhạc.
+- `src/pages/llms.txt.ts`: bản tóm tắt cho trợ lý AI tại `/llms.txt`, sinh từ `site.ts` và `cases.ts`. Trang chủ có JSON-LD (`src/lib/jsonld.ts`), nhà cung cấp trỏ về epidemicsound.com.
 - Không có script hay style nội tuyến, nên CSP trong `vercel.json` chỉ cần `'self'`. Video showreel chỉ tải từ `youtube-nocookie.com` khi người xem bấm.
 
 ## Chạy và kiểm tra

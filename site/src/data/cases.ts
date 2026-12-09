@@ -19,7 +19,7 @@ export const CASES: Case[] = [
     name: "IMG Singapore",
     sector: "Sản xuất nội dung thể thao, Singapore",
     metric: "20+ giờ",
-    text: "tiết kiệm cho mỗi chương trình phát sóng, vì không còn phải làm cue sheet.",
+    text: "tiết kiệm mỗi chương trình, nhờ bỏ cue sheet.",
     url: `${BASE}img-singapore/`,
     quote: "“Với Epidemic Sound, chúng tôi tiết kiệm hơn 20 giờ làm cue sheet cho mỗi chương trình. Thời gian đó được dành lại để làm ra những câu chuyện hay.” (Dịch từ bài gốc)",
   },
@@ -28,7 +28,7 @@ export const CASES: Case[] = [
     name: "Premier League",
     sector: "Giải bóng đá Ngoại hạng Anh",
     metric: "Gấp 1,5 lần",
-    text: "hiệu quả của video dùng bài PRESSURE! trong kho Epidemic Sound so với nội dung thường của giải, mùa World Cup 2026.",
+    text: "hiệu quả của video dùng bài PRESSURE! so với nội dung thường.",
     url: `${BASE}premier-league/`,
   },
   {
@@ -36,7 +36,7 @@ export const CASES: Case[] = [
     name: "Eternal Group",
     sector: "Thời trang, Hàn Quốc",
     metric: "Gấp đôi",
-    text: "số video đăng mỗi tuần, từ 1-2 lên 3 reels trở lên, kèm nhạc riêng cho cửa hàng.",
+    text: "số reels đăng mỗi tuần.",
     url: `${BASE}eternal-group/`,
   },
   {
@@ -44,7 +44,7 @@ export const CASES: Case[] = [
     name: "Rare Beauty",
     sector: "Mỹ phẩm, Mỹ",
     metric: "Dưới 7 phút",
-    text: "để chọn mỗi bản nhạc, thay vì hàng giờ như trước.",
+    text: "để chọn mỗi bản nhạc.",
     url: `${BASE}rare-beauty/`,
   },
   {
@@ -52,7 +52,7 @@ export const CASES: Case[] = [
     name: "ATTN:",
     sector: "Truyền thông số, Mỹ",
     metric: "150 giờ",
-    text: "làm cue sheet tiết kiệm được mỗi năm (ước tính của ATTN:).",
+    text: "làm cue sheet tiết kiệm mỗi năm (ước tính).",
     url: `${BASE}attn/`,
   },
   {
