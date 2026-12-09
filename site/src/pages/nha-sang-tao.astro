@@ -25,11 +25,11 @@ const faqs = [
   title="Dành cho nhà sáng tạo"
   description="Nhạc bản quyền cho YouTuber, TikToker, podcaster tại Việt Nam: hơn 55.000 bản nhạc, 250.000 hiệu ứng âm thanh, kết nối kênh để tránh bị claim."
 >
-  <section class="hero">
+  <section class="hero tone-cream">
     <div class="wrap hero-grid">
       <div>
         <span class="kicker">Cho nhà sáng tạo</span>
-        <h1>Làm video hay hơn, không lo bị claim</h1>
+        <h1>Làm video hay hơn, không lo <em>bị claim</em></h1>
         <p class="lead">55.000 bản nhạc, 250.000 hiệu ứng âm thanh. Tải không giới hạn.</p>
         <div class="actions">
           <a class="btn" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
@@ -49,7 +49,7 @@ const faqs = [
     </div>
   </section>
 
-  <section class="section tight steps-band" aria-labelledby="ba-buoc">
+  <section class="section tight steps-band tone-white" aria-labelledby="ba-buoc">
     <div class="wrap">
       <h2 id="ba-buoc" class="visually-hidden">Ba bước bắt đầu</h2>
       <ol class="flow">
@@ -74,15 +74,16 @@ const faqs = [
 
   <VideoGrid
     id="ai-moi"
-    title="Tính năng AI mới"
+    title="Tính năng <em>AI</em> mới"
     text="Studio làm bản nháp nhạc nền từ video. Adapt đổi tâm trạng hoặc thể loại của bài nhạc."
     videos={AI_VIDEOS.slice(0, 3)}
     more={[{ href: "/video/", label: "Xem tất cả video" }]}
+    tone="dark"
   />
 
-  <ToolsGraphic title="Tìm và chỉnh nhạc nhanh hơn" />
+  <ToolsGraphic tone="blue" title="Tìm và chỉnh nhạc <em>nhanh hơn</em>" />
 
-  <section class="section surface" id="cau-hoi">
+  <section class="section tone-tan" id="cau-hoi">
     <div class="wrap">
       <h2>Câu hỏi của nhà sáng tạo</h2>
       <dl class="qa">
@@ -100,7 +101,8 @@ const faqs = [
   </section>
 
   <Cta
-    title="Bắt đầu với bản dùng thử"
+    tone="pink"
+    title="Bắt đầu với <em>bản dùng thử</em>"
     text="Cần nhiều tài khoản cho công ty hoặc MCN? Liên hệ chúng tôi."
     primary={{ href: SITE.creatorUrl, label: "Dùng thử miễn phí", external: true }}
     secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
@@ -118,13 +120,10 @@ const faqs = [
     align-items: center;
   }
   .hero h1 {
-    max-width: 13ch;
+    max-width: 17ch;
   }
   .hero-media {
     aspect-ratio: 1 / 1;
-  }
-  .steps-band {
-    border-top: 1px solid var(--line);
   }
   .flow {
     list-style: none;

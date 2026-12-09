@@ -1,4 +1,4 @@
-// Chuyển động nhẹ: hiện dần khi cuộn, số liệu đếm lên.
+// Chuyển động nhẹ: số liệu đếm lên; dải chữ chạy, ảnh trôi dừng khi khuất. Không làm hiện dần khi cuộn (gây giật, chữ hiện muộn).
 // Không chạy khi người xem bật "giảm chuyển động" hoặc trình duyệt thiếu IntersectionObserver; khi đó trang hiện tĩnh như cũ.
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -6,30 +6,11 @@ if (!reduce && "IntersectionObserver" in window) {
   document.documentElement.classList.add("motion");
   const vh = window.innerHeight;
 
-  // 1. Hiện dần khi cuộn: con trực tiếp của .wrap (trừ khối đầu trang); lưới/danh sách thì hiện từng ô.
-  const targets: HTMLElement[] = [];
-  for (const el of document.querySelectorAll<HTMLElement>("main section:not(.hero) .wrap > *")) {
-    const d = getComputedStyle(el).display;
-    const list = /^(UL|OL|DL)$/.test(el.tagName) || d.includes("grid");
-    const kids = list && el.children.length >= 2 ? [...el.children] as HTMLElement[] : [el];
-    kids.forEach((k, i) => {
-      if (k.getBoundingClientRect().top < vh) return; // đang trong màn hình lúc tải: để yên, không nháy
-      k.classList.add("rv");
-      k.style.setProperty("--d", `${Math.min(i, 5) * 80}ms`);
-      targets.push(k);
-    });
-  }
-  const io = new IntersectionObserver(
-    (entries) => {
-      for (const e of entries) {
-        if (!e.isIntersecting) continue;
-        e.target.classList.add("in");
-        io.unobserve(e.target);
-      }
-    },
-    { rootMargin: "0px 0px -8% 0px" },
-  );
-  targets.forEach((t) => io.observe(t));
+  // 1. Dải chữ chạy, ảnh trôi: dừng khi ra khỏi màn hình để máy đỡ phải vẽ liên tục.
+  const loops = new IntersectionObserver((entries) => {
+    for (const e of entries) e.target.classList.toggle("idle", !e.isIntersecting);
+  });
+  document.querySelectorAll("[data-loop]").forEach((el) => loops.observe(el));
 
   // 2. Số liệu đếm lên khi cuộn tới (55.000+, 2,5 tỷ, 150 giờ...). Chữ gốc giữ nguyên trong HTML.
   const fmt = (n: number, dec: number) =>

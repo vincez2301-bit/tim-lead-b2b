@@ -2,22 +2,23 @@
 import VideoCard from "./VideoCard.astro";
 import type { Video } from "../data/videos";
 
+import type { Tone } from "../data/tone";
 interface Props {
   id: string;
   title: string;
   text?: string;
   videos: Video[];
   more?: { href: string; label: string }[];
-  surface?: boolean;
+  tone?: Tone;
 }
-const { id, title, text, videos, more, surface } = Astro.props;
+const { id, title, text, videos, more, tone } = Astro.props;
 ---
 
-<section class:list={["section", { surface }]} aria-labelledby={id}>
+<section class:list={["section", tone && `tone-${tone}`]} aria-labelledby={id}>
   <div class="wrap">
     <div class="vhead">
       <div>
-        <h2 id={id}>{title}</h2>
+        <h2 id={id} set:html={title} />
         {text && <p class="lead">{text}</p>}
       </div>
       {more && (

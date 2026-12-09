@@ -19,7 +19,7 @@ const COLS = [
 ];
 ---
 
-<div class="mosaic" data-anim>
+<div class="mosaic" data-anim data-loop>
   <div class="mgrid" aria-hidden="true">
     {
       COLS.map((col) => (
@@ -78,7 +78,8 @@ const COLS = [
   :global(.motion) .mcol:nth-child(3) .mtrack {
     animation-duration: 40s;
   }
-  .mosaic.paused .mtrack {
+  .mosaic.paused .mtrack,
+  .mosaic.idle .mtrack {
     animation-play-state: paused;
   }
   @keyframes mosaic-up {

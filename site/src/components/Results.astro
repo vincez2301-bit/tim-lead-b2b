@@ -1,19 +1,21 @@
 ---
 // Kết quả khách hàng doanh nghiệp: ô đầu lớn, các ô còn lại nhỏ, mỗi ô một màu collage. Bấm để mở bài gốc.
 import { getCase } from "../data/cases";
+import type { Tone } from "../data/tone";
 
 interface Props {
   ids?: string[];
+  tone?: Tone;
 }
-const { ids = ["img-singapore", "premier-league", "eternal-group", "rare-beauty", "attn"] } = Astro.props;
+const { ids = ["img-singapore", "premier-league", "eternal-group", "rare-beauty", "attn"], tone } = Astro.props;
 const COLORS = ["green", "orange", "pink", "yellow", "blue"];
 const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.length] }));
 ---
 
-<section class="section" aria-labelledby="ket-qua">
+<section class:list={["section", tone && `tone-${tone}`]} aria-labelledby="ket-qua">
   <div class="wrap">
     <div class="results-head">
-      <h2 id="ket-qua">Kết quả từ khách hàng</h2>
+      <h2 id="ket-qua">Kết quả từ <em>khách hàng</em></h2>
       <p class="lead">Số liệu do các khách hàng của Epidemic Sound công bố.</p>
     </div>
     <ul class="results">
@@ -62,7 +64,7 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
     flex-direction: column;
     height: 100%;
     padding: 28px;
-    color: var(--fg);
+    color: #121212;
     text-decoration: none;
   }
   .result-lead {
@@ -70,14 +72,15 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
     grid-row: span 2;
   }
   .metric {
-    font-size: clamp(2rem, 1.4vw + 1rem, 2.6rem);
-    font-weight: 600;
+    font-family: var(--font-display);
+    font-size: clamp(2.1rem, 1.4vw + 1.1rem, 2.8rem);
+    font-weight: 500;
     line-height: 1;
-    letter-spacing: -0.05em;
+    letter-spacing: -0.02em;
   }
   .result-lead .metric {
     font-size: clamp(4rem, 8vw + 1rem, 9rem);
-    letter-spacing: -0.06em;
+    letter-spacing: -0.03em;
   }
   .text {
     margin-top: 14px;

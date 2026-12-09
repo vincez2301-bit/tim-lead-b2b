@@ -3,7 +3,6 @@ import { Image, getImage } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Showreel from "../components/Showreel.astro";
 import Themes from "../components/Themes.astro";
-import Artists from "../components/Artists.astro";
 import Results from "../components/Results.astro";
 import Positioning from "../components/Positioning.astro";
 import VideoGrid from "../components/VideoGrid.astro";
@@ -42,10 +41,10 @@ const ld = {
 <Base title={SITE.name}>
   <script is:inline slot="head" type="application/ld+json" set:html={ldJson(ld)} />
   <link slot="head" rel="preload" as="image" href={poster.src} fetchpriority="high" />
-  <section class="hero" data-anim>
+  <section class="hero tone-cream" data-anim>
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1>Nhạc bản quyền cho mọi video</h1>
+        <h1>Nhạc bản quyền cho <em>mọi</em> video</h1>
         <p class="lead">
           Giấy phép trực tiếp từ Epidemic Sound. Không trả thêm tiền tác quyền.
         </p>
@@ -70,7 +69,7 @@ const ld = {
     items={["YouTube", "TikTok", "Facebook", "Instagram", "Podcast", "Quảng cáo", "Truyền hình", "OTT", "Sự kiện"]}
   />
 
-  <section class="stats-band" aria-label="Số liệu">
+  <section class="stats-band tone-cream" aria-label="Số liệu">
     <div class="wrap">
       <dl class="stats">
         {
@@ -86,9 +85,9 @@ const ld = {
     </div>
   </section>
 
-  <section class="section">
+  <section class="section tone-blue">
     <div class="wrap">
-      <h2 class="section-title">Bạn dùng nhạc cho việc gì?</h2>
+      <h2 class="section-title">Bạn dùng nhạc cho <em>việc gì</em>?</h2>
       <div class="paths">
         <a class="path path-wide" href="/doanh-nghiep/">
           <div class="media">
@@ -120,24 +119,24 @@ const ld = {
 
   <Themes />
 
-  <Artists />
+  <Showreel tone="yellow" />
 
-  <Showreel />
-
-  <Results />
+  <Results tone="tan" />
 
   <Positioning />
 
   <VideoGrid
     id="ai-moi"
-    title="Tính năng AI mới"
+    title="Tính năng <em>AI</em> mới"
     text="Tải video lên là có bản nháp nhạc nền. Đổi tâm trạng, thể loại của bài nhạc chỉ với vài cú bấm."
     videos={AI_VIDEOS.slice(0, 3)}
     more={[{ href: "/video/", label: "Xem tất cả video" }]}
+    tone="dark"
   />
 
   <Cta
-    title="Thử nhạc trên chính video của bạn"
+    tone="pink"
+    title="Thử nhạc trên <em>chính</em> video của bạn"
     text="Gửi link video, nhận lại bản có nhạc Epidemic Sound. Miễn phí."
     primary={{ href: "/lien-he/#thu-nhac", label: "Gửi video thử nhạc" }}
     secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
@@ -169,7 +168,7 @@ const ld = {
     z-index: 0;
     inset: 0 0 0 auto;
     width: 60%;
-    background: var(--surface);
+    background: var(--bg);
   }
   .hero-media video {
     display: block;
@@ -191,7 +190,7 @@ const ld = {
   }
 
   .stats-band {
-    border-block: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
     padding-block: 36px 28px;
   }
   .stats {
@@ -207,9 +206,10 @@ const ld = {
   }
   .stats dd {
     margin: 0;
-    font-size: clamp(2rem, 2.4vw + 1rem, 3rem);
-    font-weight: 600;
-    letter-spacing: -0.04em;
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 2.4vw + 1.1rem, 3.3rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
     line-height: 1;
     font-variant-numeric: tabular-nums;
   }

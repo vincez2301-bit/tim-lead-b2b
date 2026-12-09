@@ -9,7 +9,7 @@ interface Props {
 const { items, label, tone = "dark" } = Astro.props;
 ---
 
-<div class:list={["marquee", tone]} role="region" aria-label={label}>
+<div class:list={["marquee", tone]} role="region" aria-label={label} data-loop>
   <div class="track">
     <ul>{items.map((t) => <li>{t}</li>)}</ul>
     <ul aria-hidden="true">{items.map((t) => <li>{t}</li>)}</ul>
@@ -19,8 +19,8 @@ const { items, label, tone = "dark" } = Astro.props;
 <style>
   .marquee {
     overflow: hidden;
-    background: var(--fg);
-    color: var(--bg);
+    background: #121212;
+    color: #ffffff;
     padding-block: 18px;
   }
   .track {
@@ -30,14 +30,15 @@ const { items, label, tone = "dark" } = Astro.props;
   }
   .marquee.yellow {
     background: var(--c-yellow);
-    color: var(--fg);
+    color: #121212;
   }
   .yellow li::after,
   .yellow li:nth-child(3n + 2)::after,
   .yellow li:nth-child(3n)::after {
-    background: var(--fg);
+    background: #121212;
   }
-  .marquee:hover .track {
+  .marquee:hover .track,
+  .marquee.idle .track {
     animation-play-state: paused;
   }
   ul {

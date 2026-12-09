@@ -14,7 +14,7 @@ const colors = ["yellow", "blue", "green"] as const;
   title="Bảng giá"
   description="Bảng giá các gói Epidemic Sound: Creator, Pro, Pro Plus cho cá nhân; Business, Business Plus, Enterprise cho doanh nghiệp. Nhạc bản quyền, không bị claim, không bị tắt tiếng."
 >
-  <section class="hero">
+  <section class="hero tone-cream">
     <div class="wrap">
       <h1>Bảng giá</h1>
       <p class="lead">Nhạc bản quyền cho video, không bị claim, không bị tắt tiếng. Gói nào cũng tải không giới hạn.</p>
@@ -26,7 +26,7 @@ const colors = ["yellow", "blue", "green"] as const;
 
   {
     groups.map((g, gi) => (
-      <section class:list={["section", { surface: gi === 1 }]} id={g.id}>
+      <section class:list={["section", gi === 1 ? "tone-tan" : "tone-white"]} id={g.id}>
         <div class="wrap">
           <h2>{g.title}</h2>
           <p class="lead">{g.lead}</p>
@@ -75,7 +75,7 @@ const colors = ["yellow", "blue", "green"] as const;
     </div>
   </section>
 
-  <Cta title="Chưa biết chọn gói nào?" text="Để lại thông tin, đội ngũ tại Việt Nam tư vấn gói phù hợp." />
+  <Cta tone="pink" title="Chưa biết <em>chọn gói nào</em>?" text="Nhắn cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp." />
 </Base>
 
 <style>
@@ -101,7 +101,7 @@ const colors = ["yellow", "blue", "green"] as const;
   }
   .chip:hover {
     background: var(--fg);
-    color: var(--bg);
+    color: var(--on-fg);
   }
   .plans {
     list-style: none;
@@ -114,7 +114,7 @@ const colors = ["yellow", "blue", "green"] as const;
   .plan {
     display: flex;
     flex-direction: column;
-    background: var(--bg);
+    background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--ui-radius);
     overflow: hidden;

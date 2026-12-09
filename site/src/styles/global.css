@@ -1,14 +1,17 @@
 /*
-  Nhận diện: chữ đen trên nền sáng như logo Epidemic Sound; màu đến từ ảnh cắt ghép của Epidemic Sound.
-  Quy ước: một nền sáng cho cả trang, không xen mục nền tối. Bo góc 4px cho phần bấm được (nút, ô nhập, tab),
-  0 cho ảnh và khối nội dung. Không icon tự vẽ, không nhãn chữ in hoa trên mỗi mục.
+  Nhận diện theo trang chính epidemicsound.com: tiêu đề chữ có chân (nghiêng một cụm để nhấn), thân chữ Inter,
+  mỗi mục một nền màu phẳng (kem, trắng, be, xanh, hồng, vàng, xám đậm) để các mục tách bạch.
+  Lớp .tone-* đặt lại biến màu cho cả mục, nên nút, chữ, đường kẻ bên trong tự đổi theo nền.
+  Bo góc 4px cho phần bấm được, 0 cho ảnh và khối nội dung. Không icon tự vẽ, không nhãn chữ in hoa.
 */
 :root {
-  --bg: #fbfbf9;
-  --surface: #f0f0ec;
+  --bg: #f1f0eb;
+  --surface: #ffffff;
   --fg: #121212;
-  --muted: #55554f;
-  --line: #deded8;
+  /* Chữ trên nền --fg (nút, nhãn đậm). */
+  --on-fg: #ffffff;
+  --muted: #4a4a45;
+  --line: #d6d4cc;
   /* Màu phẳng lấy từ ảnh collage của Epidemic Sound, dùng cho ô số liệu. Chữ trên nền này luôn là --fg. */
   --c-green: #54cc60;
   --c-orange: #fc6030;
@@ -18,8 +21,60 @@
   --ui-radius: 4px;
   --wrap: 1200px;
   --gutter: 24px;
-  --font: "Geist Variable", "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   color-scheme: light;
+}
+
+/* Nền theo mục (màu đo trên trang chính epidemicsound.com, 12/2026). */
+.tone-cream,
+.tone-white,
+.tone-tan,
+.tone-blue,
+.tone-pink,
+.tone-yellow,
+.tone-dark {
+  background: var(--bg);
+  color: var(--fg);
+}
+.tone-cream {
+  --bg: #f1f0eb;
+  --surface: #ffffff;
+}
+.tone-white {
+  --bg: #ffffff;
+  --surface: #f1f0eb;
+}
+.tone-tan {
+  --bg: #e4d9cf;
+  --surface: #f1f0eb;
+  --muted: #3d3833;
+  --line: #c9bcb0;
+}
+.tone-blue,
+.tone-pink,
+.tone-yellow {
+  --surface: #ffffff;
+  --muted: #121212;
+  --line: rgb(18 18 18 / 0.22);
+}
+.tone-blue {
+  --bg: #20afff;
+}
+.tone-pink {
+  --bg: #ff82c2;
+}
+.tone-yellow {
+  --bg: #ffda40;
+}
+.tone-dark {
+  --bg: #292c33;
+  --surface: #353942;
+  --fg: #ffffff;
+  --on-fg: #121212;
+  --muted: #c4c7cf;
+  --line: rgb(255 255 255 / 0.18);
+  color-scheme: dark;
 }
 
 *,
@@ -65,22 +120,34 @@ h3 {
   text-wrap: balance;
 }
 
+/* Tiêu đề chữ có chân như trang chính; <em> trong tiêu đề là cụm nhấn in nghiêng. */
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+
+h1 em,
+h2 em {
+  font-style: italic;
+}
+
 h1 {
-  font-size: clamp(2.4rem, 3.4vw + 1.2rem, 4.1rem);
-  line-height: 1.02;
-  letter-spacing: -0.045em;
+  font-size: clamp(2.6rem, 3.6vw + 1.2rem, 4.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
 }
 
 h2 {
-  font-size: clamp(1.85rem, 1.9vw + 1.1rem, 2.75rem);
-  line-height: 1.06;
-  letter-spacing: -0.035em;
+  font-size: clamp(2rem, 2vw + 1.15rem, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
 }
 
 h3 {
-  font-size: 1.3rem;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
 }
 
 p {
@@ -141,7 +208,7 @@ p {
   border: 0;
   border-radius: var(--ui-radius);
   background: var(--fg);
-  color: var(--bg);
+  color: var(--on-fg);
   font: inherit;
   font-size: 1rem;
   font-weight: 550;
@@ -154,7 +221,7 @@ p {
 }
 
 .btn:hover {
-  background: #2f2f2d;
+  background: color-mix(in srgb, var(--fg) 82%, var(--bg));
 }
 
 .btn:active {
@@ -307,7 +374,7 @@ a:hover .media img {
   top: 12px;
   z-index: 100;
   background: var(--fg);
-  color: var(--bg);
+  color: var(--on-fg);
   padding: 10px 16px;
   border-radius: var(--ui-radius);
 }
@@ -339,18 +406,6 @@ a:hover .media img {
   }
 }
 
-/* Hiện dần khi cuộn (scripts/motion.ts chỉ thêm .motion khi người xem không tắt chuyển động) */
-.motion .rv {
-  opacity: 0;
-  transform: translateY(28px);
-  transition:
-    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms),
-    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms);
-}
-.motion .rv.in {
-  opacity: 1;
-  transform: none;
-}
 .stats dd,
 .metric {
   font-variant-numeric: tabular-nums;
@@ -390,7 +445,7 @@ a:hover .media img {
   aspect-ratio: 16 / 9;
   border: 0;
   border-radius: var(--ui-radius);
-  background: var(--fg);
+  background: #000;
 }
 
 /* Nút tạm dừng nền động (video, ảnh trôi): chỉ hiện khi đang có chuyển động. */

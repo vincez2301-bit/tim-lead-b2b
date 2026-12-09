@@ -52,11 +52,11 @@ const support = [
   title="Cho doanh nghiệp"
   description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam: một giấy phép, đã gồm mọi quyền, phân phối toàn cầu."
 >
-  <section class="hero">
+  <section class="hero tone-cream">
     <div class="wrap hero-grid">
       <div>
         <span class="kicker">Cho doanh nghiệp</span>
-        <h1>Một giấy phép cho mọi kênh phát hành</h1>
+        <h1>Một giấy phép cho <em>mọi kênh</em> phát hành</h1>
         <p class="lead">Mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
@@ -82,9 +82,9 @@ const support = [
     items={["Mạng xã hội", "Quảng cáo", "Phát sóng", "OTT", "Sự kiện", "Nội dung KOL", "Podcast"]}
   />
 
-  <Showreel frames="business" title="Showreel 2026" text="Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung thương hiệu trên toàn cầu." />
+  <Showreel frames="business" tone="dark" title="Showreel 2026" text="Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung thương hiệu trên toàn cầu." />
 
-  <section class="section surface" id="dai-truyen-hinh">
+  <section class="section tone-blue" id="dai-truyen-hinh">
     <div class="wrap broadcast">
       <div class="media broadcast-media">
         <Image
@@ -103,7 +103,7 @@ const support = [
     </div>
   </section>
 
-  <section class="section">
+  <section class="section tone-white">
     <div class="wrap pairs">
       {
         pairs.map((s) => (
@@ -121,9 +121,9 @@ const support = [
     </div>
   </section>
 
-  <section class="section">
+  <section class="section tone-pink">
     <div class="wrap support">
-      <h2>Sau khi ký hợp đồng</h2>
+      <h2>Sau khi <em>ký hợp đồng</em></h2>
       <ul class="rule-list">
         {
           support.map((s) => (
@@ -137,8 +137,9 @@ const support = [
   </section>
 
   <Cta
-    title="Trao đổi về nhu cầu của đơn vị bạn"
-    text="Chi phí tuỳ vào lượng nội dung bạn sản xuất. Để lại thông tin, đội ngũ tại Việt Nam liên hệ lại."
+    tone="dark"
+    title="Trao đổi về nhu cầu của <em>đơn vị bạn</em>"
+    text="Chi phí tuỳ vào lượng nội dung bạn sản xuất. Nhắn cho đội ngũ tại Việt Nam để được tư vấn."
   />
 </Base>
 

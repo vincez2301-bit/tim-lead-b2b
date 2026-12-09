@@ -145,7 +145,7 @@
 - Trang chủ thêm 2 mục theo bố cục epidemicsound.com:
   - "Chọn nhạc theo chủ đề": 8 danh sách nhạc (quảng cáo, vlog, điện ảnh, du lịch, doanh nghiệp, thể dục, thể thao, thiên nhiên) với ảnh bìa của Epidemic Sound, bấm mở danh sách trên epidemicsound.com. Web không phát nhạc.
   - "Nghệ sĩ sáng tác cho Epidemic Sound": 6 nghệ sĩ trên trang chính, cuộn ngang (vuốt trên điện thoại, nút trước/sau trên máy tính), kèm số lượt xem, lượt nghe Epidemic Sound công bố.
-- Ảnh bìa, ảnh nghệ sĩ lưu trong repo (khoảng 1,2 MB ảnh gốc, Astro nén khi build).
+- Ảnh bìa, ảnh nghệ sĩ lưu trong repo (khoảng 1,2 MB ảnh gốc, Astro nén khi build). Mục nghệ sĩ bỏ ở đợt 12.
 - [x] Lighthouse điện thoại trang chủ 95, CLS 0; không tràn ngang ở 375/1280/1600 px; nút cuộn nghệ sĩ chạy đúng.
 
 ## Đợt 11 (09/12/2026, Việt: không dùng Resend, khách nhắn thẳng)
@@ -153,3 +153,14 @@
 - Trang Liên hệ: nút "Gửi email tư vấn" và "Gửi link video" (thử nhạc) mở ứng dụng email với tiêu đề, nội dung gợi ý, gửi tới `viet@epidemicsound.com.sg` (đổi được bằng `PUBLIC_CONTACT_EMAIL`); nút "Nhắn Zalo" khi có `PUBLIC_ZALO`.
 - Chính sách bảo mật viết lại: website không thu thập dữ liệu; chỉ nhận những gì khách tự gửi qua email/Zalo.
 - Vercel: project `epidemic-sound-vn` (tài khoản Vincez2301, nhánh `website-es-vn`, thư mục `site`).
+
+## Đợt 12 (09/12/2026, Việt: font chưa đẹp, màu các mục chưa tách bạch như trang chính, bỏ nghệ sĩ, trang hơi giật)
+- Font: tiêu đề dùng Newsreader (chữ có chân gần với font tiêu đề của trang chính, có đủ dấu tiếng Việt), nghiêng một cụm để nhấn như trang chính; thân chữ Inter (trang chính cũng dùng). Bỏ Geist.
+  - Chỉ tải bộ chữ Latin và tiếng Việt, tiêu đề một độ đậm (500): tổng font 120 KB (bản đầu 360 KB vì CSS gốc của Fontsource tải thêm bộ latin-ext).
+- Màu: mỗi mục một nền phẳng theo bảng màu đo trên epidemicsound.com (kem, trắng, be, xanh, hồng, vàng, xám đậm); lớp `.tone-*` đổi luôn màu chữ, nút, đường kẻ bên trong. Việt yêu cầu nên bỏ quy tắc "một màu nhấn" của `docs/tham-khao.md` cho phần nền mục; nút và liên kết vẫn đen/trắng.
+- Bỏ mục "Nghệ sĩ sáng tác cho Epidemic Sound" (component, dữ liệu, 6 ảnh).
+- Giảm giật: thanh menu nền đặc (bỏ hiệu ứng làm mờ phía sau, vốn tốn sức vẽ khi video đang chạy); bỏ hiệu ứng hiện dần khi cuộn; dải chữ chạy và ảnh trôi dừng khi ra khỏi màn hình.
+- [x] Long task lúc tải (CPU chậm 4 lần): máy tính 287 → 156 ms, điện thoại 365 → 131 ms.
+- [x] Lighthouse điện thoại: trang chủ 93, Doanh nghiệp 94, Nhà sáng tạo 95 (trước 95–96, giảm nhẹ vì font tiêu đề mới); CLS 0; trợ năng, SEO 100.
+- [x] Tương phản chữ trên mọi nền ≥ 7:1; không tràn ngang ở 375/1280/1600 px trên 9 trang.
+- [ ] Độ mượt khi cuộn: máy cloud không đo được phần vẽ của card đồ hoạ; Việt kiểm tra trên máy thật.

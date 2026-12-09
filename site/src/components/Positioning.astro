@@ -1,4 +1,9 @@
 ---
+import type { Tone } from "../data/tone";
+interface Props {
+  tone?: Tone;
+}
+const { tone = "white" } = Astro.props;
 // So Epidemic Sound với cách khách đang làm (không nêu tên đối thủ). Ký hiệu thay chữ: có / tuỳ trường hợp / không.
 type Mark = "yes" | "part" | "no";
 const cols = ["Nhạc miễn phí trên mạng", "Mua lẻ từng bài", "Thuê sáng tác", "Epidemic Sound"];
@@ -12,9 +17,9 @@ const rows: { label: string; marks: Mark[] }[] = [
 const TEXT: Record<Mark, string> = { yes: "Có", part: "Tuỳ trường hợp", no: "Không" };
 ---
 
-<section class="section surface" aria-labelledby="so-sanh">
+<section class:list={["section", `tone-${tone}`]} aria-labelledby="so-sanh">
   <div class="wrap">
-    <h2 id="so-sanh" class="pos-title">So với cách bạn đang làm</h2>
+    <h2 id="so-sanh" class="pos-title">So với cách <em>bạn đang làm</em></h2>
     <div class="compare-scroll">
       <table class="pos">
         <thead>
@@ -76,7 +81,7 @@ const TEXT: Record<Mark, string> = { yes: "Có", part: "Tuỳ trường hợp", 
   }
   .pos .es {
     background: var(--fg);
-    color: var(--bg);
+    color: var(--on-fg);
   }
   .pos thead .es {
     font-size: 1.05rem;

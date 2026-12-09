@@ -28,7 +28,7 @@ const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang
   title={title}
   description="Bài viết về nhạc bản quyền, cấp phép, YouTube và làm nội dung, dịch từ blog Epidemic Sound."
 >
-  <section class="hero">
+  <section class="hero tone-cream">
     <div class="wrap">
       <h1>{topic ? TOPICS[topic] : "Blog"}</h1>
       <p class="lead">Nhạc bản quyền, cấp phép, YouTube và làm nội dung. Dịch từ blog Epidemic Sound.</p>
@@ -36,7 +36,7 @@ const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang
     </div>
   </section>
 
-  <section class="section tight">
+  <section class="section tight tone-white">
     <div class="wrap">
       {shown.length ? <ul class="grid">{shown.map((p) => <PostCard post={p} />)}</ul> : <p class="muted">Chưa có bài.</p>}
       {
@@ -55,7 +55,7 @@ const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang
     </div>
   </section>
 
-  <Cta title="Cần nhạc bản quyền cho video?" text="Để lại thông tin, đội ngũ tại Việt Nam tư vấn gói phù hợp." />
+  <Cta tone="pink" title="Cần nhạc bản quyền cho <em>video</em>?" text="Nhắn cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp." />
 </Base>
 
 <style>
@@ -96,7 +96,7 @@ const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang
   }
   .pager span[aria-current] {
     background: var(--fg);
-    color: var(--bg);
+    color: var(--on-fg);
   }
   .pager .step {
     min-width: 64px;

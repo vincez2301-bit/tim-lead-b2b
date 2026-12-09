@@ -3,25 +3,28 @@
 import { Image } from "astro:assets";
 import img from "../assets/img/thumbs-up-pink.jpg";
 
+import type { Tone } from "../data/tone";
 interface Props {
   title?: string;
   text?: string;
   /** Nút chính; mặc định là liên hệ tư vấn. */
   primary?: { href: string; label: string; external?: boolean };
   secondary?: { href: string; label: string };
+  tone?: Tone;
 }
 const {
   title = "Cần tư vấn cho đơn vị của bạn?",
-  text = "Để lại thông tin, đội ngũ tại Việt Nam liên hệ lại.",
+  text = "Nhắn cho đội ngũ tại Việt Nam để được tư vấn.",
   primary = { href: "/lien-he/", label: "Nhận tư vấn" },
   secondary = { href: "/cau-hoi-thuong-gap/", label: "Câu hỏi thường gặp" },
+  tone,
 } = Astro.props;
 ---
 
-<section class="section tight">
-  <div class="wrap cta">
+<section class:list={["section", "tight", tone && `tone-${tone}`]}>
+  <div class:list={["wrap cta", { ruled: !tone }]}>
     <div class="copy">
-      <h2>{title}</h2>
+      <h2 set:html={title} />
       <p class="lead">{text}</p>
       <div class="actions">
         <a class="btn" href={primary.href} rel={primary.external ? "noopener" : undefined}>{primary.label}</a>
@@ -45,7 +48,7 @@ const {
     position: relative;
     padding-top: 56px;
   }
-  .cta::before {
+  .ruled::before {
     content: "";
     position: absolute;
     top: 0;

@@ -9,7 +9,7 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE
   title="Video"
   description="Video từ kênh YouTube của Epidemic Sound: tính năng AI mới (Studio, Adapt, trợ lý AI, Voices), loạt phim Create it Anyway và chiến dịch I Made It Anyway."
 >
-  <section class="hero">
+  <section class="hero tone-cream">
     <div class="wrap">
       <h1>Video</h1>
       <p class="lead">Tính năng AI mới, loạt phim Create it Anyway và chiến dịch I Made It Anyway, từ kênh YouTube của Epidemic Sound.</p>
@@ -19,8 +19,9 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE
 
   <VideoGrid
     id="tinh-nang-ai"
-    title="Tính năng AI mới"
+    title="Tính năng <em>AI</em> mới"
     text="Tải video lên là có bản nháp nhạc nền. Đổi tâm trạng, thể loại của bài nhạc, hỏi trợ lý để tìm nhạc, lồng tiếng bằng AI."
+    tone="dark"
     videos={AI_VIDEOS}
     more={[{ href: CHANNEL_URL, label: "Kênh YouTube Epidemic Sound" }]}
   />
@@ -31,7 +32,7 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE
     text="Loạt phim ngắn: nhà sáng tạo ở nhiều nước kể chuyện cầu toàn, gặp trở ngại, ngại xuất hiện, và cách họ vẫn tiếp tục làm."
     videos={CREATE_ANYWAY}
     more={[{ href: CREATE_ANYWAY_URL, label: "Xem cả loạt trên YouTube" }]}
-    surface
+    tone="white"
   />
 
   <VideoGrid
@@ -40,9 +41,10 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE
     text="Chiến dịch năm 2026: nhà sáng tạo nhìn lại một năm làm nghề và những tác phẩm họ vẫn làm ra."
     videos={MADE_IT}
     more={[{ href: MADE_IT_URL, label: "Xem cả danh sách trên YouTube" }]}
+    tone="tan"
   />
 
-  <Cta title="Muốn dùng nhạc Epidemic Sound cho video của bạn?" text="Để lại thông tin, đội ngũ tại Việt Nam tư vấn gói phù hợp." />
+  <Cta tone="pink" title="Muốn dùng nhạc Epidemic Sound cho <em>video của bạn</em>?" text="Nhắn cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp." />
 </Base>
 
 <style>

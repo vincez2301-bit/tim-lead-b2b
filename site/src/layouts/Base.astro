@@ -1,5 +1,10 @@
 ---
-import "@fontsource-variable/geist/wght.css";
+import "../styles/fonts.css";
+// Tải trước chữ tiêu đề (đứng và nghiêng, ~60 KB) để dòng đầu trang không nhảy chữ khi font về.
+import displayLatin from "@fontsource/newsreader/files/newsreader-latin-500-normal.woff2?url";
+import displayVi from "@fontsource/newsreader/files/newsreader-vietnamese-500-normal.woff2?url";
+import displayLatinIt from "@fontsource/newsreader/files/newsreader-latin-500-italic.woff2?url";
+import displayViIt from "@fontsource/newsreader/files/newsreader-vietnamese-500-italic.woff2?url";
 import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
@@ -32,7 +37,11 @@ const ogImage = image ? new URL(image) : new URL("/og.png", Astro.site);
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <meta name="theme-color" content="#fbfbf9" />
+    <link rel="preload" href={displayLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={displayVi} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={displayLatinIt} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={displayViIt} as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#f1f0eb" />
     <meta property="og:type" content={ogType} />
     <meta property="og:locale" content="vi_VN" />
     <meta property="og:site_name" content={SITE.name} />

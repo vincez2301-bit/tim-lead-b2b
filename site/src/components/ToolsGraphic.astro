@@ -7,10 +7,12 @@ import similar from "../assets/img/ui-find-similar.png";
 import stems from "../assets/img/ui-stems.png";
 import team from "../assets/img/ui-team.png";
 
+import type { Tone } from "../data/tone";
 interface Props {
   title?: string;
+  tone?: Tone;
 }
-const { title = "Công cụ làm nhạc nền nhanh hơn" } = Astro.props;
+const { title = "Công cụ làm nhạc nền nhanh hơn", tone } = Astro.props;
 const tiles = [
   { img: plugin, label: "Plugin Premiere Pro", alt: "Giao diện plugin Epidemic Sound trong Adobe Premiere Pro", color: "blue" },
   { img: similar, label: "Tìm bài tương tự", alt: "Giao diện tìm bài nhạc tương tự với dạng sóng âm", color: "yellow" },
@@ -19,9 +21,9 @@ const tiles = [
 ];
 ---
 
-<section class="section" aria-labelledby="cong-cu">
+<section class:list={["section", tone && `tone-${tone}`]} aria-labelledby="cong-cu">
   <div class="wrap">
-    <h2 id="cong-cu" class="tools-title">{title}</h2>
+    <h2 id="cong-cu" class="tools-title" set:html={title} />
     <ul class="tiles">
       <li class="tile tile-studio">
         <Image src={studio} alt="Giao diện Epidemic Sound Studio với nút Create soundtrack" widths={[480, 800, 1100]} sizes="(max-width: 760px) 100vw, 600px" />
@@ -78,7 +80,7 @@ const tiles = [
     bottom: 0;
     padding: 10px 14px;
     background: var(--fg);
-    color: var(--bg);
+    color: var(--on-fg);
     font-size: 0.9rem;
     font-weight: 550;
   }

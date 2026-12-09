@@ -3,6 +3,7 @@
 // trước khi người xem bấm). Bấm thì thay bằng iframe youtube-nocookie; không có JS thì link mở YouTube.
 import { Image } from "astro:assets";
 import { SHOWREEL } from "../data/cases";
+import type { Tone } from "../data/tone";
 import rainbow from "../assets/img/tv-rainbow-sky.jpg";
 import newspaper from "../assets/img/newspaper-orange.jpg";
 import camcorder from "../assets/img/camcorder-blue.jpg";
@@ -16,19 +17,21 @@ interface Props {
   text?: string;
   /** Bộ ảnh bìa: chọn bộ không trùng ảnh đã có trên trang. */
   frames?: "home" | "business";
+  tone?: Tone;
 }
 const {
   title = "Showreel 2026",
   text = "Nhạc Epidemic Sound trong nội dung của các thương hiệu lớn.",
   frames: set = "home",
+  tone = "dark",
 } = Astro.props;
 const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead, camcorder, cameraGirl, turntable];
 ---
 
-<section class="reel-section" aria-labelledby="showreel-title">
+<section class:list={["reel-section", `tone-${tone}`]} aria-labelledby="showreel-title">
   <div class="wrap">
     <div class="reel-head">
-      <h2 id="showreel-title">{title}</h2>
+      <h2 id="showreel-title" set:html={title} />
       <p>{text}</p>
     </div>
     <div class="reel">
@@ -49,8 +52,6 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
 
 <style>
   .reel-section {
-    background: #121212;
-    color: #fbfbf9;
     padding-block: 104px;
   }
   .reel-head {
@@ -63,13 +64,13 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
   .reel-head h2 {
     margin: 0;
     font-size: clamp(3rem, 6vw + 1rem, 6.5rem);
-    line-height: 0.95;
-    letter-spacing: -0.055em;
+    line-height: 1;
+    letter-spacing: -0.03em;
   }
   .reel-head p {
     margin: 0;
     max-width: 40ch;
-    color: #b9b9b2;
+    color: var(--muted);
     font-size: 1.15rem;
     line-height: 1.55;
   }
@@ -122,7 +123,7 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
     transform: translate(-50%, -50%) scale(1.06);
   }
   .reel-poster:focus-visible {
-    outline: 3px solid #fbfbf9;
+    outline: 3px solid var(--fg);
     outline-offset: 4px;
   }
   .reel-caption {
@@ -134,6 +135,7 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
     align-items: baseline;
     padding: 14px 18px;
     background: #121212;
+    color: #ffffff;
     font-weight: 550;
   }
   .reel-src {

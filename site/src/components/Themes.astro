@@ -2,11 +2,16 @@
 // Lưới danh sách nhạc theo chủ đề (như trang chủ epidemicsound.com). Bấm mở danh sách trên epidemicsound.com.
 import { Image } from "astro:assets";
 import { THEMES, MUSIC_URL } from "../data/music";
+import type { Tone } from "../data/tone";
+interface Props {
+  tone?: Tone;
+}
+const { tone = "dark" } = Astro.props;
 ---
 
-<section class="themes" aria-labelledby="chu-de">
+<section class:list={["themes", `tone-${tone}`]} aria-labelledby="chu-de">
   <div class="wrap">
-    <h2 id="chu-de">Chọn nhạc theo chủ đề</h2>
+    <h2 id="chu-de">Chọn nhạc theo <em>chủ đề</em></h2>
     <p class="lead">Mỗi chủ đề là một danh sách nhạc do Epidemic Sound tuyển chọn.</p>
     <ul class="tgrid">
       {
@@ -30,16 +35,12 @@ import { THEMES, MUSIC_URL } from "../data/music";
 
 <style>
   .themes {
-    background: var(--fg);
-    color: var(--bg);
     padding-block: 96px;
   }
   .themes h2 {
-    color: var(--bg);
     margin: 0;
   }
   .themes .lead {
-    color: color-mix(in srgb, var(--bg) 72%, transparent);
     margin: 12px 0 40px;
   }
   .tgrid {
@@ -54,8 +55,8 @@ import { THEMES, MUSIC_URL } from "../data/music";
     display: block;
     overflow: hidden;
     border-radius: var(--ui-radius);
-    background: #26272b;
-    color: var(--bg);
+    background: var(--surface);
+    color: var(--fg);
     text-decoration: none;
   }
   .tcover {
@@ -72,10 +73,11 @@ import { THEMES, MUSIC_URL } from "../data/music";
   }
   .tname {
     display: block;
-    padding: 14px 16px 16px;
-    font-size: 1.15rem;
-    font-weight: 600;
-    letter-spacing: -0.01em;
+    padding: 12px 16px 16px;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 500;
+    line-height: 1.2;
   }
   .tcard:hover img {
     transform: scale(1.04);
@@ -99,13 +101,14 @@ import { THEMES, MUSIC_URL } from "../data/music";
     min-height: 44px;
     padding: 0 22px;
     border-radius: 999px;
-    background: var(--bg);
-    color: var(--fg);
+    background: var(--fg);
+    color: var(--on-fg);
     font-weight: 600;
     text-decoration: none;
   }
   .pill:hover {
     background: var(--c-yellow);
+    color: #121212;
   }
   .pill:focus-visible {
     outline: 2px solid var(--c-yellow);
