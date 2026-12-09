@@ -4,15 +4,29 @@ import Base from "../layouts/Base.astro";
 import Showreel from "../components/Showreel.astro";
 import Results from "../components/Results.astro";
 import Positioning from "../components/Positioning.astro";
-import ToolsGraphic from "../components/ToolsGraphic.astro";
+import VideoGrid from "../components/VideoGrid.astro";
+import { AI_VIDEOS } from "../data/videos";
 import Cta from "../components/Cta.astro";
 import Equalizer from "../components/Equalizer.astro";
 import Marquee from "../components/Marquee.astro";
 import { SITE, STATS } from "../data/site";
-import heroImg from "../assets/img/tv-head-green.jpg";
+import tvHead from "../assets/img/tv-head-green.jpg";
+import newspaper from "../assets/img/newspaper-orange.jpg";
+import turntable from "../assets/img/turntable-grey.jpg";
+import phone from "../assets/img/phone-collage-yellow.jpg";
+import thumbsUp from "../assets/img/thumbs-up-pink.jpg";
+import camcorder from "../assets/img/camcorder-blue.jpg";
+import rainbow from "../assets/img/tv-rainbow-sky.jpg";
 import businessImg from "../assets/img/clapperboard-orange.jpg";
 import creatorImg from "../assets/img/camera-girl-pink.jpg";
 import { ES_ORG, ldJson } from "../lib/jsonld";
+
+// Nền động đầu trang: 3 cột ảnh collage của Epidemic Sound trôi chậm (như ảnh GIF), có nút tạm dừng.
+const MOSAIC = [
+  [tvHead, newspaper, turntable],
+  [creatorImg, phone, thumbsUp],
+  [camcorder, rainbow, businessImg],
+];
 
 const ld = {
   "@context": "https://schema.org",
@@ -47,17 +61,22 @@ const ld = {
           <a class="link" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
         </div>
       </div>
-      <div class="media hero-media">
-        <Image
-          src={heroImg}
-          alt="Ảnh cắt ghép của Epidemic Sound: người mặc vest với đầu là chiếc tivi cũ, trên nền xanh lá"
-          widths={[480, 760, 1100]}
-          sizes="(max-width: 900px) 100vw, 520px"
-          loading="eager"
-          fetchpriority="high"
-        />
-      </div>
+
     </div>
+    <div class="hero-bg" aria-hidden="true">
+      {
+        MOSAIC.map((col) => (
+          <div class="mcol">
+            <div class="mtrack">
+              {[...col, ...col].map((img, j) => (
+                <Image src={img} alt="" widths={[240, 480]} sizes="(max-width: 900px) 30vw, 240px" loading={j < 2 ? "eager" : "lazy"} />
+              ))}
+            </div>
+          </div>
+        ))
+      }
+    </div>
+    <button class="hero-pause" type="button" data-pause>Tạm dừng</button>
   </section>
 
   <Marquee
@@ -119,7 +138,13 @@ const ld = {
 
   <Positioning />
 
-  <ToolsGraphic />
+  <VideoGrid
+    id="ai-moi"
+    title="Tính năng AI mới"
+    text="Tải video lên là có bản nháp nhạc nền. Đổi tâm trạng, thể loại của bài nhạc chỉ với vài cú bấm."
+    videos={AI_VIDEOS.slice(0, 3)}
+    more={{ href: "/video/", label: "Xem tất cả video" }}
+  />
 
   <Cta
     title="Thử nhạc trên chính video của bạn"
@@ -131,19 +156,101 @@ const ld = {
 
 <style>
   .hero {
-    padding-block: 56px 72px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding-block: 96px 112px;
   }
   .hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-    gap: 64px;
-    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-copy {
+    max-width: 560px;
   }
   .hero-copy .lead {
     max-width: 36ch;
   }
-  .hero-media {
+  /* Nền động: 3 cột ảnh, nghiêng nhẹ, mờ dần về phía chữ */
+  .hero-bg {
+    position: absolute;
+    z-index: 0;
+    top: -12%;
+    bottom: -12%;
+    right: -2%;
+    width: 52%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    transform: rotate(-7deg);
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, var(--bg) 44%, color-mix(in srgb, var(--bg) 0%, transparent) 64%),
+      linear-gradient(var(--bg), transparent 12%, transparent 88%, var(--bg));
+  }
+  .mtrack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .mtrack img {
+    display: block;
+    width: 100%;
     aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--ui-radius);
+  }
+  :global(.motion) .mtrack {
+    animation: mosaic-up 36s linear infinite;
+  }
+  :global(.motion) .mcol:nth-child(2) .mtrack {
+    animation-name: mosaic-down;
+    animation-duration: 44s;
+  }
+  :global(.motion) .mcol:nth-child(3) .mtrack {
+    animation-duration: 40s;
+  }
+  .hero.paused .mtrack {
+    animation-play-state: paused;
+  }
+  @keyframes mosaic-up {
+    to {
+      transform: translateY(calc(-50% - 8px));
+    }
+  }
+  @keyframes mosaic-down {
+    from {
+      transform: translateY(calc(-50% - 8px));
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  .hero-pause {
+    display: none;
+    position: absolute;
+    z-index: 3;
+    right: 24px;
+    bottom: 20px;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  :global(.motion) .hero-pause {
+    display: inline-flex;
+    align-items: center;
   }
 
   .stats-band {
@@ -207,17 +314,32 @@ const ld = {
   }
 
   @media (max-width: 900px) {
-    .hero-grid {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 40px;
+    .hero {
+      padding-block: 56px 0;
     }
-    .hero-media {
-      aspect-ratio: 4 / 3;
+    /* Điện thoại, máy tính bảng: nền động thành dải ảnh nghiêng dưới phần chữ */
+    .hero-bg {
+      position: relative;
+      top: auto;
+      bottom: auto;
+      right: auto;
+      width: auto;
+      height: 300px;
+      margin: 40px -10% 0;
+      overflow: hidden;
+      transform: rotate(-5deg);
+    }
+    .hero::after {
+      background: linear-gradient(var(--bg), transparent 6%, transparent 90%, var(--bg));
+    }
+    .hero-pause {
+      right: 16px;
+      bottom: 24px;
     }
   }
   @media (max-width: 760px) {
     .hero {
-      padding-block: 32px 56px;
+      padding-top: 32px;
     }
     .stats {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -233,3 +355,12 @@ const ld = {
     }
   }
 </style>
+
+<script>
+  // Nút tạm dừng nền động (chỉ hiện khi đang có chuyển động).
+  const btn = document.querySelector<HTMLButtonElement>("[data-pause]");
+  btn?.addEventListener("click", () => {
+    const paused = btn.closest(".hero")!.classList.toggle("paused");
+    btn.textContent = paused ? "Chạy tiếp" : "Tạm dừng";
+  });
+</script>

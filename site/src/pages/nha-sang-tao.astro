@@ -5,6 +5,8 @@ import Cta from "../components/Cta.astro";
 import { SITE } from "../data/site";
 import introImg from "../assets/img/camcorder-blue.jpg";
 import ToolsGraphic from "../components/ToolsGraphic.astro";
+import VideoGrid from "../components/VideoGrid.astro";
+import { AI_VIDEOS } from "../data/videos";
 
 const platforms = ["YouTube", "TikTok", "Facebook", "Instagram"];
 
@@ -71,6 +73,14 @@ import Equalizer from "../components/Equalizer.astro";
       </ol>
     </div>
   </section>
+
+  <VideoGrid
+    id="ai-moi"
+    title="Tính năng AI mới"
+    text="Studio làm bản nháp nhạc nền từ video. Adapt đổi tâm trạng hoặc thể loại của bài nhạc."
+    videos={AI_VIDEOS.slice(0, 3)}
+    more={{ href: "/video/", label: "Xem tất cả video" }}
+  />
 
   <ToolsGraphic title="Tìm và chỉnh nhạc nhanh hơn" />
 

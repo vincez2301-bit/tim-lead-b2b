@@ -22,6 +22,7 @@ export const NAV = [
   { href: "/nha-sang-tao/", label: "Nhà sáng tạo" },
   { href: "/bang-gia/", label: "Bảng giá" },
   { href: "/blog/", label: "Blog" },
+  { href: "/video/", label: "Video" },
   { href: "/cau-hoi-thuong-gap/", label: "Câu hỏi thường gặp" },
 ];
 

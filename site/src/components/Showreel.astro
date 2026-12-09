@@ -32,7 +32,7 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
       <p>{text}</p>
     </div>
     <div class="reel">
-      <a class="reel-poster" href={SHOWREEL.url} data-yt={SHOWREEL.id} data-title={SHOWREEL.title} rel="noopener">
+      <a class="reel-poster" href={SHOWREEL.url} data-yt={SHOWREEL.id} data-title={SHOWREEL.title} data-frame-class="reel-video" rel="noopener">
         <span class="reel-frames" aria-hidden="true">
           {frames.map((f) => <Image src={f} alt="" widths={[200, 400]} sizes="(max-width: 760px) 25vw, 300px" />)}
         </span>
@@ -44,20 +44,7 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
 </section>
 
 <script>
-  for (const a of document.querySelectorAll<HTMLAnchorElement>("a[data-yt]")) {
-    a.addEventListener("click", (e) => {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-      e.preventDefault();
-      const f = document.createElement("iframe");
-      f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0`;
-      f.title = a.dataset.title ?? "Showreel";
-      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-      f.allowFullscreen = true;
-      f.className = "reel-video";
-      a.replaceWith(f);
-      f.focus();
-    });
-  }
+  import "../scripts/yt-lite";
 </script>
 
 <style>

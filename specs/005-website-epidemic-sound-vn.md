@@ -126,3 +126,10 @@
 - Gói cá nhân và Business: nút "Dùng thử 30 ngày" sang epidemicsound.com. Business Plus và Enterprise: nút "Nhận tư vấn" về form (đội Việt Nam phụ trách).
 - Giá nằm một chỗ: `site/src/data/pricing.ts`. Đổi giá thì sửa tệp đó và ngày cập nhật.
 - [x] Lighthouse điện thoại trang Bảng giá 98, các mục khác 100; không tràn ngang ở 375px, 820–1440px; không lỗi trên trang.
+
+## Đợt 8 (09/12/2026, Việt: video Create it Anyway, clip Studio/Adapt, đầu trang sinh động hơn)
+- Trang **Video** (`/video/`, có trên menu): 6 clip tính năng AI (Studio, Adapt, trợ lý AI, Voices, chỉnh âm thanh bằng AI) và 8 tập loạt phim "Create it Anyway", lấy từ kênh YouTube chính thức. Tiêu đề dịch sang tiếng Việt; khi phát thì bật phụ đề, ưu tiên tiếng Việt.
+- Trang chủ: khối "Tính năng AI mới" (3 clip) thay khối công cụ; trang Nhà sáng tạo thêm 3 clip AI.
+- Video chỉ tải khi bấm (youtube-nocookie); ảnh bìa lấy từ YouTube (`i.ytimg.com`), không chép vào repo.
+- Đầu trang chủ: nền động bằng ảnh collage của Epidemic Sound trôi chậm (như ảnh GIF, nhưng nhẹ hơn và nét hơn), có nút "Tạm dừng"; tắt khi người xem bật "giảm chuyển động".
+- [x] Lighthouse điện thoại: trang chủ 97, Video 98; CLS 0; không tràn ngang; bấm video phát đúng chỗ.

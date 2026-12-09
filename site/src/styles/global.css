@@ -382,3 +382,13 @@ a:hover .media img {
 .c-blue {
   background: var(--c-blue);
 }
+
+/* iframe YouTube tạo khi bấm (scripts/yt-lite.ts) */
+.yt-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--ui-radius);
+  background: var(--fg);
+}

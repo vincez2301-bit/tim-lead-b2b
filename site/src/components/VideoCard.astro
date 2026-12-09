@@ -1,0 +1,88 @@
+---
+// Một video YouTube: ảnh bìa từ i.ytimg.com, bấm thì phát ngay tại chỗ (scripts/yt-lite.ts).
+import type { Video } from "../data/videos";
+
+type Props = Video;
+const { id, title, who, duration } = Astro.props;
+const label = `Xem video: ${who ? `${who}, ` : ""}${title} (${duration})`;
+---
+
+<li class="vcard">
+  <a class="vthumb" href={`https://www.youtube.com/watch?v=${id}`} data-yt={id} data-title={title} data-cc="vi" rel="noopener" aria-label={label}>
+    <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
+    <span class="vplay" aria-hidden="true"></span>
+    <span class="vdur" aria-hidden="true">{duration}</span>
+  </a>
+  <p class="vtitle">
+    {who && <span class="vwho">{who}</span>}
+    {title}
+  </p>
+</li>
+
+<script>
+  import "../scripts/yt-lite";
+</script>
+
+<style>
+  .vcard {
+    min-width: 0;
+  }
+  .vthumb {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: var(--ui-radius);
+    background: var(--fg);
+  }
+  .vthumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+  .vthumb:hover img {
+    transform: scale(1.04);
+  }
+  .vplay {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 56px;
+    height: 56px;
+    translate: -50% -50%;
+    border-radius: 50%;
+    background: var(--c-yellow);
+  }
+  .vplay::after {
+    content: "";
+    position: absolute;
+    left: 22px;
+    top: 17px;
+    border-style: solid;
+    border-width: 11px 0 11px 17px;
+    border-color: transparent transparent transparent var(--fg);
+  }
+  .vdur {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgb(0 0 0 / 0.75);
+    color: #fff;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .vtitle {
+    margin: 12px 0 0;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .vwho {
+    display: block;
+    color: var(--muted);
+    font-weight: 400;
+    font-size: 0.9rem;
+  }
+</style>

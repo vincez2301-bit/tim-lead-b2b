@@ -1,0 +1,66 @@
+---
+import VideoCard from "./VideoCard.astro";
+import type { Video } from "../data/videos";
+
+interface Props {
+  id: string;
+  title: string;
+  text?: string;
+  videos: Video[];
+  more?: { href: string; label: string };
+  surface?: boolean;
+}
+const { id, title, text, videos, more, surface } = Astro.props;
+---
+
+<section class:list={["section", { surface }]} aria-labelledby={id}>
+  <div class="wrap">
+    <div class="vhead">
+      <div>
+        <h2 id={id}>{title}</h2>
+        {text && <p class="lead">{text}</p>}
+      </div>
+      {more && <a class="link" href={more.href} rel={more.href.startsWith("http") ? "noopener" : undefined}>{more.label}</a>}
+    </div>
+    <ul class="vgrid">{videos.map((v) => <VideoCard {...v} />)}</ul>
+  </div>
+</section>
+
+<style>
+  .vhead {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  .vhead h2 {
+    margin: 0;
+  }
+  .vhead .lead {
+    margin: 12px 0 0;
+    max-width: 52ch;
+  }
+  .vgrid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+  @media (max-width: 900px) {
+    .vgrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 600px) {
+    .vhead {
+      flex-direction: column;
+      align-items: start;
+    }
+    .vgrid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
