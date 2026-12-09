@@ -1,0 +1,384 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import MusicThemes from "../components/MusicThemes.astro";
+import Cta from "../components/Cta.astro";
+import { SITE, STATS } from "../data/site";
+import heroImg from "../assets/img/tv-head-green.jpg";
+import businessImg from "../assets/img/clapperboard-orange.jpg";
+import creatorImg from "../assets/img/camera-girl-pink.jpg";
+import musicImg from "../assets/img/violin-yellow.jpg";
+import studioImg from "../assets/img/studio-create-soundtrack.jpg";
+import adaptImg from "../assets/img/waveform-hands-blue.jpg";
+
+const reasons = [
+  {
+    title: "Epidemic Sound sở hữu 100% quyền",
+    text: "Giấy phép được cấp trực tiếp, đã gồm quyền biểu diễn công cộng. Không qua tổ chức quản lý tập thể nào.",
+  },
+  {
+    title: "Nội dung đã đăng được cấp phép vĩnh viễn",
+    text: "Video đăng trong thời gian còn thuê bao vẫn hợp lệ sau khi bạn ngừng dùng dịch vụ.",
+  },
+  {
+    title: "Một giấy phép cho nhiều nền tảng",
+    text: "YouTube, TikTok, Facebook, podcast, website. Gói doanh nghiệp mở rộng sang truyền hình, OTT và sự kiện.",
+  },
+  {
+    title: "Nhạc do nghệ sĩ sáng tác",
+    text: "Kho nhạc không có bài do AI tạo. Nhiều nghệ sĩ trong kho từng đoạt giải Grammy.",
+  },
+];
+---
+
+<Base title={SITE.name}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Nhạc bản quyền cho mọi video</h1>
+        <p class="lead">
+          Giấy phép trực tiếp từ Epidemic Sound cho mạng xã hội, quảng cáo và truyền hình. Không trả thêm tiền tác quyền.
+        </p>
+        <div class="actions">
+          <a class="btn" href="/lien-he/">Nhận tư vấn</a>
+          <a class="link" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
+        </div>
+      </div>
+      <div class="media hero-media">
+        <Image
+          src={heroImg}
+          alt="Ảnh cắt ghép của Epidemic Sound: người mặc vest với đầu là chiếc tivi cũ, trên nền xanh lá"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 520px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-band" aria-label="Số liệu">
+    <div class="wrap">
+      <dl class="stats">
+        {
+          STATS.map((s) => (
+            <div>
+              <dt>{s.label}</dt>
+              <dd>{s.value}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="small muted source">Số liệu công bố trên epidemicsound.com.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Bạn dùng nhạc cho việc gì?</h2>
+      <div class="paths">
+        <a class="path path-wide" href="/doanh-nghiep/">
+          <div class="media">
+            <Image
+              src={businessImg}
+              alt="Ảnh cắt ghép: hai bàn tay cầm bảng clapper quay phim trên nền cam"
+              widths={[480, 800, 1200]}
+              sizes="(max-width: 760px) 100vw, 680px"
+            />
+          </div>
+          <h3>Đài truyền hình, agency, thương hiệu</h3>
+          <p>Gói theo số người dùng, số kênh và nơi phát. Ký hợp đồng trực tiếp, có người hỗ trợ tại Việt Nam.</p>
+          <span class="link">Giải pháp cho doanh nghiệp</span>
+        </a>
+        <a class="path" href="/nha-sang-tao/">
+          <div class="media">
+            <Image
+              src={creatorImg}
+              alt="Ảnh cắt ghép: cô gái cầm máy ảnh trên nền hồng và vàng"
+              widths={[400, 700, 1000]}
+              sizes="(max-width: 760px) 100vw, 480px"
+            />
+          </div>
+          <h3>YouTuber, TikToker, podcaster</h3>
+          <p>Thuê bao tháng hoặc năm, tải không giới hạn, kết nối kênh để không bị claim.</p>
+          <span class="link">Gói cho nhà sáng tạo</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface">
+    <div class="wrap why">
+      <div class="why-head">
+        <h2>Vì sao chọn Epidemic Sound</h2>
+        <p class="lead">Bạn trả phí gói. Đăng, phát và kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
+      </div>
+      <ul class="rule-list">
+        {
+          reasons.map((r) => (
+            <li>
+              <h3>{r.title}</h3>
+              <p>{r.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="nghe-thu">
+    <div class="wrap listen">
+      <div class="media listen-media">
+        <Image
+          src={musicImg}
+          alt="Ảnh cắt ghép: bàn tay sơn móng xanh cầm cần đàn violin, trên nền vàng"
+          widths={[400, 700, 1000]}
+          sizes="(max-width: 900px) 100vw, 420px"
+        />
+      </div>
+      <div>
+        <h2>Nghe thử theo chủ đề</h2>
+        <p class="lead">Nhạc cho bản tin, thể thao, phóng sự, TVC, vlog và Tết, chọn sẵn từ kho Epidemic Sound.</p>
+        <MusicThemes />
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface">
+    <div class="wrap">
+      <h2 class="section-title">Công cụ giúp làm nhạc nền nhanh hơn</h2>
+      <p class="lead tools-lead">Mọi bản nhạc vẫn đến từ kho do nghệ sĩ sáng tác và nằm trong giấy phép của bạn.</p>
+      <div class="bento">
+        <article class="cell cell-studio">
+          <div class="media">
+            <Image
+              src={studioImg}
+              alt="Giao diện Epidemic Sound Studio với nút Create soundtrack"
+              widths={[480, 800]}
+              sizes="(max-width: 760px) 100vw, 600px"
+            />
+          </div>
+          <div class="cell-text">
+            <h3>Studio</h3>
+            <p>Tải video lên, nhận bản nháp nhạc nền và hiệu ứng âm thanh khớp từng cảnh. Có plugin cho Premiere Pro và DaVinci Resolve.</p>
+          </div>
+        </article>
+        <article class="cell cell-adapt">
+          <div class="media">
+            <Image
+              src={adaptImg}
+              alt="Ảnh cắt ghép: các bàn tay quanh dải sóng âm trên nền xanh dương"
+              widths={[400, 700]}
+              sizes="(max-width: 760px) 100vw, 260px"
+            />
+          </div>
+          <div class="cell-text">
+            <h3>Adapt</h3>
+            <p>Chỉnh độ dài, cấu trúc và nhạc cụ của bài có sẵn cho vừa khung hình.</p>
+          </div>
+        </article>
+        <article class="cell cell-plain">
+          <h3>Assistant</h3>
+          <p>Mô tả dự án như khi trò chuyện, Assistant gợi ý bài phù hợp thay cho việc gõ từ khoá.</p>
+        </article>
+        <article class="cell cell-plain">
+          <h3>Epidemic Sound MCP</h3>
+          <p>Kết nối kho nhạc vào Claude, ChatGPT hoặc Cursor để tìm và cắt nhạc ngay trong cuộc trò chuyện.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 72px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .hero-copy .lead {
+    max-width: 36ch;
+  }
+  .hero-media {
+    aspect-ratio: 1 / 1;
+  }
+
+  .stats-band {
+    border-block: 1px solid var(--line);
+    padding-block: 36px 28px;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0;
+  }
+  .stats div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+  }
+  .stats dd {
+    margin: 0;
+    font-size: clamp(2rem, 2.4vw + 1rem, 3rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .stats dt {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    max-width: 22ch;
+  }
+  .source {
+    margin: 24px 0 0;
+  }
+
+  .section-title {
+    max-width: 20ch;
+    margin-bottom: 40px;
+  }
+  .paths {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 40px;
+    align-items: start;
+  }
+  .path {
+    display: block;
+    text-decoration: none;
+  }
+  .path .media {
+    aspect-ratio: 4 / 5;
+    margin-bottom: 22px;
+  }
+  .path-wide .media {
+    aspect-ratio: 4 / 3;
+  }
+  .path p {
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .path:hover h3 {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+  }
+
+  .why,
+  .listen {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+    align-items: start;
+  }
+  .why-head {
+    position: sticky;
+    top: 110px;
+  }
+  .listen-media {
+    aspect-ratio: 1 / 1;
+  }
+
+  .tools-lead {
+    margin-top: -24px;
+    margin-bottom: 40px;
+  }
+  .bento {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .cell {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+  }
+  .cell p {
+    margin: 0;
+    color: var(--muted);
+  }
+  .cell-text {
+    padding: 24px 28px 28px;
+  }
+  .cell-studio {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+  }
+  .cell-studio .media {
+    aspect-ratio: 5 / 3;
+  }
+  .cell-adapt {
+    grid-column: 3 / 5;
+    flex-direction: row;
+  }
+  .cell-adapt .media {
+    flex: 0 0 44%;
+    aspect-ratio: 1 / 1;
+  }
+  .cell-adapt .cell-text {
+    align-self: center;
+  }
+  .cell-plain {
+    justify-content: flex-end;
+    min-height: 220px;
+    padding: 28px;
+  }
+
+  @media (max-width: 900px) {
+    .hero-grid,
+    .why,
+    .listen {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+    .hero-media {
+      aspect-ratio: 4 / 3;
+    }
+    .why-head {
+      position: static;
+    }
+    .listen-media {
+      aspect-ratio: 16 / 9;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 32px 56px;
+    }
+    .stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 28px;
+    }
+    .paths {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 56px;
+    }
+    .path .media,
+    .path-wide .media {
+      aspect-ratio: 4 / 3;
+    }
+    .bento {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .cell-studio,
+    .cell-adapt {
+      grid-column: auto;
+      grid-row: auto;
+    }
+    .cell-adapt {
+      flex-direction: column;
+    }
+    .cell-plain {
+      min-height: 0;
+    }
+  }
+</style>

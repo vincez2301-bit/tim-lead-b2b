@@ -1,0 +1,258 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { SITE } from "../data/site";
+import introImg from "../assets/img/tv-rainbow-sky.jpg";
+import tvImg from "../assets/img/newspaper-orange.jpg";
+import agencyImg from "../assets/img/clapperboard-orange.jpg";
+import brandImg from "../assets/img/phone-collage-yellow.jpg";
+
+const broadcast = [
+  "Kho nhạc do Epidemic Sound sở hữu 100%, cấp phép cho mọi phương tiện và phân phối toàn cầu.",
+  "Không cần lập cue sheet cho từng chương trình, giảm giấy tờ và chi phí pháp lý.",
+  "Nhạc cho bản tin, thể thao, phóng sự, gameshow, promo và trailer, có stems và bản không lời.",
+  "Plugin cho Premiere Pro, After Effects, Audition và DaVinci Resolve Studio.",
+];
+
+const pairs = [
+  {
+    id: "agency",
+    img: agencyImg,
+    alt: "Ảnh cắt ghép: hai bàn tay cầm bảng clapper quay phim trên nền cam",
+    title: "Agency và đơn vị sản xuất",
+    intro: "Một giấy phép cho mọi nền tảng và mọi khách hàng.",
+    points: [
+      "Dùng một bài cho nhiều chiến dịch, kênh và thị trường.",
+      "Tìm nhạc theo bài tham khảo, video hoặc mô tả bằng lời.",
+      "Adapt chỉnh độ dài và cấu trúc cho vừa bản dựng; có stems.",
+    ],
+  },
+  {
+    id: "thuong-hieu",
+    img: brandImg,
+    alt: "Ảnh cắt ghép: bàn tay cầm điện thoại cùng son môi, tai nghe, bánh donut trên nền vàng và hồng",
+    title: "Thương hiệu",
+    intro: "Âm thanh nhất quán trên mọi điểm chạm, kể cả nội dung của KOL và KOC.",
+    points: [
+      "Nội dung của KOL, KOC được cấp phép dù đăng hay đăng lại ở đâu.",
+      "Soundproof rà soát nội dung đã đăng và thay nhạc rủi ro mà không phải quay lại.",
+      "Một đầu mối cấp phép, không phải xử lý quyền với từng cộng tác viên.",
+    ],
+  },
+];
+
+const rows = [
+  {
+    label: "Phù hợp với",
+    values: [
+      "Thương hiệu doanh thu dưới 10 triệu USD/năm; agency, đơn vị sản xuất dưới 5 triệu USD/năm",
+      "Doanh nghiệp doanh thu đến 25 triệu USD/năm",
+      "Doanh thu trên 25 triệu USD/năm, đài truyền hình, cơ quan nhà nước, nhu cầu riêng",
+    ],
+  },
+  { label: "Người dùng", values: ["2 người", "Tối đa 10 người", "Không giới hạn"] },
+  { label: "Kênh được bảo vệ mỗi nền tảng", values: ["3", "Tối đa 10", "Không giới hạn"] },
+  { label: "Quảng cáo trả phí, nội dung KOL", values: ["Có", "Có", "Có"] },
+  { label: "Phát sóng, OTT, sự kiện", values: ["Không", "Streaming và sự kiện trực tiếp", "Có, theo hợp đồng"] },
+  { label: "Hợp đồng", values: ["Theo gói", "Theo gói", "Tối thiểu 12 tháng"] },
+];
+
+const support = [
+  { title: "Người phụ trách riêng", text: "Cùng bạn lên kế hoạch để mọi nội dung được cấp phép đầy đủ." },
+  { title: "Tuyển chọn nhạc theo chương trình", text: "Gợi ý nhạc theo chiến dịch, mùa lễ và xây dựng âm thanh thương hiệu." },
+  { title: "Rà soát nội dung cũ", text: "Soundproof tìm nhạc chưa có bản quyền trên kênh của bạn và KOL, thay bằng nhạc đã cấp phép." },
+];
+---
+
+<Base
+  title="Giải pháp cho doanh nghiệp"
+  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam: một giấy phép, đã gồm mọi quyền, phân phối toàn cầu."
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Cho doanh nghiệp</span>
+        <h1>Một giấy phép cho mọi kênh phát hành</h1>
+        <p class="lead">Giấy phép may đo theo nhu cầu: mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
+        <div class="actions">
+          <a class="btn" href="/lien-he/">Nhận tư vấn</a>
+          <a class="link" href="#goi">So sánh các gói</a>
+        </div>
+      </div>
+      <div class="media hero-media">
+        <Image
+          src={introImg}
+          alt="Ảnh cắt ghép: chiếc tivi phát ra dải màu cầu vồng dưới bầu trời có mây và chim"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface" id="dai-truyen-hinh">
+    <div class="wrap broadcast">
+      <div class="media broadcast-media">
+        <Image
+          src={tvImg}
+          alt="Ảnh cắt ghép đen trắng: người đọc báo bên tách cà phê, trên nền cam"
+          widths={[480, 800, 1100]}
+          sizes="(max-width: 900px) 100vw, 520px"
+        />
+      </div>
+      <div>
+        <h2>Đài truyền hình và OTT</h2>
+        <p class="lead">Giấy phép đã gồm các quyền cần thiết để phát mọi lúc, mọi nơi, không phải báo cáo từng bài.</p>
+        <ul class="checks">{broadcast.map((p) => <li>{p}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap pairs">
+      {
+        pairs.map((s) => (
+          <article id={s.id}>
+            <div class="media pair-media">
+              <Image src={s.img} alt={s.alt} widths={[400, 700, 1000]} sizes="(max-width: 760px) 100vw, 560px" />
+            </div>
+            <h2 class="pair-title">{s.title}</h2>
+            <p class="lead">{s.intro}</p>
+            <ul class="checks">{s.points.map((p) => <li>{p}</li>)}</ul>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section surface" id="goi">
+    <div class="wrap">
+      <h2>So sánh các gói doanh nghiệp</h2>
+      <p class="lead">Liên hệ để nhận báo giá theo quy mô và nơi bạn phát hành.</p>
+      <div class="compare-scroll">
+        <table class="compare">
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">Business</th>
+              <th scope="col">Business Plus</th>
+              <th scope="col" class="hl">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              rows.map((r) => (
+                <tr>
+                  <th scope="row">{r.label}</th>
+                  {r.values.map((v, i) => (
+                    <td class:list={{ hl: i === 2 }}>{v}</td>
+                  ))}
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted note">
+        Tóm tắt từ trang công khai của Epidemic Sound. Phạm vi chính xác theo
+        <a href={SITE.legalUrl} rel="noopener">điều khoản chính thức</a> và hợp đồng ký với bạn.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap support">
+      <h2>Sau khi ký hợp đồng</h2>
+      <ul class="rule-list">
+        {
+          support.map((s) => (
+            <li>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <Cta title="Trao đổi về nhu cầu của đơn vị bạn" />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 80px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 14ch;
+  }
+  .hero-media {
+    aspect-ratio: 1 / 1;
+  }
+  .broadcast {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .broadcast-media {
+    aspect-ratio: 1 / 1;
+  }
+  .pairs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+  }
+  .pair-media {
+    aspect-ratio: 3 / 2;
+    margin-bottom: 28px;
+  }
+  .pair-title {
+    font-size: clamp(1.6rem, 1.2vw + 1rem, 2.1rem);
+  }
+  .compare {
+    margin-top: 32px;
+    min-width: 680px;
+  }
+  .compare .hl {
+    background: var(--bg);
+    padding-left: 18px;
+  }
+  .note {
+    margin-top: 20px;
+  }
+  .support {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+  }
+  @media (max-width: 900px) {
+    .hero-grid,
+    .broadcast,
+    .support {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+    .hero-media {
+      aspect-ratio: 4 / 3;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 32px 56px;
+    }
+    .pairs {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 64px;
+    }
+  }
+</style>

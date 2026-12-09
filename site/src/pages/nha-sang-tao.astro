@@ -1,0 +1,272 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { SITE } from "../data/site";
+import introImg from "../assets/img/camcorder-blue.jpg";
+import toolsImg from "../assets/img/turntable-grey.jpg";
+
+const steps = [
+  { title: "Đăng ký dùng thử", text: "Chọn gói trên epidemicsound.com, dùng thử miễn phí trước khi trả phí." },
+  { title: "Kết nối kênh", text: "Kết nối YouTube, TikTok, Facebook, Instagram với tài khoản để nội dung được cấp phép." },
+  { title: "Tải nhạc và đăng", text: "Tải không giới hạn nhạc và hiệu ứng âm thanh, đăng và kiếm tiền như bình thường." },
+];
+
+const rows = [
+  { label: "Phù hợp với", values: ["Cá nhân làm nội dung cho kênh của mình", "Freelancer, người làm nghề", "Nhà sáng tạo có đội nhóm, phát hành lên OTT"] },
+  { label: "Kiếm tiền trên", values: ["1 kênh mỗi nền tảng", "3 kênh mỗi nền tảng", "3 kênh mỗi nền tảng"] },
+  { label: "Nội dung tài trợ, boost", values: ["Có", "Có", "Có"] },
+  { label: "Quảng cáo trả phí", values: ["Không", "Có", "Có"] },
+  { label: "Làm nội dung cho khách hàng", values: ["Không", "Có", "Có"] },
+  { label: "Phát hành lên OTT", values: ["Không", "Không", "Có"] },
+  { label: "Thành viên", values: ["1", "1", "2"] },
+];
+
+const tools = [
+  { title: "Studio", text: "Tải video (MP4, MOV, WebM, tối đa 4 phút) để nhận bản nháp nhạc nền và hiệu ứng khớp từng cảnh." },
+  { title: "Adapt", text: "Cắt bài thành 15, 30, 60 giây hoặc độ dài tuỳ chọn, đổi cảm xúc, bỏ lời. Mỗi tháng có sẵn credit." },
+  { title: "Assistant", text: "Mô tả cảnh quay hoặc bài tham khảo bằng lời để nhận gợi ý nhạc. Có trong mọi gói." },
+];
+
+const faqs = [
+  {
+    q: "Huỷ gói thì video đã đăng có bị claim không?",
+    a: "Không. Nội dung đăng trong thời gian còn thuê bao được cấp phép vĩnh viễn. Sau khi hết hạn, bạn không dùng nhạc cho nội dung mới được nữa.",
+  },
+  { q: "Video kiếm tiền có phải trả thêm không?", a: "Không. Bạn chỉ trả phí thuê bao; đăng và kiếm tiền không phát sinh thêm chi phí." },
+  { q: "Dùng nhạc cho quảng cáo được không?", a: "Được với gói Pro trở lên. Gói Creator dành cho nội dung trên kênh của bạn, kể cả nội dung tài trợ." },
+  { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Toàn bộ nhạc do nghệ sĩ sáng tác. Công cụ AI chỉ giúp tìm và chỉnh nhạc có sẵn trong kho." },
+];
+---
+
+<Base
+  title="Dành cho nhà sáng tạo"
+  description="Nhạc bản quyền cho YouTuber, TikToker, podcaster tại Việt Nam: hơn 55.000 bản nhạc, 250.000 hiệu ứng âm thanh, kết nối kênh để tránh bị claim."
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Cho nhà sáng tạo</span>
+        <h1>Làm video hay hơn, không lo bị claim</h1>
+        <p class="lead">Hơn 55.000 bản nhạc và 250.000 hiệu ứng âm thanh, tải không giới hạn. Kết nối kênh một lần là xong.</p>
+        <div class="actions">
+          <a class="btn" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
+          <a class="link" href="#goi">So sánh các gói</a>
+        </div>
+      </div>
+      <div class="media hero-media">
+        <Image
+          src={introImg}
+          alt="Ảnh cắt ghép: người đàn ông đội mũ cầm máy quay cầm tay, trên nền xanh dương và cam"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight steps-band">
+    <div class="wrap">
+      <ol class="steps">
+        {
+          steps.map((s, i) => (
+            <li>
+              <span class="num" aria-hidden="true">{i + 1}</span>
+              <h2 class="step-title">{s.title}</h2>
+              <p>{s.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section surface" id="goi">
+    <div class="wrap">
+      <h2>So sánh các gói cá nhân</h2>
+      <p class="lead">Mọi gói đều tải không giới hạn và có bảo vệ bản quyền. Gói tháng huỷ được bất cứ lúc nào.</p>
+      <div class="compare-scroll">
+        <table class="compare">
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">Creator</th>
+              <th scope="col">Pro</th>
+              <th scope="col">Pro Plus</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              rows.map((r) => (
+                <tr>
+                  <th scope="row">{r.label}</th>
+                  {r.values.map((v) => (
+                    <td>{v}</td>
+                  ))}
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <a class="link" href={SITE.creatorUrl} rel="noopener">Xem giá trên epidemicsound.com</a>
+        <a class="link" href="/doanh-nghiep/">Làm cho công ty hoặc agency?</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap tools">
+      <div>
+        <h2>Tìm và chỉnh nhạc nhanh hơn</h2>
+        <ul class="rule-list">
+          {
+            tools.map((t) => (
+              <li>
+                <h3>{t.title}</h3>
+                <p>{t.text}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="media tools-media">
+        <Image
+          src={toolsImg}
+          alt="Ảnh cắt ghép: bàn tay đặt kim lên đĩa than trên mâm đĩa màu cam"
+          widths={[400, 700, 1000]}
+          sizes="(max-width: 900px) 100vw, 460px"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface" id="cau-hoi">
+    <div class="wrap">
+      <h2>Câu hỏi của nhà sáng tạo</h2>
+      <dl class="qa">
+        {
+          faqs.map((f) => (
+            <div>
+              <dt>{f.q}</dt>
+              <dd>{f.a}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <a class="link" href="/cau-hoi-thuong-gap/">Xem tất cả câu hỏi</a>
+    </div>
+  </section>
+
+  <Cta
+    title="Dùng thử trước khi trả phí"
+    text="Đăng ký trên trang chính thức của Epidemic Sound. Cần nhiều tài khoản cho công ty hoặc MCN thì liên hệ chúng tôi."
+    primary={{ href: SITE.creatorUrl, label: "Dùng thử miễn phí", external: true }}
+    secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
+  />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 72px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 13ch;
+  }
+  .hero-media {
+    aspect-ratio: 1 / 1;
+  }
+  .steps-band {
+    border-top: 1px solid var(--line);
+  }
+  .steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+  }
+  .num {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 3.2rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    font-variant-numeric: tabular-nums;
+  }
+  .step-title {
+    font-size: 1.3rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  .steps p {
+    margin: 0;
+    color: var(--muted);
+  }
+  .compare {
+    margin-top: 32px;
+    min-width: 640px;
+  }
+  .tools {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .tools h2 {
+    margin-bottom: 32px;
+  }
+  .tools-media {
+    aspect-ratio: 1 / 1;
+  }
+  .qa {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 56px;
+    margin: 36px 0 28px;
+  }
+  .qa dt {
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  .qa dd {
+    margin: 0;
+    color: var(--muted);
+    max-width: 52ch;
+  }
+  @media (max-width: 900px) {
+    .hero-grid,
+    .tools {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+    .hero-media {
+      aspect-ratio: 4 / 3;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 32px 56px;
+    }
+    .steps,
+    .qa {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .steps {
+      gap: 32px;
+    }
+  }
+</style>

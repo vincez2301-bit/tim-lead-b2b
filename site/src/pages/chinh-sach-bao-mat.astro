@@ -1,0 +1,110 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../data/site";
+
+const updated = "09/12/2026";
+---
+
+<Base
+  title="Chính sách bảo mật"
+  description="Cách website Epidemic Sound Việt Nam thu thập, sử dụng và bảo vệ thông tin bạn gửi qua form liên hệ."
+>
+  <section class="section">
+    <div class="wrap prose">
+      <h1>Chính sách bảo mật</h1>
+      <p class="small muted">Cập nhật: {updated}</p>
+
+      <p>
+        Website này giới thiệu sản phẩm của Epidemic Sound tới khách hàng tại Việt Nam và nhận yêu cầu tư vấn. Chính sách dưới
+        đây giải thích thông tin nào được thu thập qua website, dùng vào việc gì và quyền của bạn, theo Nghị định 13/2023/NĐ-CP
+        về bảo vệ dữ liệu cá nhân.
+      </p>
+      <p>
+        Khi bạn đăng ký hoặc dùng dịch vụ trên epidemicsound.com, việc xử lý dữ liệu tuân theo{" "}
+        <a href={SITE.privacyUrl} rel="noopener">Chính sách quyền riêng tư chính thức của Epidemic Sound</a>.
+      </p>
+
+      <h2>1. Thông tin được thu thập</h2>
+      <ul>
+        <li>Thông tin bạn tự điền vào form liên hệ: họ tên, email, công ty, chức vụ, số điện thoại (không bắt buộc), nhóm khách hàng và nội dung nhu cầu.</li>
+        <li>
+          Địa chỉ IP khi gửi form, chỉ dùng tạm thời để chặn gửi rác và không được lưu cùng nội dung bạn gửi.
+        </li>
+      </ul>
+      <p>Website không dùng cookie theo dõi, không gắn công cụ quảng cáo hay đo lường hành vi người dùng.</p>
+
+      <h2>2. Mục đích sử dụng</h2>
+      <ul>
+        <li>Liên hệ lại để tư vấn, gửi báo giá và thông tin về gói dịch vụ bạn quan tâm.</li>
+        <li>Chăm sóc khách hàng sau khi bạn trở thành khách hàng của Epidemic Sound.</li>
+      </ul>
+      <p>Thông tin của bạn không được bán hay cho bên thứ ba dùng vào mục đích tiếp thị của họ.</p>
+
+      <h2>3. Cách thông tin được xử lý và lưu trữ</h2>
+      <p>
+        Nội dung form được gửi qua dịch vụ gửi email tới hộp thư công việc của đội ngũ Epidemic Sound phụ trách thị trường Việt
+        Nam. Website không lưu thông tin này trong cơ sở dữ liệu riêng. Dịch vụ email và hộp thư có thể đặt máy chủ ở ngoài
+        Việt Nam; khi gửi form và đồng ý với chính sách này, bạn đồng ý với việc chuyển dữ liệu đó ra nước ngoài cho mục đích
+        nêu ở mục 2.
+      </p>
+      <p>
+        Thông tin được giữ trong thời gian cần thiết để tư vấn và chăm sóc khách hàng, và được xoá khi bạn yêu cầu hoặc khi
+        không còn cần thiết.
+      </p>
+
+      <h2>4. Quyền của bạn</h2>
+      <p>Bạn có quyền:</p>
+      <ul>
+        <li>được biết, truy cập và yêu cầu chỉnh sửa thông tin của mình;</li>
+        <li>rút lại sự đồng ý, yêu cầu xoá hoặc hạn chế xử lý thông tin;</li>
+        <li>phản đối việc dùng thông tin để gửi thông tin tiếp thị;</li>
+        <li>khiếu nại theo quy định của pháp luật Việt Nam.</li>
+      </ul>
+      <p>
+        Để thực hiện các quyền trên, hãy{" "}
+        {
+          SITE.contactEmail ? (
+            <>
+              gửi email tới <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+            </>
+          ) : (
+            <>
+              gửi yêu cầu qua <a href="/lien-he/">trang liên hệ</a>
+            </>
+          )
+        }. Chúng tôi phản hồi trong thời hạn pháp luật quy định.
+      </p>
+
+      <h2>5. Thay đổi chính sách</h2>
+      <p>Chính sách có thể được cập nhật khi website thay đổi cách thu thập thông tin. Ngày cập nhật mới nhất ghi ở đầu trang.</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .prose {
+    max-width: 780px;
+  }
+  .prose h1 {
+    margin-bottom: 8px;
+  }
+  .prose h2 {
+    font-size: 1.35rem;
+    margin-top: 40px;
+    margin-bottom: 12px;
+  }
+  .prose ul {
+    padding-left: 22px;
+  }
+  .prose li + li {
+    margin-top: 6px;
+  }
+  .prose a {
+    color: var(--fg);
+    font-weight: 550;
+  }
+  .prose p,
+  .prose li {
+    color: var(--muted);
+  }
+</style>
