@@ -97,7 +97,7 @@
 ## Đợt 3 (09/12/2026, Việt góp ý: quá nhiều chữ, thêm đồ hoạ)
 - **Bớt chữ:** trang chủ, Doanh nghiệp, Nhà sáng tạo giảm khoảng 40% số từ; câu dài thành nhãn ngắn.
 - **Đồ hoạ:** ảnh giao diện thật của Epidemic Sound (Studio, plugin Premiere, tìm bài tương tự, stems, làm việc nhóm); 3 bước bắt đầu thành sơ đồ màu; bảng so với cách khách đang làm (không nêu tên đối thủ).
-- **Thử nhạc:** form liên hệ thêm loại "Thử nhạc trên video" với ô link video; email báo về như form tư vấn.
+- **Thử nhạc:** form liên hệ thêm loại "Thử nhạc trên video" với ô link video; email báo về như form tư vấn. Chính sách bảo mật ghi thêm link video.
 - **Cho AI đọc (B2A):** `/llms.txt` và JSON-LD trang chủ.
 
 ### Nghiệm thu đợt 3
