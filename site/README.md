@@ -22,8 +22,10 @@ npm test && npm run build
 
 ## Triển khai lên Vercel (một lần)
 
-1. Vercel → **Add New → Project** → chọn repo này.
-2. **Root Directory:** `site`. Framework: Astro (tự nhận). Build: `npm run build`, Output: `dist`.
+Website nằm ở nhánh riêng `website-es-vn`, không ở `main`.
+
+1. Vercel → **Add New → Project** → chọn repo này. Màn hình import duyệt nhánh `main` (không có `site/`): nếu không chọn được Root Directory `site` thì cứ import, lần build đầu báo lỗi, bỏ qua.
+2. Settings → Build and Deployment → **Root Directory** = `site`. Framework: Astro (tự nhận). Build: `npm run build`, Output: `dist`.
 3. **Environment Variables** (Production và Preview):
 
    | Biến | Bắt buộc | Ghi chú |
@@ -38,9 +40,9 @@ npm test && npm run build
    | `CONTACT_DRY_RUN` | không | `1` để thử form mà không gửi email. |
 
    Các biến `PUBLIC_*` và `SITE_URL` được đưa vào lúc build: đổi xong phải **Redeploy**.
-4. Website nằm ở nhánh riêng `website-es-vn`, không ở `main`. Lần import đầu Vercel build `main` (không có `site/`) nên báo lỗi: bỏ qua.
-5. Settings → Git (giao diện mới: Environments → Production): **Production Branch** = `website-es-vn`.
-6. Deployments → **Create Deployment** → nhập `website-es-vn`. Từ đó mỗi lần push nhánh này có thay đổi trong `site/` thì Vercel tự deploy. Nhánh `claude/**` không tự deploy.
+4. Settings → Environments → Production → **Branch Tracking** = `website-es-vn`.
+5. Settings → Git → **Ignored Build Step** = "Only build production", để các lần push code Bigfish lên `main` hoặc `claude/**` không build website. Nếu commit Bigfish vẫn hiện dấu đỏ "Vercel" trên GitHub thì xem lại bước này.
+6. Deployments → **Create Deployment** → nhập `website-es-vn`. Từ đó mỗi lần push nhánh này có thay đổi trong `site/` thì Vercel tự deploy.
 
 ### Lưu ý Resend
 
