@@ -10,6 +10,12 @@ import { SOURCE_LABEL, canEmail, getContactRoles, rankContacts } from "../lib/co
 import type { ContactSource } from "../lib/db-types";
 import { SEGMENTS, SEGMENT_LABEL, errMsg, fmtDate } from "../lib/format";
 import {
+  SPICED_FIELDS,
+  cleanSpiced,
+  closeFromCritical,
+  closeLeadDays,
+  spicedReminder,
+  type Spiced,
   BILLING_LABEL,
   REASON_TOPICS,
   foldVi,
@@ -178,6 +184,10 @@ export function DealPanel({
 
   async function patch(p: Partial<Deal>, msg?: string) {
     if (!deal) return;
+    if (p.stage === "proposal" && deal.stage !== "proposal") {
+      const r = spicedReminder(deal.spiced);
+      if (r) msg = `${msg ?? "Đã chuyển sang Đề xuất."}${r}`;
+    }
     setBusy(true);
     setError(null);
     const { error } = await supabase.from("deals").update(p).eq("id", deal.id);
@@ -225,6 +235,11 @@ export function DealPanel({
                     <Link to={`/companies/${deal.company_id}`} className="row">
                       Tín hiệu <ExternalLink size={13} aria-hidden="true" />
                     </Link>
+                    {PREP_STAGES.includes(deal.stage) && (
+                      <a href={`/deals/${deal.id}/chuan-bi`} target="_blank" rel="noopener" className="row">
+                        Chuẩn bị gọi <ExternalLink size={13} aria-hidden="true" />
+                      </a>
+                    )}
                     <ScorePill score={deal.score} />
                   </div>
                 </div>
@@ -345,6 +360,9 @@ export function DealPanel({
                     Không phù hợp…
                   </button>
                 </div>
+              )}
+              {tab === "qualify" && !["new", "research", "outreach"].includes(deal.stage) && (
+                <SpicedBlock deal={deal} busy={busy} patch={patch} />
               )}
               {tab === "qualify" && (
                 <QualifyTab deal={deal} criteria={criteria} busy={busy} patch={patch} reload={load} onChanged={onChanged} setError={setError} cadenceFirst={cadence[0]?.title} />
@@ -543,6 +561,74 @@ function QualifyTab({
   );
 }
 
+// ------------------------------------------------------------------ SPICED (spec 006)
+/** Giai đoạn có nút "Chuẩn bị gọi". */
+const PREP_STAGES: Stage[] = ["connected", "meeting", "proposal"];
+
+function SpicedBlock({
+  deal,
+  busy,
+  patch,
+}: {
+  deal: DealRow;
+  busy: boolean;
+  patch: (p: Partial<Deal>, msg?: string) => Promise<void>;
+}) {
+  const [s, setS] = useState<Spiced>(deal.spiced ?? {});
+  useEffect(() => setS(deal.spiced ?? {}), [deal.spiced]);
+  const clean = cleanSpiced(s);
+  const dirty = JSON.stringify(clean) !== JSON.stringify(cleanSpiced(deal.spiced));
+  const suggested = clean.critical_date ? closeFromCritical(clean.critical_date, deal.segment) : null;
+  const set = (k: keyof Spiced) => (e: { target: { value: string } }) => setS((x) => ({ ...x, [k]: e.target.value }));
+
+  return (
+    <section className="spiced stack" aria-labelledby="spiced-title">
+      <div className="row space-between">
+        <strong id="spiced-title">Ghi chú sau buổi trao đổi (SPICED)</strong>
+        <span className="small muted">Chỉ dùng nội bộ, không gửi khách.</span>
+      </div>
+      {SPICED_FIELDS.map((f) => (
+        <div key={f.key} className="spiced-field">
+          <label>
+            <span>
+              <b className="spiced-letter">{f.letter}</b> {f.label}
+            </span>
+            <textarea rows={2} maxLength={500} value={s[f.key] ?? ""} placeholder={f.hint} onChange={set(f.key)} />
+          </label>
+          {f.key === "critical_event" && (
+            <div className="row">
+              <label className="row nowrap">
+                Ngày
+                <input type="date" value={s.critical_date ?? ""} onChange={set("critical_date")} />
+              </label>
+              {suggested && (
+                <button
+                  type="button"
+                  className="btn-sm"
+                  disabled={busy || deal.expected_close === suggested}
+                  onClick={() =>
+                    void patch(
+                      { spiced: clean, expected_close: suggested },
+                      `Ngày chốt dự kiến: ${fmtDay(suggested)} (${closeLeadDays(deal.segment)} ngày trước mốc).`,
+                    )
+                  }
+                >
+                  {deal.expected_close === suggested ? `Ngày chốt: ${fmtDay(suggested)}` : `Dùng làm ngày chốt: ${fmtDay(suggested)}`}
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+      ))}
+      <div className="row">
+        <button type="button" className="btn-primary" disabled={busy || !dirty} onClick={() => void patch({ spiced: clean }, "Đã lưu ghi chú SPICED.")}>
+          Lưu ghi chú
+        </button>
+      </div>
+    </section>
+  );
+}
+
 // ------------------------------------------------------------------ Điểm chạm
 function TouchesTab({
   deal,
@@ -677,6 +763,7 @@ function TouchesTab({
       }
       if (a.patch) p = { ...p, ...a.patch };
       if (a.msg) msg = a.msg;
+      if (p.stage === "proposal" && deal.stage !== "proposal") msg += spicedReminder(deal.spiced);
       const up = await supabase.from("deals").update(p).eq("id", deal.id);
       if (up.error) throw up.error;
       setNote("");

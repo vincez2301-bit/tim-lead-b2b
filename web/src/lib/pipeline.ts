@@ -29,6 +29,8 @@ export interface Deal {
   owner_id: string | null;
   tier: Tier | null;
   qualification: Record<string, Answer>;
+  /** Ghi chú SPICED sau buổi trao đổi (spec 006). Chỉ dùng nội bộ. */
+  spiced: Spiced;
   next_action: string | null;
   next_action_at: string | null;
   cadence_started_at: string | null;
@@ -891,4 +893,79 @@ export function stageAfterStep(stage: Stage, step: number | null, outcome: Outco
 export function closeDue(prev: CadenceStep | null, next: CadenceStep): string {
   const gap = prev ? next.day - prev.day : 1;
   return addDays(todayIso(), Math.min(CLOSE_MAX_GAP, Math.max(1, gap)));
+}
+
+// ------------------------------------------------------------------ SPICED (spec 006, chỉ dùng nội bộ)
+export type SpicedKey = "situation" | "pain" | "impact" | "critical_event" | "decision";
+export type Spiced = Partial<Record<SpicedKey, string>> & { critical_date?: string };
+
+export const SPICED_FIELDS: { key: SpicedKey; letter: string; label: string; hint: string; ask: string }[] = [
+  {
+    key: "situation",
+    letter: "S",
+    label: "Hiện trạng",
+    hint: "Đang làm nhạc thế nào, bao nhiêu video mỗi tháng, đăng ở đâu.",
+    ask: "Hiện đội mình chọn nhạc cho video thế nào, mỗi tháng khoảng bao nhiêu video, đăng ở đâu?",
+  },
+  {
+    key: "pain",
+    letter: "P",
+    label: "Vấn đề",
+    hint: "Bị claim, bị tắt tiếng, mất thời gian tìm nhạc…",
+    ask: "Khó nhất với nhạc nền hiện nay là gì: bị claim, bị tắt tiếng hay mất thời gian tìm nhạc?",
+  },
+  {
+    key: "impact",
+    letter: "I",
+    label: "Ảnh hưởng",
+    hint: "Con số nếu có: số giờ, số tiền, số video bị chặn.",
+    ask: "Việc đó tốn của đội bao nhiêu giờ, hoặc bao nhiêu video bị chặn mỗi tháng?",
+  },
+  {
+    key: "critical_event",
+    letter: "CE",
+    label: "Mốc thời gian",
+    hint: "Việc phải xong trước: ra mắt chiến dịch, hết hợp đồng cũ, mùa Tết…",
+    ask: "Có dự án hay chiến dịch nào cần có nhạc trước một ngày cụ thể không?",
+  },
+  {
+    key: "decision",
+    letter: "D",
+    label: "Quyết định",
+    hint: "Ai duyệt, quy trình duyệt, cần giấy tờ gì.",
+    ask: "Ngoài anh/chị, ai sẽ cùng duyệt và cần những giấy tờ gì?",
+  },
+];
+
+/** Bỏ khoảng trắng thừa và ô trống để lưu gọn. */
+export function cleanSpiced(s: Spiced | null | undefined): Spiced {
+  const out: Spiced = {};
+  for (const [k, v] of Object.entries(s ?? {})) {
+    const t = typeof v === "string" ? v.trim() : "";
+    if (t) out[k as keyof Spiced] = t;
+  }
+  return out;
+}
+
+/** Các ý SPICED còn trống. Mốc thời gian tính là có khi đã ghi việc hoặc ngày. */
+export function spicedMissing(s: Spiced | null | undefined) {
+  const c = cleanSpiced(s);
+  return SPICED_FIELDS.filter((f) => !(c[f.key] || (f.key === "critical_event" && c.critical_date)));
+}
+
+/** Câu nhắc thêm vào thông báo khi deal sang Đề xuất mà SPICED còn trống ("" nếu đủ). */
+export function spicedReminder(s: Spiced | null | undefined): string {
+  const miss = spicedMissing(s);
+  return miss.length ? ` Chưa ghi đủ SPICED (${miss.map((f) => f.label.toLowerCase()).join(", ")}): điền ở tab Đánh giá.` : "";
+}
+
+/** Số ngày lùi trước mốc của khách để ra ngày chốt dự kiến: đài truyền hình ký lâu hơn. */
+export function closeLeadDays(segment: Segment | null): number {
+  return segment === "broadcaster" ? 30 : 14;
+}
+
+/** Ngày chốt dự kiến gợi ý từ ngày mốc, không sớm hơn hôm nay. */
+export function closeFromCritical(criticalDate: string, segment: Segment | null, today = todayIso()): string {
+  const d = addDays(criticalDate, -closeLeadDays(segment));
+  return d < today ? today : d;
 }

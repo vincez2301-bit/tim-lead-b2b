@@ -2870,6 +2870,82 @@ select.quote-add {
 .quote-sign .sign-space {
   height: 2.2cm;
 }
+/* Trang chuẩn bị gọi (spec 006): cùng khổ A4 với báo giá, chữ nhỏ hơn để vừa 1 trang. */
+.prep-doc {
+  font-size: 9.5pt;
+  line-height: 1.4;
+  padding: 12mm 14mm;
+}
+.prep-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #111;
+}
+.prep-head h1 {
+  margin: 0;
+  font-size: 15pt;
+  color: #111;
+}
+.prep-meta {
+  text-align: right;
+}
+.prep-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 1.2rem;
+}
+.prep-doc h2 {
+  margin: 0.7rem 0 0.2rem;
+  font-size: 10pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.prep-doc p {
+  margin: 0.15rem 0;
+}
+.prep-list {
+  margin: 0.1rem 0;
+  padding-left: 1.1rem;
+}
+.prep-sub {
+  font-weight: 600;
+}
+.prep-spiced {
+  margin: 0;
+}
+.prep-spiced > div {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid #ddd;
+}
+.prep-spiced dt {
+  font-weight: 600;
+}
+.prep-spiced dd {
+  margin: 0;
+}
+/* Khối SPICED trong panel deal */
+.spiced {
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+.spiced-field label {
+  display: grid;
+  gap: 0.25rem;
+}
+.spiced-field .row {
+  margin-top: 0.35rem;
+}
+.spiced-letter {
+  display: inline-block;
+  min-width: 1.8rem;
+}
 @media (max-width: 640px) {
   .print-page {
     padding: 0.5rem;
@@ -2887,6 +2963,16 @@ select.quote-add {
     font-size: 9.5pt;
   }
   .quote-meta {
+    text-align: left;
+  }
+  .prep-grid,
+  .prep-spiced > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .prep-head {
+    flex-direction: column;
+  }
+  .prep-meta {
     text-align: left;
   }
 }

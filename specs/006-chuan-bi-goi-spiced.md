@@ -1,6 +1,6 @@
 # 006 — Trang chuẩn bị 1 trang + ghi chú SPICED
 
-- **Trạng thái:** Nháp <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
+- **Trạng thái:** Đã duyệt (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
 ## Vấn đề / mục tiêu
@@ -61,6 +61,12 @@ Mục tiêu:
 - Đài truyền hình lùi 30 ngày trước mốc; nhóm khác 14 ngày.
 
 ## Kế hoạch (Claude điền sau khi duyệt)
-- **Tệp sửa:** …
-- **Thứ tự làm:** …
-- **Kiểm tra:** …
+- **Tệp sửa:**
+  - `supabase/migrations/20261209000100_spiced.sql`: cột `deals.spiced`, hàm kiểm tra `spiced_ok`, quyền sửa cột, tạo lại view `deal_board`.
+  - `tests/sql/99c_spiced_test.sql`.
+  - `web/src/lib/pipeline.ts`: kiểu `Spiced`, câu hỏi gợi ý, `spicedMissing`, `spicedReminder`, `closeFromCritical`.
+  - `web/src/components/DealPanel.tsx`: khối SPICED ở tab Đánh giá, link "Chuẩn bị gọi", câu nhắc khi sang Đề xuất.
+  - `web/src/pages/Pipeline.tsx`: câu nhắc khi kéo deal sang Đề xuất.
+  - `web/src/pages/CallPrep.tsx` (route `/deals/:id/chuan-bi`), `web/src/App.tsx`, `web/src/styles.css`.
+- **Thứ tự làm:** migration + test SQL → hàm trong `pipeline.ts` → panel deal → trang chuẩn bị.
+- **Kiểm tra:** `scripts/test-db.sh` (chạy với quyền `authenticated`), `cd web && npm run build`, xem trang chuẩn bị bằng dữ liệu giả.

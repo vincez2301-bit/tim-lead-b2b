@@ -23,6 +23,7 @@ const ImportPage = page(() => import("./pages/Import"), "ImportPage");
 const CohortPage = page(() => import("./pages/Cohort"), "CohortPage");
 const SettingsPage = page(() => import("./pages/Settings"), "SettingsPage");
 const QuotePrintPage = page(() => import("./pages/QuotePrint"), "QuotePrintPage");
+const CallPrepPage = page(() => import("./pages/CallPrep"), "CallPrepPage");
 
 function Guard() {
   const { loading, session, needsMfa } = useAuth();
@@ -57,6 +58,7 @@ export function App() {
       />
       <Route element={<PrintGuard />}>
         <Route path="quotes/:id" element={<QuotePrintPage />} />
+        <Route path="deals/:id/chuan-bi" element={<CallPrepPage />} />
       </Route>
       <Route element={<Guard />}>
         <Route index element={<TodayPage />} />

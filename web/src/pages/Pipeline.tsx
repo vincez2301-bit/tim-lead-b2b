@@ -7,6 +7,7 @@ import type { Segment } from "../lib/api-types";
 import { SEGMENTS, SEGMENT_LABEL, errMsg } from "../lib/format";
 import { rememberFilter, rememberedFilter, useSettings } from "../lib/settings";
 import {
+  spicedReminder,
   CLOSED_STAGES,
   OPEN_STAGES,
   STAGE_LABEL,
@@ -101,7 +102,12 @@ export function PipelinePage() {
     if (error) {
       setError(errMsg(error));
       setRows(prev);
-    } else void load();
+      return;
+    }
+    const row = prev?.find((r) => r.id === id);
+    const remind = stage === "proposal" && row && row.stage !== "proposal" ? spicedReminder(row.spiced).trim() : "";
+    if (remind) setNotice(`${row?.company_name}: ${remind}`);
+    void load();
   }
 
   function onDrop(e: DragEvent, stage: Stage) {
