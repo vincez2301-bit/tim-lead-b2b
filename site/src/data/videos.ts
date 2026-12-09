@@ -22,12 +22,12 @@ export const AI_VIDEOS: Video[] = [
 export const MADE_IT_URL = "https://www.youtube.com/playlist?list=PLcwspQOjK1pI";
 export const MADE_IT_IG_URL = "https://www.instagram.com/explore/tags/imadeitanyway/";
 export const MADE_IT: Video[] = [
-  { id: "-YKEnVgUpqA", title: "I Made It Anyway", duration: "6:35" },
   { id: "zkMw0hJ6ulM", title: "Một năm, mỗi tháng một thử thách", duration: "2:56" },
   { id: "Qyw9qtCK4SM", who: "Visions by Oscar", title: "Có đáng không?", duration: "4:46" },
-  { id: "EUVE5vO6UlA", title: "Những khoảnh khắc xen giữa", duration: "2:07" },
+  { id: "EUVE5vO6UlA", title: "Những khoảnh khắc có ý nghĩa nhất", duration: "2:07" },
   { id: "TcCJABbNNOg", title: "Một năm làm phim tài liệu trong 1 phút", duration: "1:01" },
   { id: "vHtwMrU37Tc", who: "Terry Shiu", title: "Vì sao mình sáng tạo?", duration: "5:07" },
+  { id: "-YKEnVgUpqA", who: "Teo Crawford", title: "Năm thứ 10 làm video", duration: "6:35" },
 ];
 
 /** Loạt phim "Create it Anyway": nhà sáng tạo kể chuyện làm nghề. */
