@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
 import Equalizer from "../components/Equalizer.astro";
 import VideoGrid from "../components/VideoGrid.astro";
-import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE_IT_IG_URL, MADE_IT_URL } from "../data/videos";
+import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE_IT_URL } from "../data/videos";
 ---
 
 <Base
@@ -41,10 +41,7 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE
     title="I Made It Anyway"
     text="Chiến dịch năm 2026: nhà sáng tạo nhìn lại một năm làm nghề và những tác phẩm họ vẫn làm ra."
     videos={MADE_IT}
-    more={[
-      { href: MADE_IT_URL, label: "Xem trên YouTube" },
-      { href: MADE_IT_IG_URL, label: "#imadeitanyway trên Instagram" },
-    ]}
+    more={[{ href: MADE_IT_URL, label: "Xem cả danh sách trên YouTube" }]}
   />
 
   <Cta title="Muốn dùng nhạc Epidemic Sound cho video của bạn?" text="Để lại thông tin, đội ngũ tại Việt Nam tư vấn gói phù hợp." />

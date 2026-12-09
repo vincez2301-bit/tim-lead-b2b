@@ -18,9 +18,8 @@ export const AI_VIDEOS: Video[] = [
   { id: "Ue2ec2rMmxM", title: "Làm hiệu ứng âm thanh bằng AI cho video", duration: "7:35" },
 ];
 
-/** Chiến dịch "I Made It Anyway" 2026: nhà sáng tạo nhìn lại một năm làm nghề. Trên Instagram là hashtag #imadeitanyway. */
+/** Chiến dịch "I Made It Anyway" 2026: nhà sáng tạo nhìn lại một năm làm nghề. */
 export const MADE_IT_URL = "https://www.youtube.com/playlist?list=PLcwspQOjK1pI";
-export const MADE_IT_IG_URL = "https://www.instagram.com/explore/tags/imadeitanyway/";
 export const MADE_IT: Video[] = [
   { id: "zkMw0hJ6ulM", title: "Một năm, mỗi tháng một thử thách", duration: "2:56" },
   { id: "Qyw9qtCK4SM", who: "Visions by Oscar", title: "Có đáng không?", duration: "4:46" },
