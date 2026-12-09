@@ -1,6 +1,6 @@
 # 007 — Báo giá có phương án khuyên dùng + email bước 18 giảm rủi ro (JOLT)
 
-- **Trạng thái:** Đã duyệt (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
+- **Trạng thái:** Đã xong phần code (9073898 + commit đánh dấu), còn thử giao diện trên app thật (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
 ## Vấn đề / mục tiêu
@@ -41,12 +41,12 @@ Mục tiêu:
    - Cách dùng như bộ v7/v8: bấm "Dùng bộ mới", bộ cũ được sao lưu.
 
 ## Tiêu chí nghiệm thu
-- [ ] Báo giá một phương án giữ nguyên như cũ (PDF, email, số báo giá).
-- [ ] Báo giá hai phương án: PDF và email đúng thứ tự, có nhãn Khuyên dùng; tổng tiền từng phương án do database tính.
+- [x] Báo giá một phương án giữ nguyên như cũ (PDF, email, số báo giá).
+- [x] Báo giá hai phương án: PDF và email đúng thứ tự, có nhãn Khuyên dùng; tổng tiền từng phương án do database tính. *(PDF: thử bằng dữ liệu giả, mở từ A hay B đều in cả hai, vừa 1 trang A4.)*
 - [ ] Khách chọn một phương án thì phương án kia thành "từ chối", ARR của deal đúng phương án đã chọn.
 - [ ] Ghi chú mở rộng lấy đúng nội dung trong Cài đặt; Cài đặt trống thì mục này ẩn.
 - [ ] Email bước 18 v9 xem trước được với khách thật; không hứa điều gì ngoài top-up.
-- [ ] Email và PDF gửi khách không có chữ JOLT hay thuật ngữ bán hàng; chỉ có "Khuyên dùng", "Khởi đầu", "Mở rộng khi cần".
+- [x] Email và PDF gửi khách không có chữ JOLT hay thuật ngữ bán hàng; chỉ có "Khuyên dùng", "Khởi đầu", "Mở rộng khi cần".
 - [ ] Trên điện thoại vẫn tạo được báo giá.
 
 ## Không làm (lần này)
@@ -67,7 +67,7 @@ Mục tiêu:
 ## Đã chốt (Việt trả lời 09/12/2026)
 - Nâng cấp giữa kỳ: khách mua thêm top-up. Đây là cách giảm rủi ro duy nhất đưa vào báo giá và email.
 - Thuật ngữ bán hàng không đưa ra cho khách.
-- Số báo giá: chung một số, đuôi A/B (Claude chọn, vì khách dễ nhắc lại).
+- Số báo giá: chung một số, đuôi A/B (Claude chọn, vì khách dễ nhắc lại). Mỗi cặp A/B làm bỏ qua một số thứ tự (báo giá sau cặp 0012 là 0014); không ảnh hưởng gì, chỉ là số không liền nhau.
 - Cả hai phương án lấy từ bảng giá riêng của Việt (gói Enterprise / Business Pro báo giá riêng). Website không đăng bảng giá hay bảng so sánh gói.
 
 ## Kế hoạch (Claude điền sau khi duyệt)

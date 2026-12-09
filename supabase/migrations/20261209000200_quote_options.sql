@@ -47,7 +47,7 @@ language sql immutable set search_path = '' as $fn$
   "segment": "all",
   "title": "Trả lời băn khoăn",
   "subject": "Re: Đề xuất hợp tác Epidemic Sound – {cong_ty}",
-  "body": "Kính gửi {xung_ho},\n\nEm cảm ơn {anh_chi} đã chia sẻ băn khoăn về [giá / điều khoản / kỹ thuật]. Trước một khoản chi mới, việc cân nhắc kỹ là hoàn toàn bình thường. Em xin trả lời ngắn gọn:\n\n[Dán câu trả lời phù hợp từ Kho nội dung → Xử lý từ chối]\n\nVới nhu cầu của {cong_ty}, em vẫn khuyên dùng [phương án A trong báo giá] vì [lý do chính]. Nếu {anh_chi} muốn bắt đầu gọn hơn, {cong_ty} có thể chọn [phương án B]; khi cần thêm người dùng hoặc kênh giữa kỳ, chỉ cần mua thêm (top-up), không phải ký lại hợp đồng.\n\nChỉ cần {anh_chi} trả lời \"OK\", em sẽ gửi hợp đồng theo phương án khuyên dùng ngay trong ngày.\n\nTrân trọng,\n{chu_ky}",
+  "body": "Kính gửi {xung_ho},\n\nEm cảm ơn {anh_chi} đã chia sẻ băn khoăn về [giá / điều khoản / kỹ thuật]. Trước một khoản chi mới, việc cân nhắc kỹ là hoàn toàn bình thường. Em xin trả lời ngắn gọn:\n\n[Dán câu trả lời phù hợp từ Kho nội dung → Xử lý từ chối]\n\nVới nhu cầu của {cong_ty}, em vẫn khuyên dùng [phương án A trong báo giá] vì [lý do chính]. Nếu {anh_chi} muốn bắt đầu gọn hơn, {cong_ty} có thể chọn [phương án B]; khi cần thêm người dùng hoặc kênh giữa kỳ, chỉ cần mua thêm (top-up), không phải ký lại hợp đồng.\n\nChỉ cần {anh_chi} trả lời \"OK\", em sẽ gửi hợp đồng theo phương án khuyên dùng.\n\nTrân trọng,\n{chu_ky}",
   "version": 9
 }$json$::jsonb
            else t || '{"version": 9}'::jsonb end

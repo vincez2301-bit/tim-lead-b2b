@@ -1,6 +1,6 @@
 # 006 — Trang chuẩn bị 1 trang + ghi chú SPICED
 
-- **Trạng thái:** Đã duyệt (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
+- **Trạng thái:** Đã xong phần code (679dd91), còn thử giao diện trên app thật (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
 ## Vấn đề / mục tiêu
@@ -34,12 +34,12 @@ Mục tiêu:
 5. Chuyển deal sang Đề xuất khi SPICED còn trống thì app nhắc, nhưng không chặn.
 
 ## Tiêu chí nghiệm thu
-- [ ] Deal sang Đã phản hồi thì thấy nút Chuẩn bị gọi. Trang chuẩn bị in vừa 1 trang A4.
-- [ ] Trang chuẩn bị chỉ hiện dữ liệu đã có. Mục trống ghi "chưa có" kèm câu hỏi gợi ý, không tự đặt ra nội dung.
-- [ ] Lưu SPICED rồi mở lại thấy đúng; mỗi ô tối đa 500 ký tự.
+- [ ] Deal sang Đã phản hồi thì thấy nút Chuẩn bị gọi. Trang chuẩn bị in vừa 1 trang A4. *(Trang in: đã thử bằng dữ liệu giả, vừa 1 trang A4; nút: chưa bấm thử.)*
+- [x] Trang chuẩn bị chỉ hiện dữ liệu đã có. Mục trống ghi "chưa có" kèm câu hỏi gợi ý, không tự đặt ra nội dung.
+- [ ] Lưu SPICED rồi mở lại thấy đúng; mỗi ô tối đa 500 ký tự. *(Giới hạn 500 ký tự và ngày hợp lệ: test SQL đạt; lưu trên app: chưa bấm thử.)*
 - [ ] Khi có ngày mốc, nút "Dùng làm ngày chốt" điền ngày chốt dự kiến = ngày mốc − 14 ngày (đài truyền hình − 30 ngày), không sớm hơn hôm nay.
 - [ ] Sang Đề xuất khi thiếu SPICED thì hiện nhắc, vẫn chuyển được.
-- [ ] Chữ SPICED và các thuật ngữ bán hàng chỉ hiện trong app, không xuất hiện trong email, báo giá hay tài liệu gửi khách.
+- [x] Chữ SPICED và các thuật ngữ bán hàng chỉ hiện trong app, không xuất hiện trong email, báo giá hay tài liệu gửi khách.
 - [ ] Trên điện thoại vẫn đọc và nhập được.
 
 ## Không làm (lần này)
