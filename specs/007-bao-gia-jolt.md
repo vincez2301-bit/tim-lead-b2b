@@ -42,7 +42,7 @@ Mục tiêu:
 
 ## Tiêu chí nghiệm thu
 - [x] Báo giá một phương án giữ nguyên như cũ (PDF, email, số báo giá).
-- [x] Báo giá hai phương án: PDF và email đúng thứ tự, có nhãn Khuyên dùng; tổng tiền từng phương án do database tính. *(PDF: thử bằng dữ liệu giả, mở từ A hay B đều in cả hai, vừa 1 trang A4.)*
+- [x] Báo giá hai phương án: PDF và email đúng thứ tự, có nhãn Khuyên dùng; tổng tiền từng phương án do database tính. *(PDF: thử bằng dữ liệu giả, mở từ A hay B đều in cả hai, vừa 1 trang A4. Email: chạy thử hàm soạn email, đúng thứ tự A → lý do → B → Mở rộng khi cần → "chọn A/B", không có thuật ngữ.)*
 - [ ] Khách chọn một phương án thì phương án kia thành "từ chối", ARR của deal đúng phương án đã chọn.
 - [ ] Ghi chú mở rộng lấy đúng nội dung trong Cài đặt; Cài đặt trống thì mục này ẩn.
 - [ ] Email bước 18 v9 xem trước được với khách thật; không hứa điều gì ngoài top-up.
