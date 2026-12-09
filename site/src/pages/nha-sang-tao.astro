@@ -1,0 +1,202 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import { SITE } from "../data/site";
+
+const steps = [
+  { n: "1", title: "Đăng ký, dùng thử miễn phí", text: "Chọn gói trên trang chính thức của Epidemic Sound. Có bản dùng thử để trải nghiệm trước." },
+  { n: "2", title: "Kết nối kênh", text: "Kết nối kênh YouTube, TikTok, Facebook, Instagram… với tài khoản để nội dung dùng nhạc được cấp phép." },
+  { n: "3", title: "Tải nhạc và đăng", text: "Tải không giới hạn nhạc, hiệu ứng âm thanh. Đăng và kiếm tiền từ nội dung mà không lo bản quyền." },
+];
+
+const plans = [
+  { name: "Creator", text: "Cho cá nhân làm nội dung trên mạng xã hội, podcast, website. Kiếm tiền trên 1 kênh mỗi nền tảng." },
+  { name: "Pro", text: "Thêm quyền dùng cho quảng cáo và làm nội dung cho khách hàng, kiếm tiền trên 3 kênh mỗi nền tảng. Phù hợp freelancer, người làm nghề." },
+  { name: "Pro Plus", text: "Cho nhà sáng tạo quy mô lớn có đội nhóm, phát hành nội dung lên nền tảng OTT. Thêm thành viên và hỗ trợ ưu tiên." },
+];
+---
+
+<Base
+  title="Dành cho nhà sáng tạo"
+  description="Nhạc bản quyền cho YouTuber, TikToker, podcaster tại Việt Nam: hơn 55.000 bản nhạc, 250.000 hiệu ứng âm thanh, kết nối kênh để tránh bị claim."
+>
+  <section class="section dark intro">
+    <div class="wrap intro-grid">
+      <div>
+        <span class="eyebrow">Cho nhà sáng tạo</span>
+        <h1>Làm video hay hơn, không lo bị claim</h1>
+        <p class="lead">
+          70% trong 300 kênh YouTube hàng đầu tại Mỹ dùng Epidemic Sound. Hơn 55.000 bản nhạc và 250.000 hiệu ứng âm thanh, tải
+          không giới hạn, kết nối kênh là đăng yên tâm.
+        </p>
+        <div class="actions">
+          <a class="btn" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
+          <a class="btn ghost" href="#cau-hoi">Câu hỏi thường gặp</a>
+        </div>
+        <p class="small muted">Đăng ký và thanh toán trên trang chính thức epidemicsound.com.</p>
+      </div>
+      <ol class="steps">
+        {
+          steps.map((s) => (
+            <li>
+              <span class="num">{s.n}</span>
+              <div>
+                <h2 class="step-title">{s.title}</h2>
+                <p class="muted">{s.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Gói cá nhân</span>
+        <h2>Chọn gói theo cách bạn làm nội dung</h2>
+        <p class="lead">Mọi gói đều gồm tải và dùng không giới hạn, bảo vệ bản quyền, và các plugin. Gói tháng huỷ bất cứ lúc nào.</p>
+      </div>
+      <div class="grid three">
+        {
+          plans.map((p) => (
+            <article class="card">
+              <h3 class="plan-name">{p.name}</h3>
+              <p class="muted">{p.text}</p>
+            </article>
+          ))
+        }
+      </div>
+      <div class="actions">
+        <a class="btn" href={SITE.creatorUrl} rel="noopener">Xem giá và so sánh gói</a>
+        <a class="btn ghost" href="/doanh-nghiep/">Làm cho công ty, MCN, agency?</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Công cụ</span>
+        <h2>Tìm và chỉnh nhạc nhanh hơn</h2>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <Icon name="sparkle" />
+          <h3>Studio</h3>
+          <p class="muted">Tải video (MP4, MOV, WebM, tối đa 4 phút) để nhận bản nháp nhạc nền và hiệu ứng khớp từng cảnh, rồi chỉnh theo ý.</p>
+        </article>
+        <article class="card">
+          <Icon name="sliders" />
+          <h3>Adapt</h3>
+          <p class="muted">Cắt bài nhạc 15, 30, 60 giây hoặc độ dài tuỳ chọn, đổi cảm xúc, bỏ lời. Mỗi tháng có sẵn credit để dùng.</p>
+        </article>
+        <article class="card">
+          <Icon name="chat" />
+          <h3>Assistant</h3>
+          <p class="muted">Mô tả cảnh quay, cảm xúc hay bài tham khảo bằng lời để nhận gợi ý nhạc. Có trong mọi gói, hiểu nhiều ngôn ngữ.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cau-hoi">
+    <div class="wrap narrow">
+      <h2>Câu hỏi của nhà sáng tạo</h2>
+      <div class="faq">
+        <details>
+          <summary>Huỷ gói thì video đã đăng có bị claim không?</summary>
+          <div class="answer">
+            <p>
+              Không. Nội dung đăng trong thời gian còn thuê bao được bảo vệ vĩnh viễn. Sau khi hết hạn, bạn không dùng nhạc cho
+              nội dung mới được nữa cho tới khi đăng ký lại.
+            </p>
+          </div>
+        </details>
+        <details>
+          <summary>Có cần trả thêm tiền khi video kiếm tiền không?</summary>
+          <div class="answer">
+            <p>Không. Bạn chỉ trả phí thuê bao; đăng và kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Dùng nhạc cho video quảng cáo được không?</summary>
+          <div class="answer">
+            <p>Được với gói Pro hoặc gói doanh nghiệp. Gói Creator dành cho nội dung trên kênh của bạn.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Nhạc có phải do AI tạo ra không?</summary>
+          <div class="answer">
+            <p>Không. Toàn bộ nhạc do nghệ sĩ sáng tác. Các công cụ AI chỉ giúp tìm và chỉnh sửa nhạc có sẵn trong kho.</p>
+          </div>
+        </details>
+      </div>
+      <p class="more"><a href="/cau-hoi-thuong-gap/">Xem thêm câu hỏi thường gặp →</a></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .intro h1 {
+    max-width: 14ch;
+  }
+  .steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+  }
+  .steps li {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #141414;
+  }
+  .num {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--inv-fg);
+    color: var(--inv-bg);
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+  }
+  .step-title {
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+  }
+  .steps p {
+    margin: 0;
+    font-size: 0.96rem;
+  }
+  .plan-name {
+    font-size: 1.6rem;
+  }
+  .narrow {
+    max-width: 860px;
+  }
+  .more {
+    margin-top: 24px;
+    font-weight: 600;
+  }
+  @media (max-width: 900px) {
+    .intro-grid {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+  }
+</style>

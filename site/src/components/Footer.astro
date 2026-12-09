@@ -1,0 +1,75 @@
+---
+import Logo from "./Logo.astro";
+import { NAV, SITE } from "../data/site";
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer dark">
+  <div class="wrap cols">
+    <div class="about">
+      <Logo variant="stacked" class="foot-logo" />
+      <p class="muted small">
+        Nhạc và hiệu ứng âm thanh bản quyền cho doanh nghiệp, đài truyền hình, agency và nhà sáng tạo tại Việt Nam.
+      </p>
+    </div>
+    <nav aria-label="Liên kết cuối trang">
+      <h2 class="foot-title">Khám phá</h2>
+      {NAV.map((n) => <a href={n.href}>{n.label}</a>)}
+      <a href="/lien-he/">Liên hệ</a>
+    </nav>
+    <div>
+      <h2 class="foot-title">Thông tin chính thức</h2>
+      <a href={SITE.officialUrl} rel="noopener">epidemicsound.com</a>
+      <a href={SITE.legalUrl} rel="noopener">Điều khoản sử dụng</a>
+      <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>
+      {SITE.contactEmail && <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>}
+    </div>
+  </div>
+  <div class="wrap legal small muted">© {year} Epidemic Sound. Website dành cho khách hàng tại Việt Nam.</div>
+</footer>
+
+<style>
+  .site-footer {
+    padding-block: 64px 32px;
+  }
+  .cols {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+  }
+  .about :global(.foot-logo) {
+    height: 56px;
+    margin-bottom: 18px;
+  }
+  .about p {
+    max-width: 26rem;
+  }
+  .foot-title {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .cols a {
+    display: block;
+    text-decoration: none;
+    padding: 5px 0;
+    overflow-wrap: anywhere;
+  }
+  .cols a:hover {
+    text-decoration: underline;
+  }
+  .legal {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 760px) {
+    .cols {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+  }
+</style>

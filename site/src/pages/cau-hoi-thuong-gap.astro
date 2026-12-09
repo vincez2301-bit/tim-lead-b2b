@@ -1,0 +1,203 @@
+---
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { SITE } from "../data/site";
+
+// Tóm tắt từ thông tin công khai trên epidemicsound.com (trang Pricing, Business, YouTube).
+// Kiểm tra lại khi Epidemic Sound đổi gói hoặc điều khoản.
+type Qa = { q: string; a: string };
+const groups: { id: string; title: string; items: Qa[] }[] = [
+  {
+    id: "ban-quyen",
+    title: "Bản quyền và tiền tác quyền",
+    items: [
+      {
+        q: "Ngoài phí gói, có phải trả thêm tiền tác quyền khi dùng nhạc không?",
+        a: `<p>Không. Epidemic Sound sở hữu 100% quyền đối với toàn bộ nhạc trong kho và không thông qua tổ chức quản lý tập thể quyền tác giả nào kể từ năm 2009. Giấy phép được cấp trực tiếp, đã gồm các quyền cần thiết, nên bạn chỉ trả phí gói. Đăng hay kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
+<p>Với đài truyền hình và doanh nghiệp lớn, phạm vi sử dụng được ghi rõ trong hợp đồng.</p>`,
+      },
+      {
+        q: "Nhạc có phải do AI tạo ra không?",
+        a: `<p>Không. Nhạc do nghệ sĩ sáng tác và thu âm. Epidemic Sound làm việc trực tiếp với nghệ sĩ trên khắp thế giới, trong đó có những người từng đoạt giải Grammy. Các công cụ AI chỉ giúp tìm nhạc và chỉnh nhạc có sẵn trong kho (cắt độ dài, tách lớp nhạc).</p>`,
+      },
+      {
+        q: "Dùng nhạc cho quảng cáo được không?",
+        a: `<p>Được, với gói Pro, Business hoặc Enterprise. Gói Creator dành cho nội dung trên kênh của chính bạn, kể cả nội dung tài trợ và nội dung được chạy quảng cáo (boost).</p>`,
+      },
+    ],
+  },
+  {
+    id: "kenh-va-claim",
+    title: "Kênh và claim bản quyền",
+    items: [
+      {
+        q: "Làm sao để video không bị claim trên YouTube, Facebook, TikTok?",
+        a: `<p>Sau khi đăng ký, bạn kết nối (safelist) kênh với tài khoản Epidemic Sound. Nội dung dùng nhạc trên kênh đã kết nối được cấp phép. Nếu vẫn nhận claim, bạn có thể gỡ claim trong tài khoản hoặc liên hệ đội hỗ trợ.</p>`,
+      },
+      {
+        q: "Mỗi gói kết nối được bao nhiêu kênh?",
+        a: `<ul class="checks">
+<li>Creator: 1 kênh mỗi nền tảng.</li>
+<li>Pro, Pro Plus, Business: 3 kênh mỗi nền tảng.</li>
+<li>Business Plus: tối đa 10 kênh mỗi nền tảng.</li>
+<li>Enterprise: không giới hạn.</li>
+</ul>`,
+      },
+      {
+        q: "Hết hạn hoặc huỷ gói thì nội dung đã đăng có bị ảnh hưởng không?",
+        a: `<p>Không. Nội dung đăng trong thời gian còn thuê bao được cấp phép vĩnh viễn. Sau khi hết hạn, bạn không dùng nhạc cho nội dung mới được nữa cho tới khi đăng ký lại.</p>`,
+      },
+    ],
+  },
+  {
+    id: "goi-va-gia",
+    title: "Gói và thanh toán",
+    items: [
+      {
+        q: "Có dùng thử miễn phí không?",
+        a: `<p>Có. Các gói cá nhân (Creator, Pro, Pro Plus) đều có thời gian dùng thử miễn phí. <a href="${SITE.creatorUrl}" rel="noopener">Xem giá và đăng ký trên epidemicsound.com</a>.</p>`,
+      },
+      {
+        q: "Công ty tôi nên chọn gói nào?",
+        a: `<ul class="checks">
+<li><strong>Business</strong>: thương hiệu doanh thu dưới 10 triệu USD/năm, hoặc agency, nhà sản xuất, publisher doanh thu dưới 5 triệu USD/năm. Tối đa 2 người dùng.</li>
+<li><strong>Business Plus</strong>: doanh nghiệp doanh thu tới 25 triệu USD/năm, tối đa 10 người dùng, cần phủ nhiều kênh hơn.</li>
+<li><strong>Enterprise</strong>: doanh thu trên 25 triệu USD/năm, đài truyền hình, nền tảng OTT, cơ quan nhà nước, hoặc có nhu cầu riêng. Hợp đồng tối thiểu 12 tháng.</li>
+</ul>
+<p>Chưa chắc chắn? <a href="/lien-he/">Gửi nhu cầu</a>, chúng tôi tư vấn miễn phí.</p>`,
+      },
+      {
+        q: "Cơ quan nhà nước, trường học, tổ chức phi lợi nhuận dùng gói nào?",
+        a: `<p>Cơ quan nhà nước, tổ chức liên chính phủ và tổ chức công phù hợp với gói Enterprise. <a href="/lien-he/">Liên hệ</a> để được tư vấn.</p>`,
+      },
+      {
+        q: "Gói tháng và gói năm khác nhau thế nào? Có huỷ được không?",
+        a: `<p>Hai loại gói có tính năng như nhau; gói năm có giá ưu đãi hơn. Gói Creator và Pro trả theo tháng, không ràng buộc dài hạn. Khi huỷ, bạn dùng tới hết kỳ đã trả; Epidemic Sound không hoàn tiền theo tỉ lệ thời gian còn lại.</p>`,
+      },
+      {
+        q: "Thanh toán thế nào?",
+        a: `<p>Gói cá nhân thanh toán bằng thẻ trên epidemicsound.com. Gói doanh nghiệp: <a href="/lien-he/">liên hệ</a> để nhận báo giá và hướng dẫn thanh toán.</p>`,
+      },
+    ],
+  },
+  {
+    id: "dieu-khoan",
+    title: "Điều khoản",
+    items: [
+      {
+        q: "Đọc điều khoản sử dụng đầy đủ ở đâu?",
+        a: `<p>Điều khoản chính thức ở <a href="${SITE.legalUrl}" rel="noopener">epidemicsound.com/policy/v2/legal</a>. Trang này chỉ tóm tắt bằng tiếng Việt cho dễ hiểu; khi có khác biệt, điều khoản chính thức và hợp đồng đã ký là căn cứ.</p>`,
+      },
+    ],
+  },
+];
+
+const strip = (html: string) =>
+  html
+    .replace(/<li>/g, "• ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: groups.flatMap((g) =>
+    g.items.map((it) => ({
+      "@type": "Question",
+      name: it.q,
+      acceptedAnswer: { "@type": "Answer", text: strip(it.a) },
+    })),
+  ),
+};
+---
+
+<Base
+  title="Câu hỏi thường gặp"
+  description="Giải đáp về bản quyền, tiền tác quyền, claim YouTube, chọn gói và thanh toán khi dùng nhạc Epidemic Sound tại Việt Nam."
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+
+  <section class="section dark intro">
+    <div class="wrap">
+      <span class="eyebrow">Hỏi đáp</span>
+      <h1>Câu hỏi thường gặp</h1>
+      <p class="lead">Những điều khách hàng tại Việt Nam hay hỏi trước khi dùng Epidemic Sound.</p>
+      <nav class="jump" aria-label="Chủ đề">
+        {groups.map((g) => <a href={`#${g.id}`}>{g.title}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      {
+        groups.map((g) => (
+          <div class="group" id={g.id}>
+            <h2>{g.title}</h2>
+            <div class="faq">
+              {g.items.map((it) => (
+                <details>
+                  <summary>{it.q}</summary>
+                  <div class="answer" set:html={it.a} />
+                </details>
+              ))}
+            </div>
+          </div>
+        ))
+      }
+      <p class="small muted note">
+        Thông tin tóm tắt từ trang công khai của Epidemic Sound, cập nhật tháng 12/2026. Điều khoản chính thức và hợp đồng
+        đã ký là căn cứ cuối cùng.
+      </p>
+    </div>
+  </section>
+
+  <Cta />
+</Base>
+
+<style>
+  .intro h1 {
+    margin-bottom: 12px;
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+  }
+  .jump a {
+    border: 1px solid #3a3a3a;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: inherit;
+  }
+  .jump a:hover {
+    border-color: currentColor;
+  }
+  .narrow {
+    max-width: 860px;
+  }
+  .group + .group {
+    margin-top: 56px;
+  }
+  .group h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+  .group {
+    scroll-margin-top: 90px;
+  }
+  .answer :global(a) {
+    color: var(--fg);
+    font-weight: 600;
+  }
+  .answer :global(.checks) {
+    margin-top: 4px;
+  }
+  .note {
+    margin-top: 40px;
+  }
+</style>

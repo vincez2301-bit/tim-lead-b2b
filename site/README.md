@@ -1,0 +1,57 @@
+# Website Epidemic Sound Việt Nam
+
+Website giới thiệu Epidemic Sound cho khách hàng tại Việt Nam và nhận yêu cầu tư vấn. Spec: [specs/005-website-epidemic-sound-vn.md](../specs/005-website-epidemic-sound-vn.md).
+
+- Astro xuất HTML tĩnh (`dist/`), không dùng adapter.
+- `api/contact.js`: Vercel Function nhận form, gửi email qua Resend. Không lưu dữ liệu.
+- Không có script hay style nội tuyến, nên CSP trong `vercel.json` chỉ cần `'self'`. Nhạc nghe thử lấy từ `audiocdn.epidemicsound.com`.
+
+## Chạy và kiểm tra
+
+```bash
+cd site && npm install
+```
+
+```bash
+npm run dev      # http://localhost:4321 (form cần Vercel CLI: `vercel dev`)
+```
+
+```bash
+npm test && npm run build
+```
+
+## Triển khai lên Vercel (một lần)
+
+1. Vercel → **Add New → Project** → chọn repo này.
+2. **Root Directory:** `site`. Framework: Astro (tự nhận). Build: `npm run build`, Output: `dist`.
+3. **Environment Variables** (Production và Preview):
+
+   | Biến | Bắt buộc | Ghi chú |
+   |---|---|---|
+   | `RESEND_API_KEY` | có | Khoá API Resend (`re_...`). |
+   | `CONTACT_TO` | có | Hộp thư nhận form. Nhiều địa chỉ: cách nhau bằng dấu phẩy. |
+   | `CONTACT_FROM` | khi đã xác minh tên miền | Ví dụ `Epidemic Sound VN <no-reply@ten-mien.vn>`. Bỏ trống thì dùng `onboarding@resend.dev`. |
+   | `PUBLIC_CONTACT_EMAIL` | không | Hiện nút "Gửi email" ở trang Liên hệ và trong chính sách bảo mật. |
+   | `PUBLIC_ZALO` | không | Số Zalo, hiện nút "Nhắn Zalo". Bỏ trống thì ẩn. |
+   | `PUBLIC_CREATOR_URL` | không | Link đăng ký cho nhà sáng tạo (có mã giới thiệu nếu có). Mặc định trang giá chính thức. |
+   | `SITE_URL` | khi có tên miền | Ví dụ `https://ten-mien.vn`, dùng cho canonical, sitemap, ảnh chia sẻ. Bỏ trống thì dùng tên miền `*.vercel.app` của project. |
+   | `CONTACT_DRY_RUN` | không | `1` để thử form mà không gửi email. |
+
+   Các biến `PUBLIC_*` và `SITE_URL` được đưa vào lúc build: đổi xong phải **Redeploy**.
+4. Deploy. Nhánh `claude/**` không tự deploy; chỉ deploy khi `site/` thay đổi.
+
+### Lưu ý Resend
+
+- Khi chưa xác minh tên miền, Resend chỉ gửi được (từ `onboarding@resend.dev`) tới **email chủ tài khoản Resend**. Vì vậy hoặc tạo tài khoản Resend bằng chính hộp thư nhận form, hoặc xác minh một tên miền (Resend → Domains) rồi đặt `CONTACT_FROM`.
+- Gói miễn phí của Resend đủ cho lượng form dự kiến.
+
+### Gắn tên miền chính thức
+
+Vercel → Project → Settings → Domains → thêm tên miền, trỏ DNS theo hướng dẫn. Sau đó đặt `SITE_URL` và Redeploy.
+
+## Sửa nội dung
+
+- Trang: `src/pages/*.astro`. Số liệu, link chính thức: `src/data/site.ts`. Nhạc nghe thử: `src/data/themes.json`.
+- Chỉ dùng thông tin công khai trên epidemicsound.com; không đưa nội dung hợp đồng/MLA, tên khách hàng, số điện thoại vào repo (repo công khai).
+- Ảnh minh hoạ: tài nguyên của Epidemic Sound hoặc tự vẽ (SVG), không dùng ảnh stock.
+- Ảnh chia sẻ `public/og.png` (1200×630).

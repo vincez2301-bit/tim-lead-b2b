@@ -1,0 +1,259 @@
+---
+import Base from "../layouts/Base.astro";
+import HeroArt from "../components/HeroArt.astro";
+import Icon from "../components/Icon.astro";
+import MusicThemes from "../components/MusicThemes.astro";
+import Cta from "../components/Cta.astro";
+import { SITE, STATS } from "../data/site";
+
+const reasons = [
+  {
+    icon: "shield",
+    title: "Sở hữu 100% quyền",
+    text: "Epidemic Sound sở hữu toàn bộ quyền đối với kho nhạc, nên giấy phép là giấy phép trực tiếp, đã gồm mọi quyền, kể cả quyền biểu diễn công khai.",
+  },
+  {
+    icon: "infinity",
+    title: "Đã đăng là an toàn mãi mãi",
+    text: "Nội dung phát hành trong thời gian còn thuê bao được bảo vệ vĩnh viễn, kể cả khi bạn ngừng dùng dịch vụ sau này.",
+  },
+  {
+    icon: "globe",
+    title: "Một giấy phép, toàn cầu",
+    text: "Dùng trên YouTube, TikTok, Facebook, Instagram, podcast, website… Gói doanh nghiệp có thể mở rộng sang truyền hình, OTT và sự kiện.",
+  },
+  {
+    icon: "note",
+    title: "Nhạc do nghệ sĩ thật sáng tác",
+    text: "Toàn bộ nhạc do nghệ sĩ sáng tác, trong đó có các nghệ sĩ từng đoạt Grammy. Epidemic Sound không cung cấp nhạc do AI tạo ra.",
+  },
+] as const;
+
+const tools = [
+  { icon: "sparkle", name: "Studio", text: "Tải video lên, nhận ngay bản nháp nhạc nền và hiệu ứng âm thanh khớp từng cảnh. Có plugin cho Premiere Pro và DaVinci Resolve." },
+  { icon: "sliders", name: "Adapt", text: "Chỉnh độ dài, cấu trúc, cảm xúc và nhạc cụ của bài nhạc có sẵn cho vừa khung hình. Bản chỉnh sửa vẫn nằm trong giấy phép." },
+  { icon: "chat", name: "Assistant", text: "Tìm nhạc bằng cách mô tả dự án như khi trò chuyện, thay vì gõ từ khoá. Có trong mọi gói thuê bao." },
+  { icon: "scan", name: "Soundproof", text: "Dành cho doanh nghiệp: rà soát nội dung đã đăng, tìm nhạc chưa có bản quyền, thay bằng nhạc đã cấp phép và theo dõi nội dung mới." },
+  { icon: "plug", name: "Epidemic Sound MCP", text: "Kết nối kho nhạc vào trợ lý AI như Claude, ChatGPT, Cursor để tìm nhạc, cắt độ dài, làm lồng tiếng ngay trong cuộc trò chuyện." },
+] as const;
+
+const faqs = [
+  {
+    q: "Ngoài phí thuê bao, có phải trả thêm tiền bản quyền không?",
+    a: "Không. Bạn chỉ trả phí thuê bao và dùng không giới hạn, không phát sinh chi phí khi đăng tải hay kiếm tiền từ nội dung.",
+  },
+  {
+    q: "Video có bị claim bản quyền trên YouTube không?",
+    a: "Bạn kết nối kênh với tài khoản Epidemic Sound là có thể đăng nội dung dùng nhạc một cách an toàn. Giấy phép trực tiếp giúp bạn tránh bị claim.",
+  },
+  {
+    q: "Ngừng thuê bao thì video cũ có sao không?",
+    a: "Nội dung đăng trong thời gian còn thuê bao được bảo vệ vĩnh viễn. Chỉ nội dung mới đăng sau khi hết hạn mới không được cấp phép.",
+  },
+];
+---
+
+<Base title={SITE.name}>
+  <section class="hero dark">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Epidemic Sound tại Việt Nam</span>
+        <h1>Nhạc bản quyền cho mọi nội dung. Đăng ở đâu cũng yên tâm.</h1>
+        <p class="lead">
+          Hơn 55.000 bản nhạc và 250.000 hiệu ứng âm thanh. Một giấy phép đã gồm mọi quyền, dùng cho mạng xã hội, quảng cáo,
+          và với gói doanh nghiệp, cả truyền hình, OTT.
+        </p>
+        <div class="actions">
+          <a class="btn" href="/doanh-nghiep/">Giải pháp cho doanh nghiệp</a>
+          <a class="btn ghost" href="/nha-sang-tao/">Dành cho nhà sáng tạo</a>
+        </div>
+      </div>
+      <HeroArt />
+    </div>
+    <div class="wrap">
+      <dl class="stats">
+        {
+          STATS.map((s) => (
+            <div>
+              <dt>{s.value}</dt>
+              <dd>{s.label}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="source small muted">Số liệu công bố trên epidemicsound.com.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Vì sao chọn Epidemic Sound</span>
+        <h2>Giấy phép đơn giản, không bất ngờ về sau</h2>
+        <p class="lead">Không phải tính phí theo từng bài, không lo bị gỡ video hay khoản phí phát sinh khi nội dung đã lên sóng.</p>
+      </div>
+      <div class="grid four">
+        {
+          reasons.map((r) => (
+            <article class="card">
+              <Icon name={r.icon} />
+              <h3>{r.title}</h3>
+              <p class="muted">{r.text}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Bạn là ai?</span>
+        <h2>Một kho nhạc, hai cách bắt đầu</h2>
+      </div>
+      <div class="grid two">
+        <article class="card audience">
+          <Icon name="tv" />
+          <h3>Doanh nghiệp, đài truyền hình, agency</h3>
+          <p class="muted">Giấy phép may đo cho nhiều kênh, nhiều người dùng, đối tác sản xuất bên ngoài; có người phụ trách riêng, đào tạo đội ngũ và gợi ý nhạc theo nhu cầu.</p>
+          <ul class="checks">
+            <li>Phát sóng, OTT, sự kiện (gói Enterprise)</li>
+            <li>Quản lý người dùng và nội dung đã cấp phép</li>
+            <li>Rà soát nhạc trên kênh cũ với Soundproof</li>
+          </ul>
+          <a class="btn" href="/doanh-nghiep/">Xem giải pháp doanh nghiệp</a>
+        </article>
+        <article class="card audience">
+          <Icon name="play" />
+          <h3>Nhà sáng tạo nội dung</h3>
+          <p class="muted">YouTuber, TikToker, podcaster, freelancer: thuê bao theo tháng hoặc năm, dùng không giới hạn, kết nối kênh để tránh claim.</p>
+          <ul class="checks">
+            <li>Có bản dùng thử miễn phí</li>
+            <li>Tải không giới hạn nhạc và hiệu ứng</li>
+            <li>Huỷ bất cứ lúc nào với gói tháng</li>
+          </ul>
+          <a class="btn ghost" href="/nha-sang-tao/">Xem gói cho nhà sáng tạo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Nghe thử</span>
+        <h2>Nhạc theo chủ đề quen thuộc</h2>
+        <p class="lead">Từ bản tin, thể thao, phóng sự đến TVC, vlog, Tết. Bấm để nghe thử ngay.</p>
+      </div>
+      <MusicThemes />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Công cụ AI</span>
+        <h2>Làm nhạc nền nhanh hơn, vẫn là nhạc thật</h2>
+        <p class="lead">AI giúp tìm và chỉnh nhạc cho vừa nội dung. Mọi bài nhạc vẫn đến từ kho do nghệ sĩ sáng tác và nằm trong giấy phép.</p>
+      </div>
+      <div class="grid three">
+        {
+          tools.map((t) => (
+            <article class="card">
+              <Icon name={t.icon} />
+              <h3>{t.name}</h3>
+              <p class="muted">{t.text}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap faq-wrap">
+      <div class="section-head">
+        <span class="eyebrow">Hỏi nhanh</span>
+        <h2>Câu hỏi thường gặp</h2>
+        <a class="btn ghost" href="/cau-hoi-thuong-gap/">Xem tất cả câu hỏi</a>
+      </div>
+      <div class="faq">
+        {
+          faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <div class="answer">
+                <p>{f.a}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <Cta />
+</Base>
+
+<style>
+  .hero {
+    padding-block: clamp(56px, 9vw, 110px) 56px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 15ch;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin: 64px 0 0;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+  }
+  .stats dt {
+    font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+    font-weight: 650;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+  .stats dd {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .source {
+    margin-top: 18px;
+  }
+  .audience {
+    display: flex;
+    flex-direction: column;
+  }
+  .audience .btn {
+    margin-top: auto;
+    align-self: flex-start;
+  }
+  .faq-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 48px;
+  }
+  @media (max-width: 900px) {
+    .hero-grid,
+    .faq-wrap {
+      grid-template-columns: 1fr;
+    }
+    .hero-grid :global(.hero-art) {
+      max-width: 420px;
+    }
+    .stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

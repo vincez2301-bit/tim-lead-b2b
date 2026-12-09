@@ -1,0 +1,315 @@
+---
+import Base from "../../layouts/Base.astro";
+import Icon from "../../components/Icon.astro";
+import { SITE } from "../../data/site";
+
+const segments = [
+  { value: "dai-truyen-hinh", label: "Đài truyền hình, nền tảng OTT" },
+  { value: "agency", label: "Agency, công ty sản xuất" },
+  { value: "thuong-hieu", label: "Thương hiệu, doanh nghiệp" },
+  { value: "mcn", label: "MCN, nhà sáng tạo nội dung" },
+  { value: "to-chuc-cong", label: "Cơ quan nhà nước, trường học, tổ chức phi lợi nhuận" },
+  { value: "khac", label: "Khác" },
+];
+---
+
+<Base
+  title="Liên hệ tư vấn"
+  description="Gửi nhu cầu dùng nhạc bản quyền cho doanh nghiệp, đài truyền hình, agency. Đội ngũ Epidemic Sound Việt Nam tư vấn gói và báo giá."
+>
+  <section class="section dark intro">
+    <div class="wrap">
+      <span class="eyebrow">Liên hệ</span>
+      <h1>Nhận tư vấn gói và báo giá</h1>
+      <p class="lead">
+        Cho chúng tôi biết bạn làm nội dung gì, đăng ở đâu. Đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ lại để tư vấn gói phù
+        hợp.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <form id="form" class="form" action="/api/contact" method="post">
+        <div class="row two">
+          <div class="field">
+            <label for="name">Họ và tên <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="120" />
+          </div>
+          <div class="field">
+            <label for="email">Email công việc <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="200" />
+          </div>
+        </div>
+        <div class="row two">
+          <div class="field">
+            <label for="company">Công ty / kênh <span aria-hidden="true">*</span></label>
+            <input id="company" name="company" type="text" autocomplete="organization" required maxlength="200" />
+          </div>
+          <div class="field">
+            <label for="role">Chức vụ <span aria-hidden="true">*</span></label>
+            <input id="role" name="role" type="text" autocomplete="organization-title" required maxlength="120" />
+          </div>
+        </div>
+        <div class="row two">
+          <div class="field">
+            <label for="phone">Số điện thoại <span class="muted">(không bắt buộc)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" />
+          </div>
+          <div class="field">
+            <label for="segment">Bạn là <span aria-hidden="true">*</span></label>
+            <select id="segment" name="segment" required>
+              <option value="">Chọn nhóm phù hợp</option>
+              {segments.map((s) => <option value={s.value}>{s.label}</option>)}
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Nhu cầu của bạn <span aria-hidden="true">*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            maxlength="3000"
+            placeholder="Ví dụ: cần nhạc cho 3 kênh YouTube và quảng cáo TVC, khoảng 20 video mỗi tháng."></textarea>
+        </div>
+
+        <div class="hp" aria-hidden="true">
+          <label for="website">Website</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        <input type="hidden" name="t" id="t" value="" />
+
+        <label class="consent">
+          <input type="checkbox" name="consent" value="yes" required />
+          <span>
+            Tôi đồng ý để Epidemic Sound dùng thông tin này để liên hệ tư vấn, theo{" "}
+            <a href="/chinh-sach-bao-mat/">chính sách bảo mật</a>. <span aria-hidden="true">*</span>
+          </span>
+        </label>
+
+        <div class="submit-row">
+          <button class="btn" type="submit">Gửi yêu cầu</button>
+          <p class="small muted">Các mục có dấu * là bắt buộc.</p>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="side">
+        <div class="card">
+          <h2 class="side-title">Sau khi bạn gửi</h2>
+          <ol class="flow">
+            <li>Chúng tôi đọc nhu cầu và liên hệ lại qua email hoặc điện thoại.</li>
+            <li>Tư vấn gói phù hợp, gửi báo giá và điều khoản.</li>
+            <li>Kích hoạt tài khoản, kết nối kênh và hướng dẫn đội của bạn sử dụng.</li>
+          </ol>
+        </div>
+        {
+          (SITE.contactEmail || SITE.zaloUrl) && (
+            <div class="card">
+              <h2 class="side-title">Hoặc liên hệ trực tiếp</h2>
+              <div class="direct">
+                {SITE.contactEmail && (
+                  <a class="btn ghost" href={`mailto:${SITE.contactEmail}`}>
+                    Gửi email
+                  </a>
+                )}
+                {SITE.zaloUrl && (
+                  <a class="btn ghost" href={SITE.zaloUrl} rel="noopener">
+                    Nhắn Zalo
+                  </a>
+                )}
+              </div>
+            </div>
+          )
+        }
+        <div class="card">
+          <Icon name="sparkle" />
+          <h2 class="side-title">Là nhà sáng tạo cá nhân?</h2>
+          <p class="muted">Bạn có thể đăng ký và dùng thử ngay trên trang chính thức, không cần chờ tư vấn.</p>
+          <a class="link" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí →</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const form = document.getElementById("form") as HTMLFormElement | null;
+  const status = document.getElementById("status");
+  const t = document.getElementById("t") as HTMLInputElement | null;
+  if (t) t.value = String(Date.now());
+
+  // Chọn sẵn nhóm khách khi đến từ link có ?nhom=...
+  const nhom = new URLSearchParams(location.search).get("nhom");
+  const select = document.getElementById("segment") as HTMLSelectElement | null;
+  if (nhom && select && [...select.options].some((o) => o.value === nhom)) select.value = nhom;
+
+  const show = (msg: string, ok: boolean) => {
+    if (!status) return;
+    status.textContent = msg;
+    status.classList.toggle("ok", ok);
+    status.classList.toggle("err", !ok);
+  };
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      show("Vui lòng điền đủ các mục bắt buộc và đồng ý với chính sách bảo mật.", false);
+      return;
+    }
+    const button = form.querySelector("button[type=submit]") as HTMLButtonElement;
+    button.disabled = true;
+    show("Đang gửi…", true);
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) {
+        form.reset();
+        show("Đã gửi. Cảm ơn bạn, chúng tôi sẽ liên hệ lại sớm.", true);
+      } else {
+        show(data.error || "Chưa gửi được. Vui lòng thử lại sau ít phút.", false);
+        button.disabled = false;
+      }
+    } catch {
+      show("Mất kết nối. Vui lòng kiểm tra mạng và thử lại.", false);
+      button.disabled = false;
+    }
+  });
+</script>
+
+<style>
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .form {
+    display: grid;
+    gap: 18px;
+  }
+  .row.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  .field {
+    display: grid;
+    gap: 6px;
+  }
+  label {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  select,
+  textarea {
+    width: 100%;
+    font: inherit;
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid #c9c9c4;
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 130px;
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--fg);
+    outline-offset: 1px;
+    border-color: var(--fg);
+  }
+  .hp {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .consent {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 10px;
+    font-weight: 400;
+    color: var(--muted);
+    align-items: start;
+  }
+  .consent input {
+    width: 18px;
+    height: 18px;
+    margin-top: 3px;
+    accent-color: var(--fg);
+  }
+  .consent a {
+    color: var(--fg);
+  }
+  .submit-row {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .submit-row p {
+    margin: 0;
+  }
+  .btn[disabled] {
+    opacity: 0.6;
+    cursor: progress;
+  }
+  .status {
+    margin: 0;
+    min-height: 1.5em;
+    font-weight: 600;
+  }
+  .status.err {
+    color: #b3261e;
+  }
+  .side {
+    display: grid;
+    gap: 18px;
+  }
+  .side-title {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+  }
+  .flow {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--muted);
+  }
+  .flow li + li {
+    margin-top: 8px;
+  }
+  .direct {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .link {
+    font-weight: 600;
+    color: var(--fg);
+  }
+  @media (max-width: 900px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 560px) {
+    .row.two {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

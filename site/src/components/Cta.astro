@@ -1,0 +1,21 @@
+---
+interface Props {
+  title?: string;
+  text?: string;
+}
+const {
+  title = "Cần tư vấn gói phù hợp cho đơn vị của bạn?",
+  text = "Để lại thông tin, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ để tìm hiểu nhu cầu và gửi đề xuất.",
+} = Astro.props;
+---
+
+<section class="section dark cta">
+  <div class="wrap">
+    <h2>{title}</h2>
+    <p class="lead">{text}</p>
+    <div class="actions">
+      <a class="btn" href="/lien-he/">Nhận tư vấn</a>
+      <a class="btn ghost" href="/nha-sang-tao/">Tôi là nhà sáng tạo</a>
+    </div>
+  </div>
+</section>

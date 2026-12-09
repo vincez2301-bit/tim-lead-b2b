@@ -1,6 +1,6 @@
 # 005 — Website Epidemic Sound Việt Nam
 
-- **Trạng thái:** Nháp <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
+- **Trạng thái:** Đã duyệt (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
 ## Vấn đề / mục tiêu
@@ -34,16 +34,16 @@
 6. **/chinh-sach-bao-mat:** cho biết dữ liệu form dùng để làm gì và giữ trong bao lâu.
 
 ## Tiêu chí nghiệm thu
-- [ ] Đủ 6 trang tiếng Việt, đúng nhận diện Epidemic Sound (logo, màu, font theo brand guide Việt gửi).
-- [ ] Gửi form → email tới hộp thư của Việt trong vòng 1 phút, đủ các trường; khách thấy thông báo "Đã nhận".
-- [ ] Không gửi được form khi thiếu email hoặc chưa tick đồng ý.
-- [ ] Có chặn spam cơ bản: ô bẫy cho bot và giới hạn số lần gửi.
-- [ ] Nút cho nhà sáng tạo mở đúng link đăng ký Việt cung cấp.
-- [ ] Nghe thử nhạc chạy được trên điện thoại.
-- [ ] Mỗi trang có tiêu đề, mô tả và ảnh chia sẻ (OG); có sitemap. Điểm Lighthouse trên điện thoại đạt ≥ 90 cho tốc độ và SEO.
-- [ ] Trên điện thoại (rộng 375px) xem và dùng tốt.
-- [ ] Không nêu tên đối thủ. Số liệu (số bài nhạc, hiệu ứng…) lấy từ trang chính thức của Epidemic Sound.
-- [ ] Repo không chứa email nhận form, số Zalo hay nội dung MLA; các thông tin này đặt bằng biến môi trường.
+- [x] Đủ 6 trang tiếng Việt, đúng nhận diện Epidemic Sound (logo Việt gửi, chuyển sang SVG; đen trắng; font Inter).
+- [ ] Gửi form → email tới hộp thư của Việt trong vòng 1 phút, đủ các trường; khách thấy thông báo "Đã nhận". *(Đã thử ở chế độ không gửi; chờ cài Resend trên Vercel để thử thật.)*
+- [x] Không gửi được form khi thiếu email hoặc chưa tick đồng ý.
+- [x] Có chặn spam cơ bản: ô bẫy cho bot và giới hạn số lần gửi.
+- [ ] Nút cho nhà sáng tạo mở đúng link đăng ký Việt cung cấp. *(Đang dùng trang giá chính thức; đổi bằng `PUBLIC_CREATOR_URL`.)*
+- [ ] Nghe thử nhạc chạy được trên điện thoại. *(Mạng ở máy cloud chặn audiocdn; kiểm tra trên điện thoại sau khi deploy.)*
+- [x] Mỗi trang có tiêu đề, mô tả và ảnh chia sẻ (OG); có sitemap. Lighthouse điện thoại: tốc độ 95–97, SEO 100.
+- [x] Trên điện thoại (rộng 375px) xem và dùng tốt.
+- [x] Không nêu tên đối thủ. Số liệu (số bài nhạc, hiệu ứng…) lấy từ trang chính thức của Epidemic Sound.
+- [x] Repo không chứa email nhận form, số Zalo hay nội dung MLA; các thông tin này đặt bằng biến môi trường.
 
 ## Không làm (lần này)
 - Bản tiếng Anh, blog/tin tức, bảng giá doanh nghiệp, chat trực tuyến.
@@ -55,36 +55,28 @@
   - Không thêm bảng, không đụng database Bigfish.
   - Form chỉ gửi email, không lưu lại. Vì có dữ liệu cá nhân nên cần trang chính sách bảo mật và ô đồng ý.
 - **Tiền:**
-  - Email: dùng lại tài khoản Resend đang gửi email nhắc việc; gói miễn phí đủ cho lượng form dự kiến.
-  - Hosting: gói Hobby (miễn phí) của Vercel chỉ cho dùng phi thương mại. Website bán hàng cần Vercel Pro hoặc Cloudflare Pages (miễn phí, cho phép thương mại).
+  - Email: Resend gói miễn phí. Chưa xác minh tên miền thì Resend chỉ gửi tới email chủ tài khoản, nên tạo tài khoản Resend bằng hộp thư nhận form (hoặc xác minh tên miền).
+  - Hosting: Vercel gói Hobby (Việt chọn: website chỉ thu lead, không bán hàng).
   - Tên miền: Việt mua hoặc dùng tên miền có sẵn.
 - **Triển khai:**
   - Thư mục `site/` chạy thành một project hosting riêng, không ảnh hưởng Bigfish.
   - Cấu hình bỏ qua build khi `site/` không đổi.
 
-## Câu hỏi còn mở (Việt gửi giúp)
-1. Logo (SVG) và brand guide (màu, font).
-2. Tên miền.
-3. Email nhận form, số Zalo.
-4. Link đăng ký cho nhà sáng tạo (có mã giới thiệu hay không).
-5. Hosting: Vercel Pro hay Cloudflare Pages.
-6. Những điều khoản gói doanh nghiệp được phép công khai: số kênh safelist, dùng tiếp sau khi hết hạn, công cụ AI theo gói…
-7. Ảnh và video minh hoạ: lấy từ bộ tài nguyên thương hiệu của Epidemic Sound hay dùng ảnh stock.
+## Đã chốt (09/12/2026)
+1. Logo: Việt gửi 5 mẫu (đã duyệt thương hiệu).
+2. Tên miền: tạm dùng `*.vercel.app`, tên miền chính thức gửi sau.
+3. Email nhận form: hộp thư công việc của Việt, đặt bằng biến môi trường `CONTACT_TO`. Zalo: chưa có, nút tự ẩn.
+4. Link nhà sáng tạo: tạm dùng trang giá chính thức.
+5. Hosting: Vercel Hobby.
+6. Điều khoản: chỉ tóm tắt thông tin công khai, dẫn link điều khoản chính thức `epidemicsound.com/policy/v2/legal/`.
+7. Ảnh minh hoạ: tài nguyên của Epidemic Sound hoặc tự vẽ; không dùng ảnh stock.
 
-## Kế hoạch (Claude điền sau khi duyệt)
-- **Tệp sửa:**
-  - `site/`: Astro xuất HTML tĩnh, nhanh và tốt cho SEO.
-  - Một hàm xử lý form, gửi email qua Resend.
-  - `site/README.md`.
-- **Thứ tự làm:**
-  1. Khung và nhận diện.
-  2. Trang chủ.
-  3. Các trang còn lại.
-  4. Form và gửi email.
-  5. SEO và ảnh chia sẻ.
-  6. Kiểm tra trên điện thoại.
-- **Kiểm tra:**
-  - Build.
-  - Chụp màn hình bản điện thoại và máy tính bằng Playwright.
-  - Gửi thử form.
-  - Chạy Lighthouse.
+## Kế hoạch
+- **Tệp:**
+  - `site/`: Astro xuất HTML tĩnh (không adapter), CSS/JS tách tệp để CSP chỉ cần `'self'`.
+  - `site/api/contact.js`: Vercel Function gửi email qua Resend; ô bẫy, thời gian điền tối thiểu 3 giây, giới hạn 5 lần/10 phút mỗi IP, chỉ nhận form từ chính website. Trình duyệt không chạy JS vẫn gửi được (chuyển tới trang cảm ơn).
+  - `site/vercel.json`: header bảo mật, bỏ qua build khi `site/` không đổi, không deploy nhánh `claude/**`.
+  - `site/test/`: test hàm xử lý form (`npm test`).
+  - `site/README.md`: cài đặt Vercel và biến môi trường.
+- **Form:** bắt buộc họ tên, email, công ty/kênh, chức vụ, nhóm khách, nhu cầu và ô đồng ý; số điện thoại tuỳ chọn.
+- **Kiểm tra:** build; test; chụp màn hình điện thoại và máy tính bằng Playwright (không lỗi CSP, không tràn ngang); gửi thử form; Lighthouse.

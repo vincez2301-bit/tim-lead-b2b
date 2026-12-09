@@ -1,0 +1,229 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import Cta from "../components/Cta.astro";
+
+const segments = [
+  {
+    id: "dai-truyen-hinh",
+    icon: "tv",
+    title: "Đài truyền hình & OTT",
+    intro: "Giấy phép đã gồm mọi quyền để phân phối mọi lúc, mọi nơi. Không cần báo cáo, không thủ tục pháp lý rườm rà.",
+    points: [
+      "Kho nhạc Epidemic Sound sở hữu 100%, không qua tổ chức thu hộ, được cấp phép cho mọi phương tiện và phân phối toàn cầu",
+      "Không cần lập cue sheet cho từng chương trình, giảm việc giấy tờ và chi phí pháp lý",
+      "Nhạc cho bản tin, thể thao, phóng sự, gameshow, promo và trailer; có stems và bản không lời",
+      "Plugin cho Adobe Premiere, After Effects, Audition và DaVinci Resolve Studio",
+    ],
+  },
+  {
+    id: "agency",
+    icon: "clapper",
+    title: "Agency & đơn vị sản xuất",
+    intro: "Một giấy phép cho mọi nền tảng và mọi khách hàng. Đi từ bản dựng thô tới bản nhạc hoàn chỉnh nhanh hơn.",
+    points: [
+      "Dùng cùng một bài nhạc cho nhiều chiến dịch, kênh và thị trường, không lo vấn đề lãnh thổ",
+      "Tìm nhạc theo cảm xúc, bài tham khảo, video hoặc mô tả bằng lời; dán brief để nhận gợi ý",
+      "Adapt chỉnh độ dài, cấu trúc, nhạc cụ cho vừa bản dựng; làm việc trực tiếp với stems",
+      "Nhạc, hiệu ứng âm thanh và lồng tiếng trong cùng một nơi",
+    ],
+  },
+  {
+    id: "thuong-hieu",
+    icon: "brand",
+    title: "Thương hiệu",
+    intro: "Kể chuyện thương hiệu bằng âm thanh nhất quán trên mọi điểm chạm, kể cả nội dung của KOL, KOC.",
+    points: [
+      "Nội dung của KOL, KOC luôn được cấp phép, dù đăng hay đăng lại ở đâu; chia sẻ playlist thương hiệu để mọi người dùng nhạc thống nhất",
+      "Soundproof rà soát nội dung đã đăng trên TikTok, Instagram, Facebook, YouTube; thay nhạc rủi ro mà không phải quay lại",
+      "Gợi ý nhạc theo mùa và xu hướng, xây dựng âm thanh riêng cho thương hiệu",
+      "Một đầu mối cấp phép, không phải tự xử lý quyền với từng cộng tác viên",
+    ],
+  },
+] as const;
+
+const plans = [
+  {
+    name: "Business",
+    who: "Thương hiệu doanh thu dưới 10 triệu USD/năm; agency, nhà xuất bản, đơn vị sản xuất dưới 5 triệu USD/năm.",
+    items: [
+      "Nội dung marketing, KOL, quảng cáo trả phí, mạng xã hội",
+      "Video doanh nghiệp, video giải thích, truyền thông nội bộ",
+      "Làm nội dung cho khách hàng, đăng trên kênh của bạn hoặc của khách",
+      "Làm việc với đối tác sản xuất bên ngoài",
+      "Tối đa 2 người dùng, hỗ trợ ưu tiên",
+    ],
+  },
+  {
+    name: "Business Plus",
+    who: "Đội ngũ đang mở rộng, doanh thu đến 25 triệu USD/năm.",
+    items: ["Nhiều kênh được bảo vệ hơn", "Nhiều thành viên hơn", "Dùng nhạc cho streaming và sự kiện trực tiếp"],
+  },
+  {
+    name: "Enterprise",
+    who: "Doanh nghiệp trên 25 triệu USD/năm, cơ quan nhà nước, trường đại học, tổ chức phi lợi nhuận, hoặc có nhu cầu tuỳ chỉnh.",
+    items: [
+      "Giấy phép may đo: mọi nền tảng trực tuyến, định dạng phát sóng, sự kiện ngoại tuyến",
+      "Quản lý người dùng, phân quyền, xem toàn bộ nội dung đã cấp phép",
+      "Người phụ trách riêng, đào tạo đội ngũ, tuyển chọn nhạc theo nhu cầu",
+      "Hợp đồng tối thiểu 12 tháng",
+    ],
+    featured: true,
+  },
+];
+---
+
+<Base
+  title="Giải pháp cho doanh nghiệp"
+  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency, đơn vị sản xuất và thương hiệu tại Việt Nam: một giấy phép, đã gồm mọi quyền, phân phối toàn cầu."
+>
+  <section class="section dark intro">
+    <div class="wrap">
+      <span class="eyebrow">Cho doanh nghiệp</span>
+      <h1>Một giấy phép cho mọi kênh phát hành của bạn</h1>
+      <p class="lead">
+        Epidemic Sound sở hữu toàn bộ quyền đối với kho nhạc, nên có thể may đo giấy phép theo nhu cầu: từ mạng xã hội,
+        quảng cáo tới phát sóng, OTT và sự kiện. Nội dung đã phát hành trong thời hạn hợp đồng được bảo vệ mãi mãi.
+      </p>
+      <div class="actions">
+        <a class="btn" href="/lien-he/">Nhận tư vấn</a>
+        <a class="btn ghost" href="#goi">Xem các gói</a>
+      </div>
+      <nav class="jump" aria-label="Nhóm khách hàng">
+        {segments.map((s) => <a href={`#${s.id}`}>{s.title}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  {
+    segments.map((s, i) => (
+      <section class:list={["section", { soft: i % 2 === 1 }]} id={s.id}>
+        <div class="wrap seg">
+          <div>
+            <Icon name={s.icon} class="seg-icon" />
+            <h2>{s.title}</h2>
+            <p class="lead">{s.intro}</p>
+            <a class="btn" href="/lien-he/">Nhận tư vấn cho {s.title.toLowerCase()}</a>
+          </div>
+          <ul class="checks seg-points">
+            {s.points.map((p) => (
+              <li>{p}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="section dark" id="goi">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Các gói cho doanh nghiệp</span>
+        <h2>Chọn theo quy mô và nơi bạn phát hành</h2>
+        <p class="lead">Liên hệ để được tư vấn gói và báo giá phù hợp với đơn vị của bạn.</p>
+      </div>
+      <div class="grid three">
+        {
+          plans.map((p) => (
+            <article class:list={["card", "plan", { featured: p.featured }]}>
+              <h3>{p.name}</h3>
+              <p class="muted small">{p.who}</p>
+              <ul class="checks">
+                {p.items.map((it) => (
+                  <li>{it}</li>
+                ))}
+              </ul>
+            </article>
+          ))
+        }
+      </div>
+      <p class="small muted note">
+        Phạm vi chính xác của từng gói theo điều khoản chính thức tại{" "}
+        <a href="https://www.epidemicsound.com/policy/v2/legal/" rel="noopener">epidemicsound.com</a> và hợp đồng ký với bạn.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Đồng hành cùng bạn</span>
+        <h2>Không chỉ là kho nhạc</h2>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <Icon name="users" />
+          <h3>Người phụ trách riêng</h3>
+          <p class="muted">Cùng bạn đặt mục tiêu, lên kế hoạch và theo dõi để nội dung luôn được cấp phép đầy đủ.</p>
+        </article>
+        <article class="card">
+          <Icon name="note" />
+          <h3>Tuyển chọn nhạc theo nhu cầu</h3>
+          <p class="muted">Gợi ý nhạc theo chương trình, chiến dịch; hỗ trợ xây dựng âm thanh thương hiệu.</p>
+        </article>
+        <article class="card">
+          <Icon name="scan" />
+          <h3>Rà soát nội dung cũ</h3>
+          <p class="muted">Soundproof tìm nhạc chưa có bản quyền trên kênh của bạn và KOL, thay bằng nhạc đã cấp phép.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta title="Trao đổi về nhu cầu của đơn vị bạn" />
+</Base>
+
+<style>
+  .intro h1 {
+    max-width: 18ch;
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 40px;
+  }
+  .jump a {
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 0.93rem;
+  }
+  .jump a:hover {
+    border-color: var(--inv-fg);
+  }
+  .seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: start;
+  }
+  .seg :global(.seg-icon) {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 20px;
+  }
+  .seg-points {
+    font-size: 1.05rem;
+    padding-top: 8px;
+  }
+  .seg-points li {
+    margin-bottom: 18px;
+  }
+  .plan h3 {
+    font-size: 1.5rem;
+  }
+  .plan.featured {
+    border-color: var(--inv-fg);
+  }
+  .note {
+    margin-top: 24px;
+  }
+  @media (max-width: 860px) {
+    .seg {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+</style>
