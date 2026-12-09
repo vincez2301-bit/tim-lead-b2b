@@ -5,19 +5,24 @@ import Cta from "./Cta.astro";
 import Equalizer from "./Equalizer.astro";
 import PostCard from "./PostCard.astro";
 import TopicNav from "./TopicNav.astro";
-import { TOPICS, type Topic } from "../data/blog";
+import { PER_PAGE, TOPICS, type Topic } from "../data/blog";
 
 interface Props {
   topic?: Topic;
+  page?: number;
 }
-const { topic } = Astro.props;
+const { topic, page = 1 } = Astro.props;
 const all = (await getCollection("blog")).sort(
   (a, b) => +(b.data.updated ?? b.data.date) - +(a.data.updated ?? a.data.date),
 );
 const counts: Partial<Record<Topic, number>> = {};
 for (const p of all) counts[p.data.topic] = (counts[p.data.topic] ?? 0) + 1;
 const posts = topic ? all.filter((p) => p.data.topic === topic) : all;
-const title = topic ? `Blog: ${TOPICS[topic]}` : "Blog";
+const pages = Math.max(1, Math.ceil(posts.length / PER_PAGE));
+const shown = posts.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const base = topic ? `/blog/chu-de/${topic}/` : "/blog/";
+const href = (n: number) => (n === 1 ? base : `${base}trang/${n}/`);
+const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang ${page})` : "");
 ---
 
 <Base
@@ -35,7 +40,20 @@ const title = topic ? `Blog: ${TOPICS[topic]}` : "Blog";
 
   <section class="section tight">
     <div class="wrap">
-      {posts.length ? <ul class="grid">{posts.map((p) => <PostCard post={p} />)}</ul> : <p class="muted">Chưa có bài.</p>}
+      {shown.length ? <ul class="grid">{shown.map((p) => <PostCard post={p} />)}</ul> : <p class="muted">Chưa có bài.</p>}
+      {
+        pages > 1 && (
+          <nav class="pager" aria-label="Phân trang">
+            {page > 1 ? <a class="step" href={href(page - 1)} rel="prev">Trước</a> : <span class="step" />}
+            <ol>
+              {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
+                <li>{n === page ? <span aria-current="page">{n}</span> : <a href={href(n)}>{n}</a>}</li>
+              ))}
+            </ol>
+            {page < pages ? <a class="step" href={href(page + 1)} rel="next">Sau</a> : <span class="step" />}
+          </nav>
+        )
+      }
     </div>
   </section>
 
@@ -53,6 +71,37 @@ const title = topic ? `Blog: ${TOPICS[topic]}` : "Blog";
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 40px 24px;
+  }
+  .pager {
+    margin-top: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+  .pager ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 4px;
+  }
+  .pager a,
+  .pager span[aria-current] {
+    display: inline-grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 8px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .pager span[aria-current] {
+    background: var(--fg);
+    color: var(--bg);
+  }
+  .pager .step {
+    min-width: 64px;
   }
   @media (max-width: 900px) {
     .grid {

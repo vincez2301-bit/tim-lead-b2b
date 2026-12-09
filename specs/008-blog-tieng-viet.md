@@ -1,6 +1,6 @@
 # 008 — Blog tiếng Việt (dịch blog Epidemic Sound)
 
-- **Trạng thái:** Nháp <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
+- **Trạng thái:** Đã duyệt (09/12/2026) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
 ## Vấn đề / mục tiêu

@@ -7,6 +7,7 @@ export const TOPICS = {
   marketing: "Marketing",
 } as const;
 export type Topic = keyof typeof TOPICS;
+export const PER_PAGE = 12;
 export const TOPIC_SLUGS = Object.keys(TOPICS) as [Topic, ...Topic[]];
 
 /** Phút đọc ước tính (khoảng 220 từ/phút). */
