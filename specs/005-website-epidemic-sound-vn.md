@@ -120,3 +120,9 @@
 - Sóng nhạc ở đầu trang (trang chủ, Doanh nghiệp, Nhà sáng tạo); dải chữ chạy nơi dùng nhạc (trang chủ nền tối, Doanh nghiệp nền vàng); nội dung hiện dần khi cuộn; số liệu đếm lên.
 - Tắt hết khi người xem bật "giảm chuyển động"; không có JavaScript thì trang hiện tĩnh như cũ.
 - [x] Lighthouse điện thoại: trang chủ 97, Doanh nghiệp 96, các mục khác 100, CLS 0; không tràn ngang, không lỗi trên trang.
+
+## Đợt 7 (09/12/2026, Việt: bảng giá giống trang chính, vì creator cũng vào tìm nhạc)
+- Thay đợt 4–5 về giá: thêm trang **Bảng giá** (`/bang-gia/`, có trên menu) theo epidemicsound.com/pricing: Creator, Pro, Pro Plus; Business, Business Plus, Enterprise. Giá USD thanh toán theo năm, ghi ngày cập nhật và nguồn; giá theo khu vực có thể khác.
+- Gói cá nhân và Business: nút "Dùng thử 30 ngày" sang epidemicsound.com. Business Plus và Enterprise: nút "Nhận tư vấn" về form (đội Việt Nam phụ trách).
+- Giá nằm một chỗ: `site/src/data/pricing.ts`. Đổi giá thì sửa tệp đó và ngày cập nhật.
+- [x] Lighthouse điện thoại trang Bảng giá 98, các mục khác 100; không tràn ngang ở 375px, 820–1440px; không lỗi trên trang.
