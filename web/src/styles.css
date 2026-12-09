@@ -2856,6 +2856,26 @@ select.quote-add {
 .quote-words {
   font-style: italic;
 }
+.quote-option + .quote-option {
+  margin-top: 1rem;
+}
+.quote-reason {
+  margin: 0.2rem 0;
+}
+.quote-option-title {
+  margin-top: 0.5rem;
+}
+.pick-option {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+.pick-option legend {
+  font-weight: 600;
+  padding: 0;
+}
 .quote-doc h2 {
   font-size: 11pt;
   margin: 1rem 0 0.3rem;

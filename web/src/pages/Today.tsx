@@ -28,9 +28,9 @@ import { DealPanel } from "../components/DealPanel";
 import { DisqualifyDialog } from "../components/Disqualify";
 import { Ban, Mail } from "lucide-react";
 import { QuickEmail, hasQuickEmail } from "../components/QuickEmail";
-import { expiryText, fmtMoney, QUOTE_EXPIRY_WARN_DAYS, type Quote } from "../lib/quotes";
+import { baseNumber, expiryText, fmtMoney, QUOTE_EXPIRY_WARN_DAYS, type Quote } from "../lib/quotes";
 
-type OpenQuote = Pick<Quote, "deal_id" | "number" | "valid_until" | "total" | "currency">;
+type OpenQuote = Pick<Quote, "deal_id" | "number" | "valid_until" | "total" | "currency" | "variant">;
 /** Khách đang chốt: gần ký nhất lên trước. */
 const HOT_RANK: Partial<Record<DealRow["stage"], number>> = { commit: 0, proposal: 1, meeting: 2, connected: 3 };
 
@@ -86,7 +86,7 @@ export function TodayPage() {
         .order("renewal_at"),
       supabase
         .from("quotes")
-        .select("deal_id,number,valid_until,total,currency")
+        .select("deal_id,number,valid_until,total,currency,variant")
         .eq("status", "sent")
         .order("created_at", { ascending: false })
         .limit(1000),
@@ -96,7 +96,11 @@ export function TodayPage() {
     setRenewals((wonRes.data ?? []) as DealRow[]);
     // Báo giá mới nhất còn chờ của mỗi deal (lỗi bảng báo giá không chặn trang Hôm nay).
     const m = new Map<string, OpenQuote>();
-    for (const q of (quoteRes.data ?? []) as OpenQuote[]) if (!m.has(q.deal_id)) m.set(q.deal_id, q);
+    // Báo giá hai phương án: hiện phương án khuyên dùng (A), không hiện B.
+    for (const q of (quoteRes.data ?? []) as OpenQuote[]) {
+      const cur = m.get(q.deal_id);
+      if (!cur || (cur.variant === "starter" && q.variant === "recommended" && baseNumber(cur.number) === baseNumber(q.number))) m.set(q.deal_id, q);
+    }
     setQuotes(m);
   }, []);
   useEffect(() => {

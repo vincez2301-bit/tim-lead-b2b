@@ -68,8 +68,14 @@ Mục tiêu:
 - Nâng cấp giữa kỳ: khách mua thêm top-up. Đây là cách giảm rủi ro duy nhất đưa vào báo giá và email.
 - Thuật ngữ bán hàng không đưa ra cho khách.
 - Số báo giá: chung một số, đuôi A/B (Claude chọn, vì khách dễ nhắc lại).
+- Cả hai phương án lấy từ bảng giá riêng của Việt (gói Enterprise / Business Pro báo giá riêng). Website không đăng bảng giá hay bảng so sánh gói.
 
 ## Kế hoạch (Claude điền sau khi duyệt)
-- **Tệp sửa:** …
-- **Thứ tự làm:** …
-- **Kiểm tra:** …
+- **Tệp sửa:**
+  - `supabase/migrations/20261209000200_quote_options.sql`: cột `variant`, `pair_id`, `reason`, `upgrade_note`; trigger đánh số A/B; mẫu email v9 (gộp cả hai vào một migration).
+  - `web/src/lib/quotes.ts`: kiểu dữ liệu, email hai phương án, gom nhóm A/B.
+  - `web/src/components/ClosePlan.tsx`: tạo A rồi B (B lỗi thì xoá A), gửi, khách chọn A/B, ARR theo phương án chọn.
+  - `web/src/pages/QuotePrint.tsx`: mở A hay B đều in cả hai, A trước.
+  - `web/src/pages/Settings.tsx` (ô "Mở rộng khi cần"), `Today.tsx` (hiện A), `Library.tsx` (bộ mẫu v9).
+- **Thứ tự làm:** migration + test SQL → lib → khung chốt → trang in → Cài đặt, Hôm nay, Thư viện.
+- **Kiểm tra:** `tests/sql/99d_quote_options_test.sql` (số A/B, chặn B lẻ, quyền), toàn bộ test SQL, `npm run build`.

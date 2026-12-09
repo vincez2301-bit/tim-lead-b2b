@@ -481,6 +481,7 @@ function PriceBookForm({ isAdmin }: { isAdmin: boolean }) {
   const [rate, setRate] = useState(String(init.usd_vnd));
   const [days, setDays] = useState(String(init.valid_days));
   const [terms, setTerms] = useState(init.terms);
+  const [upgradeNote, setUpgradeNote] = useState(init.upgrade_note);
   const [rows, setRows] = useState<PriceRowDraft[]>(() =>
     init.items.map((it) => ({ name: it.name, detail: it.detail ?? "", price: String(it.unit_price), unit: it.unit ?? "năm" })),
   );
@@ -501,7 +502,7 @@ function PriceBookForm({ isAdmin }: { isAdmin: boolean }) {
     const validDays = Number(days);
     if (!usdVnd || usdVnd < 1000) return setMsg({ kind: "error", text: "Tỷ giá USD/VND chưa đúng (ví dụ 26.000)." });
     if (!Number.isInteger(validDays) || validDays < 1 || validDays > 180) return setMsg({ kind: "error", text: "Số ngày hiệu lực từ 1 đến 180." });
-    const v: PriceBook = { currency, usd_vnd: usdVnd, valid_days: validDays, items, terms };
+    const v: PriceBook = { currency, usd_vnd: usdVnd, valid_days: validDays, items, terms, upgrade_note: upgradeNote.trim().slice(0, 1000) };
     const err = await save("price_book", v);
     setMsg(err ? { kind: "error", text: err } : { kind: "ok", text: `Đã lưu bảng giá (${items.length} gói).` });
   }
@@ -551,6 +552,17 @@ function PriceBookForm({ isAdmin }: { isAdmin: boolean }) {
       <label>
         Điều khoản mặc định
         <textarea rows={4} value={terms} disabled={!isAdmin} onChange={(e) => setTerms(e.target.value)} />
+      </label>
+      <label>
+        Ghi chú mở rộng (in ở báo giá hai phương án, mục “Mở rộng khi cần”)
+        <textarea
+          rows={2}
+          maxLength={1000}
+          value={upgradeNote}
+          disabled={!isAdmin}
+          onChange={(e) => setUpgradeNote(e.target.value)}
+          placeholder="Ví dụ: Khi cần thêm người dùng hoặc kênh giữa kỳ, chỉ cần mua thêm (top-up), không phải ký lại hợp đồng."
+        />
       </label>
       <div className="row">
         <button type="button" className="btn-primary" disabled={!isAdmin} onClick={() => void submit()}>

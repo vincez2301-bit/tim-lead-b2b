@@ -5,6 +5,7 @@ import { addDays, fmtDay, todayIso } from "./pipeline";
 
 export type Currency = "USD" | "VND";
 export type QuoteStatus = "sent" | "accepted" | "declined";
+export type QuoteVariant = "recommended" | "starter";
 
 export interface PriceItem {
   name: string;
@@ -19,6 +20,8 @@ export interface PriceBook {
   valid_days: number;
   items: PriceItem[];
   terms: string;
+  /** Ghi chú mở rộng in kèm báo giá hai phương án (cách nâng cấp giữa kỳ: mua thêm top-up). Trống = không in. */
+  upgrade_note: string;
 }
 export interface QuoteLine {
   name: string;
@@ -39,6 +42,12 @@ export interface Quote {
   valid_until: string;
   terms: string | null;
   contact_name: string | null;
+  /** Báo giá hai phương án: A khuyên dùng, B khởi đầu (null = một phương án). */
+  variant: QuoteVariant | null;
+  /** B trỏ về A. */
+  pair_id: string | null;
+  reason: string | null;
+  upgrade_note: string | null;
   status: QuoteStatus;
   created_by: string | null;
   created_at: string;
@@ -62,6 +71,7 @@ export function getPriceBook(s: SettingsMap): PriceBook {
       ? v.items.filter((x): x is PriceItem => !!x && typeof x.name === "string" && x.name.trim() !== "" && typeof x.unit_price === "number")
       : [],
     terms: typeof v.terms === "string" ? v.terms : DEFAULT_TERMS,
+    upgrade_note: typeof v.upgrade_note === "string" ? v.upgrade_note.slice(0, 1000) : "",
   };
 }
 
@@ -130,14 +140,25 @@ export function vndInWords(v: number): string {
 }
 
 // ------------------------------------------------------------------ Email gửi báo giá
-export function quoteEmail(
-  q: Pick<Quote, "number" | "currency" | "items" | "discount_pct" | "total" | "valid_until">,
-  v: { xung_ho: string; anh_chi: string; cong_ty: string; chu_ky: string },
-): { subject: string; body: string } {
+type EmailQuote = Pick<Quote, "number" | "currency" | "items" | "discount_pct" | "total" | "valid_until"> &
+  Partial<Pick<Quote, "reason" | "upgrade_note">>;
+
+function itemLines(q: EmailQuote): string[] {
   const lines = q.items.map(
     (l) => `• ${l.name}${l.qty !== 1 ? ` × ${l.qty}` : ""}: ${fmtMoney(l.qty * l.unit_price, q.currency)}${l.unit ? `/${l.unit}` : ""}`,
   );
   if (q.discount_pct > 0) lines.push(`• Ưu đãi: giảm ${q.discount_pct}%`);
+  return lines;
+}
+
+/** Email gửi báo giá. Có `alt` (phương án B) thì gửi hai phương án, A khuyên dùng đứng trước. */
+export function quoteEmail(
+  q: EmailQuote,
+  v: { xung_ho: string; anh_chi: string; cong_ty: string; chu_ky: string },
+  alt?: EmailQuote | null,
+): { subject: string; body: string } {
+  if (alt) return pairEmail(q, alt, v);
+  const lines = itemLines(q);
   lines.push(`• Tổng cộng: ${fmtMoney(q.total, q.currency)} (chưa gồm thuế, nếu có)`);
   const anh = v.anh_chi.charAt(0).toUpperCase() + v.anh_chi.slice(1);
   return {
@@ -172,4 +193,63 @@ export async function loadQuotes(dealId: string): Promise<Quote[]> {
   const { data, error } = await supabase.from("quotes").select("*").eq("deal_id", dealId).order("created_at", { ascending: false });
   if (error) throw new Error(error.message);
   return (data ?? []) as Quote[];
+}
+
+/** Số báo giá chung của hai phương án (bỏ đuôi -A / -B). */
+export function baseNumber(number: string): string {
+  return number.replace(/-[AB]$/, "");
+}
+
+export const VARIANT_LABEL: Record<QuoteVariant, string> = { recommended: "Khuyên dùng", starter: "Khởi đầu" };
+export const variantLetter = (q: Pick<Quote, "variant">) => (q.variant === "starter" ? "B" : "A");
+
+function pairEmail(
+  a: EmailQuote,
+  b: EmailQuote,
+  v: { xung_ho: string; anh_chi: string; cong_ty: string; chu_ky: string },
+): { subject: string; body: string } {
+  const base = baseNumber(a.number);
+  const anh = v.anh_chi.charAt(0).toUpperCase() + v.anh_chi.slice(1);
+  const parts = [
+    `Kính gửi ${v.xung_ho},\n\n`,
+    `Em cảm ơn ${v.anh_chi} đã dành thời gian trao đổi. Em xin gửi báo giá số ${base} (file PDF đính kèm) với hai phương án:\n\n`,
+    `Phương án A, khuyên dùng: ${fmtMoney(a.total, a.currency)} (chưa gồm thuế, nếu có)\n${itemLines(a).join("\n")}\n`,
+    a.reason ? `Vì sao em khuyên dùng: ${a.reason}\n` : "",
+    `\nPhương án B, khởi đầu: ${fmtMoney(b.total, b.currency)} (chưa gồm thuế, nếu có)\n${itemLines(b).join("\n")}\n`,
+    a.upgrade_note ? `\nMở rộng khi cần: ${a.upgrade_note}\n` : "",
+    `\nBáo giá có hiệu lực đến ngày ${fmtDate(a.valid_until)}. ${anh} chỉ cần trả lời “chọn A” hoặc “chọn B”, ` +
+      `em sẽ gửi hợp đồng ngay trong ngày và kích hoạt tài khoản cho ${v.cong_ty} ngay khi hoàn tất thủ tục.\n\n`,
+    `Trân trọng,\n${v.chu_ky}`,
+  ];
+  return { subject: `Báo giá ${base} – Epidemic Sound cho ${v.cong_ty}`, body: parts.join("") };
+}
+
+/** Một lần báo giá: một phương án (alt = null) hoặc hai phương án (main = A, alt = B). */
+export interface QuoteGroup {
+  main: Quote;
+  alt: Quote | null;
+}
+
+/** Gom báo giá theo lần gửi, mới nhất trước (danh sách vào đã sắp mới nhất trước). */
+export function groupQuotes(list: Quote[]): QuoteGroup[] {
+  const groups: QuoteGroup[] = [];
+  const starters = new Map(list.filter((q) => q.variant === "starter" && q.pair_id).map((q) => [q.pair_id as string, q]));
+  for (const q of list) {
+    if (q.variant === "starter" && q.pair_id && list.some((x) => x.id === q.pair_id)) continue;
+    groups.push({ main: q, alt: q.variant === "recommended" ? (starters.get(q.id) ?? null) : null });
+  }
+  return groups.sort((x, y) => (x.main.created_at < y.main.created_at ? 1 : x.main.created_at > y.main.created_at ? -1 : 0));
+}
+
+/** Trạng thái chung của một lần báo giá: có phương án được chọn → đồng ý; mọi phương án bị từ chối → không chọn. */
+export function groupStatus(g: QuoteGroup): QuoteStatus {
+  const all = g.alt ? [g.main, g.alt] : [g.main];
+  if (all.some((q) => q.status === "accepted")) return "accepted";
+  if (all.every((q) => q.status === "declined")) return "declined";
+  return "sent";
+}
+
+/** Phương án khách đã chọn (hoặc A nếu chưa chọn). */
+export function chosenQuote(g: QuoteGroup): Quote {
+  return g.alt?.status === "accepted" ? g.alt : g.main;
 }

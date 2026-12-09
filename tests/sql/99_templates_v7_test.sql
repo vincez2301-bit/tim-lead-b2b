@@ -66,9 +66,9 @@ select pg_temp.ok(jsonb_array_length(public.default_message_templates_v7()) = 38
 select public.apply_sales_defaults();
 select public.apply_sales_defaults(); -- bấm lại không ghi đè bản sao lưu bằng v7
 reset role;
-select pg_temp.ok((select value = public.default_message_templates_v8() from public.settings where key = 'message_templates'), 'nút Dùng bộ mới áp dụng bộ mới nhất (v8)');
+select pg_temp.ok((select value = public.default_message_templates_v9() from public.settings where key = 'message_templates'), 'nút Dùng bộ mới áp dụng bộ mới nhất (v9)');
 select pg_temp.ok((select value = public.default_cadence_v6() from public.settings where key = 'cadence'), 'đang dùng lịch v6');
-select pg_temp.ok((select s.value = b.value from public.settings s, before_tpl b where s.key = 'message_templates_backup_v7'),
+select pg_temp.ok((select s.value = b.value from public.settings s, before_tpl b where s.key = 'message_templates_backup_v8'),
   'sao lưu đúng bộ trước đó');
 select pg_temp.ok((select next_action = 'Email theo dõi 4: chi phí tính thế nào' from public.deals where id = '00000000-0000-0000-0000-00000000d701'),
   'việc đang hẹn đổi theo tên email mới');
