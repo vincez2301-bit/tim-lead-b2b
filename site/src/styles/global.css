@@ -392,3 +392,23 @@ a:hover .media img {
   border-radius: var(--ui-radius);
   background: var(--fg);
 }
+
+/* Nút tạm dừng nền động (video, ảnh trôi): chỉ hiện khi đang có chuyển động. */
+.pause-btn {
+  display: none;
+  position: absolute;
+  z-index: 3;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.motion .pause-btn {
+  display: inline-flex;
+  align-items: center;
+}

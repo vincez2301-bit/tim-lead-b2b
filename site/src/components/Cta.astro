@@ -28,9 +28,11 @@ const {
         <a class="link" href={secondary.href}>{secondary.label}</a>
       </div>
     </div>
+    {Astro.slots.has("media") ? <slot name="media" /> : (
     <div class="media">
       <Image src={img} alt="Ảnh cắt ghép: nhiều bàn tay giơ ngón cái trên nền hồng" widths={[480, 800, 1100]} sizes="(max-width: 760px) 100vw, 480px" />
     </div>
+    )}
   </div>
 </section>
 

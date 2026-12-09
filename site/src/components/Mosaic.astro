@@ -1,0 +1,101 @@
+---
+// Ảnh collage của Epidemic Sound trôi chậm trong 3 cột (như ảnh GIF), có nút tạm dừng.
+// Tắt chuyển động khi người xem bật "giảm chuyển động" (theo lớp .motion).
+import { Image } from "astro:assets";
+import tvHead from "../assets/img/tv-head-green.jpg";
+import newspaper from "../assets/img/newspaper-orange.jpg";
+import turntable from "../assets/img/turntable-grey.jpg";
+import phone from "../assets/img/phone-collage-yellow.jpg";
+import thumbsUp from "../assets/img/thumbs-up-pink.jpg";
+import camcorder from "../assets/img/camcorder-blue.jpg";
+import rainbow from "../assets/img/tv-rainbow-sky.jpg";
+import clapper from "../assets/img/clapperboard-orange.jpg";
+import cameraGirl from "../assets/img/camera-girl-pink.jpg";
+
+const COLS = [
+  [tvHead, newspaper, turntable],
+  [cameraGirl, phone, thumbsUp],
+  [camcorder, rainbow, clapper],
+];
+---
+
+<div class="mosaic" data-anim>
+  <div class="mgrid" aria-hidden="true">
+    {
+      COLS.map((col) => (
+        <div class="mcol">
+          <div class="mtrack">
+            {[...col, ...col].map((img) => (
+              <Image src={img} alt="" widths={[200, 400]} sizes="200px" loading="lazy" />
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+  <button class="pause-btn" type="button" data-pause>Tạm dừng</button>
+</div>
+
+<script>
+  import "../scripts/pause";
+</script>
+
+<style>
+  .mosaic {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--ui-radius);
+    background: var(--surface);
+  }
+  .mgrid {
+    position: absolute;
+    inset: -30% -12%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    transform: rotate(-6deg);
+  }
+  .mtrack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .mtrack img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--ui-radius);
+  }
+  :global(.motion) .mtrack {
+    animation: mosaic-up 36s linear infinite;
+  }
+  :global(.motion) .mcol:nth-child(2) .mtrack {
+    animation-name: mosaic-down;
+    animation-duration: 44s;
+  }
+  :global(.motion) .mcol:nth-child(3) .mtrack {
+    animation-duration: 40s;
+  }
+  .mosaic.paused .mtrack {
+    animation-play-state: paused;
+  }
+  @keyframes mosaic-up {
+    to {
+      transform: translateY(calc(-50% - 6px));
+    }
+  }
+  @keyframes mosaic-down {
+    from {
+      transform: translateY(calc(-50% - 6px));
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  .pause-btn {
+    right: 12px;
+    bottom: 12px;
+  }
+</style>

@@ -134,3 +134,8 @@
 - Đầu trang chủ: nền động bằng ảnh collage của Epidemic Sound trôi chậm (như ảnh GIF, nhưng nhẹ hơn và nét hơn), có nút "Tạm dừng"; tắt khi người xem bật "giảm chuyển động".
 - [x] Lighthouse điện thoại: trang chủ 97, Video 98; CLS 0; không tràn ngang; bấm video phát đúng chỗ.
 - Thêm mục "I Made It Anyway" (chiến dịch 2026) trên trang Video: 6 video từ danh sách phát YouTube chính thức. Không đưa Instagram lên web (Việt chốt).
+
+## Đợt 9 (09/12/2026, Việt: dùng video "Bring your story to life" làm nền đầu trang)
+- Đầu trang chủ: nền là đoạn 9 giây không chữ (phong cảnh, thành phố) cắt từ video chính thức "Bring your story to life with Epidemic Sound" do Việt gửi. Tắt tiếng, phát lặp; máy tính bản 720p (1,4 MB), điện thoại 540p (0,9 MB); chỉ tải sau khi trang tải xong; có nút "Tạm dừng"; không phát khi bật "giảm chuyển động" hoặc tiết kiệm dữ liệu, khi đó chỉ hiện ảnh tĩnh.
+- Nền ảnh trôi cũ chuyển xuống khối "Thử nhạc trên chính video của bạn" cuối trang chủ, có nút "Tạm dừng" riêng.
+- [x] Lighthouse điện thoại trang chủ 96 (4 lần chạy), CLS 0; không tràn ngang; nút tạm dừng dừng/phát đúng.
