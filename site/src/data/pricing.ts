@@ -15,7 +15,7 @@ export interface Plan {
 }
 
 export const CREDITS =
-  "Mỗi gói có 250.000 tín dụng/tháng cho công cụ AI: tới 250 bản chỉnh bài, 5 giờ lồng tiếng, nhạc nền cho 50–100 video trong Studio. Mua thêm khi cần.";
+  "Mỗi gói có 250.000 credit mỗi tháng cho công cụ AI: tới 250 bản chỉnh bài, 5 giờ lồng tiếng, nhạc nền cho 50–100 video trong Studio. Mua thêm khi cần.";
 
 export const PERSONAL: Plan[] = [
   {
@@ -28,7 +28,7 @@ export const PERSONAL: Plan[] = [
       "Dùng cho mạng xã hội, podcast, website",
       "Gồm nội dung tài trợ và chạy quảng cáo (boost)",
       "Kiếm tiền trên 1 kênh mỗi nền tảng",
-      "MCP và plugin",
+      "Plugin cho phần mềm dựng và trợ lý AI",
     ],
     cta: "trial",
   },
@@ -61,9 +61,9 @@ export const BUSINESS: Plan[] = [
     features: [
       "Tải không giới hạn nhạc và hiệu ứng âm thanh",
       "Dùng mọi nơi: mạng xã hội, website, quảng cáo",
-      "Influencer marketing",
+      "Dùng cho nội dung KOL, KOC",
       "Làm video cho khách hàng",
-      "Bảo vệ tới 3 kênh mỗi nền tảng",
+      "Kết nối tới 3 kênh mỗi nền tảng",
       "2 thành viên, hỗ trợ ưu tiên",
     ],
     cta: "trial",
@@ -76,10 +76,10 @@ export const BUSINESS: Plan[] = [
     intro: "Mọi thứ của Business, thêm:",
     features: [
       "Streaming và sự kiện trực tiếp",
-      "Bảo vệ tới 10 kênh mỗi nền tảng",
-      "Bảo vệ nội dung ở mức cao hơn",
+      "Kết nối tới 10 kênh mỗi nền tảng",
+      "Xử lý claim nâng cao",
       "Tới 10 thành viên",
-      "Hỗ trợ ưu tiên và onboarding",
+      "Hỗ trợ ưu tiên, hướng dẫn ban đầu cho đội",
     ],
     cta: "consult",
   },
@@ -90,11 +90,11 @@ export const BUSINESS: Plan[] = [
     for: "Thương hiệu, agency, đài truyền hình phát hành rộng, doanh thu trên 25 triệu USD.",
     features: [
       "Phát hành mọi nơi, mọi kênh, mọi khách hàng",
-      "Bảo vệ nội dung quy mô lớn trên kênh và URL",
+      "Xử lý claim cho nhiều kênh và đường link",
       "Đăng nhập một lần (SSO) cho cả đội",
       "Tích hợp công cụ và quy trình",
       "Chuyên gia tuyển chọn nhạc",
-      "Người phụ trách riêng (CSM)",
+      "Người phụ trách tài khoản riêng",
     ],
     cta: "consult",
   },

@@ -28,7 +28,7 @@ export const CASES: Case[] = [
     name: "Premier League",
     sector: "Giải bóng đá Ngoại hạng Anh",
     metric: "Gấp 1,5 lần",
-    text: "hiệu quả của video dùng bài PRESSURE! so với nội dung thường.",
+    text: "là hiệu quả của video dùng bài PRESSURE!, so với video thường của giải.",
     url: `${BASE}premier-league/`,
   },
   {
@@ -52,7 +52,7 @@ export const CASES: Case[] = [
     name: "ATTN:",
     sector: "Truyền thông số, Mỹ",
     metric: "150 giờ",
-    text: "làm cue sheet tiết kiệm mỗi năm (ước tính).",
+    text: "tiết kiệm mỗi năm nhờ không phải làm cue sheet (ước tính).",
     url: `${BASE}attn/`,
   },
   {

@@ -1,6 +1,6 @@
 ---
 title: "Dùng nhạc có bản quyền trên YouTube"
-description: "Cách tìm nhạc an toàn bản quyền cho YouTube, kiếm tiền đúng cách và tránh claim bản quyền cũng như strike."
+description: "Cần giấy phép gì để dùng nhạc trên YouTube, claim và gậy bản quyền khác nhau thế nào, và cách giữ kênh an toàn khi bật kiếm tiền."
 date: 2026-03-02
 updated: 2026-03-30
 source: "https://www.epidemicsound.com/blog/how-to-use-copyrighted-music-on-youtube-legally/"
@@ -8,90 +8,82 @@ topic: ban-quyen
 cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1200/2026/03/woman-in-front-of-mountains.webp"
 ---
 
-> **Tóm tắt:** Dùng nhạc có bản quyền trên YouTube cần có giấy phép hợp lệ. Nếu không có, bạn có thể bị gỡ video, bị tắt kiếm tiền và gặp rắc rối pháp lý. Kho nhạc của Epidemic Sound có nghệ sĩ đẳng cấp thế giới, giá phải chăng và an toàn khi dùng trên YouTube.
+> **Tóm tắt:** Muốn dùng nhạc có bản quyền trên YouTube, bạn cần giấy phép hợp lệ. Không có giấy phép, video có thể bị gỡ, bị tắt kiếm tiền, và kênh có thể gặp rắc rối pháp lý. Nhạc Epidemic Sound đã được cấp phép để dùng trên YouTube, bạn chỉ trả phí theo gói.
 
 ## Cấp phép nhạc cho YouTube là gì?
 
-[Cấp phép nhạc](https://www.epidemicsound.com/how-it-works/music-licensing/) cho [YouTube](https://www.epidemicsound.com/youtube/) là quá trình chủ sở hữu quyền cho phép bạn dùng nhạc của họ trên YouTube. Thỏa thuận có giá trị pháp lý này giúp nhà sáng tạo đăng và [kiếm tiền từ nội dung YouTube](https://www.epidemicsound.com/blog/youtube-monetization/) mà không lo claim bản quyền hay rắc rối pháp lý.
+[Cấp phép nhạc](https://www.epidemicsound.com/how-it-works/music-licensing/) cho [YouTube](https://www.epidemicsound.com/youtube/) là việc chủ sở hữu quyền cho phép bạn dùng nhạc của họ trong video YouTube. Đây là thoả thuận có giá trị pháp lý, giúp bạn đăng và [kiếm tiền từ video](https://www.epidemicsound.com/blog/youtube-monetization/) mà không lo bị khiếu nại bản quyền hay gặp rắc rối pháp lý.
 
-Cấp phép nhạc thường đi kèm một khoản thanh toán cho chủ sở hữu quyền. Đổi lại, bạn được dùng nhạc của họ trong phạm vi giấy phép — ở đây là trên YouTube.
+Thường bạn phải trả một khoản phí cho chủ sở hữu quyền. Đổi lại, bạn được dùng nhạc trong phạm vi giấy phép, ở đây là trên YouTube.
 
-Nếu không có giấy phép, hệ thống Content ID của YouTube có thể hạn chế, tắt tiếng hoặc tắt kiếm tiền video của bạn. Vì vậy nhiều nhà sáng tạo chọn Thư viện âm thanh YouTube (YouTube Audio Library): một bộ sưu tập nhạc trên nền tảng, tuy hạn chế nhưng là [nhạc không bản quyền (copyright-free).](https://www.epidemicsound.com/blog/what-is-copyright-free-music/)
+Nếu không có giấy phép, hệ thống Content ID của YouTube có thể hạn chế, tắt tiếng hoặc tắt kiếm tiền video. Vì vậy nhiều nhà sáng tạo dùng thư viện nhạc miễn phí có sẵn trên YouTube. Thư viện này ít bài, nhưng là [nhạc không bản quyền](https://www.epidemicsound.com/blog/what-is-copyright-free-music/).
 
-<img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/person-picking-flowers.webp" alt="Một khách hàng chọn hoa từ quầy trưng bày" width="1920" height="1280" loading="lazy" decoding="async" />
+<img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/person-picking-flowers.webp" alt="Một người chọn hoa ở quầy" width="1920" height="1280" loading="lazy" decoding="async" />
 
-## Vì sao bản quyền quan trọng với nhà sáng tạo trên YouTube?
+## Vì sao bản quyền quan trọng với người làm YouTube?
 
-Bản quyền áp dụng cho nhạc cũng như cho video. Đây là khung pháp lý bảo vệ tài sản trí tuệ của người sáng tạo, dù đó là một bài hát, một bức ảnh, một cuốn sách, một clip YouTube hay bất cứ thứ gì khác.
+Bản quyền áp dụng cho nhạc cũng như cho video. Luật bản quyền bảo vệ sản phẩm sáng tạo của tác giả, dù đó là bài hát, bức ảnh, cuốn sách hay một clip YouTube.
 
-Sản phẩm sáng tạo có giá trị thật. Dùng nhạc có bản quyền trên YouTube mà không có giấy phép hợp lệ là vi phạm pháp luật và có thể gây hậu quả nghiêm trọng. Ví dụ, kênh của người vi phạm nhiều lần có thể bị xóa vĩnh viễn.
+Dùng nhạc có bản quyền trên YouTube mà không có giấy phép là vi phạm pháp luật và có thể để lại hậu quả nặng. Kênh vi phạm nhiều lần có thể bị xoá vĩnh viễn.
 
-## Tôi có thể dùng nhạc có bản quyền trên YouTube không?
+## Tôi có được dùng nhạc có bản quyền trên YouTube không?
 
-Bạn có thể dùng nhạc trên YouTube nếu bạn sở hữu bản nhạc, có giấy phép cho bản nhạc, dùng thư viện nhạc không bản quyền, dùng Creator Music của YouTube, hoặc tìm một đối tác âm nhạc như Epidemic Sound.
+Được, nếu bạn thuộc một trong các trường hợp sau:
 
-- **Bạn sở hữu bản nhạc:** Bạn có thể tự sáng tác, thu âm và phát hành bản nhạc, hoặc đã mua đủ mọi quyền cần thiết.
-- **Bạn có giấy phép cho bản nhạc:** Bạn đã liên hệ chủ sở hữu quyền và có giấy phép dùng bản nhạc trên YouTube.
-- **Bạn dùng thư viện nhạc không bản quyền:** Nếu bạn dùng được một thư viện nhạc không bản quyền như Thư viện âm thanh YouTube (YouTube Audio Library), bạn có thể dùng các bản nhạc đủ điều kiện trong nội dung của mình.
-- **Bạn dùng YouTube Creator Music:** Bạn có thể chia sẻ doanh thu với chủ sở hữu quyền hoặc mua giấy phép bản nhạc trực tiếp qua YouTube Creator Music. Bộ sưu tập nhạc này còn hạn chế, đang mở rộng dần và hiện chỉ dành cho nhà sáng tạo ở Mỹ.
-- **Bạn có đối tác âm nhạc:** Giấy phép Epidemic Sound bao gồm *mọi* quyền. Bạn có thể dùng hơn 55.000 bản nhạc đẳng cấp thế giới trong nội dung trên YouTube, các [nền tảng mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/) khác và [podcast.](https://www.epidemicsound.com/podcasts/) Hơn cả royalty-free (không trả thêm tiền tác quyền). Là yên tâm.
+- **Bạn sở hữu bài nhạc:** bạn tự sáng tác, thu âm và phát hành, hoặc đã mua đủ mọi quyền cần thiết.
+- **Bạn có giấy phép cho bài nhạc:** bạn đã liên hệ chủ sở hữu quyền và được cấp phép dùng trên YouTube.
+- **Bạn dùng thư viện nhạc không bản quyền:** ví dụ thư viện nhạc miễn phí của YouTube. Bạn dùng được những bài đủ điều kiện.
+- **Bạn mua giấy phép qua chương trình cấp phép của YouTube:** bạn chia doanh thu với chủ sở hữu quyền hoặc mua giấy phép từng bài. Kho nhạc còn ít và hiện chỉ dành cho nhà sáng tạo ở Mỹ.
+- **Bạn dùng một dịch vụ nhạc có giấy phép như Epidemic Sound:** giấy phép gồm mọi quyền. Bạn dùng được hơn 55.000 bài nhạc cho video YouTube, các [mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/) khác và [podcast](https://www.epidemicsound.com/podcasts/).
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/ES_Blog_55k_tracks_006_288KB-2.gif" alt="" width="1536" height="480" loading="lazy" decoding="async" />
 
-## Tôi có thể dùng nhạc từ thư viện YouTube Shorts trong video dài không?
+## Nhạc trong thư viện YouTube Shorts có dùng cho video dài được không?
 
-Bạn không thể dùng các bản nhạc từ thư viện âm thanh [YouTube Shorts](https://www.epidemicsound.com/blog/everything-you-need-to-know-about-youtube-shorts/) trong nội dung YouTube dạng dài. Chủ sở hữu quyền ký các thỏa thuận cấp phép riêng cho Shorts, nên một bản nhạc dùng được cho Shorts có thể chưa được xử lý quyền cho nội dung dạng dài.
+Không. Chủ sở hữu quyền ký thoả thuận cấp phép riêng cho [YouTube Shorts](https://www.epidemicsound.com/blog/everything-you-need-to-know-about-youtube-shorts/), nên một bài dùng được cho Shorts chưa chắc đã được cấp phép cho video dài.
 
-## YouTube xử lý nhạc có bản quyền như thế nào?
+## YouTube xử lý nhạc có bản quyền thế nào?
 
-YouTube quản lý nhạc có bản quyền bằng hệ thống nhận diện dấu vân tay âm thanh tự động gọi là Content ID, quét mọi video tải lên và đối chiếu với một cơ sở dữ liệu âm thanh khổng lồ. Khi hệ thống tìm thấy bản trùng khớp, nó thông báo cho chủ sở hữu quyền và áp dụng chính sách họ chọn.
+YouTube dùng Content ID, hệ thống tự nhận diện âm thanh. Content ID quét mọi video được tải lên và so với một kho dữ liệu âm thanh rất lớn. Khi tìm thấy đoạn trùng, hệ thống báo cho chủ sở hữu quyền và áp dụng cách xử lý họ đã chọn.
 
-Chủ sở hữu quyền có thể phản hồi một claim bản quyền Content ID theo các cách sau:
+Khi có khiếu nại bản quyền (claim) qua Content ID, chủ sở hữu quyền có thể:
 
-- **Chặn video:** Video của bạn có thể bị tắt tiếng hoặc không xem được ở một số khu vực, thậm chí trên toàn thế giới.
-- **Theo dõi video:** Chủ sở hữu quyền có thể xem số liệu lượt xem của video.
-- **Kiếm tiền từ video:** Chủ sở hữu quyền có thể [chạy quảng cáo](https://www.epidemicsound.com/blog/how-to-use-youtube-advertising/) trên nội dung của bạn và nhận doanh thu từ đó.
+- **Chặn video:** video bị tắt tiếng hoặc không xem được ở một số nước, có khi ở mọi nước.
+- **Theo dõi video:** xem số liệu lượt xem của video.
+- **Kiếm tiền từ video:** [chạy quảng cáo](https://www.epidemicsound.com/blog/how-to-use-youtube-advertising/) trên video của bạn và nhận doanh thu.
 
-Nếu chủ sở hữu quyền muốn đi xa hơn, họ có thể gửi thông báo gỡ nội dung vì vi phạm bản quyền. Nếu thành công, cảnh cáo bản quyền (strike) sẽ gỡ nội dung của bạn và nằm lại trong hồ sơ. Nếu bạn nhận ba strike trong vòng 90 ngày, kênh của bạn có thể bị chấm dứt.
+Nếu muốn mạnh tay hơn, chủ sở hữu quyền có thể gửi yêu cầu gỡ video vì vi phạm bản quyền. Nếu yêu cầu hợp lệ, video bị gỡ và kênh bị một gậy bản quyền (copyright strike). Ba gậy trong 90 ngày thì kênh có thể bị xoá.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/athlete-running-up-some-stairs.webp" alt="Một vận động viên chạy lên cầu thang" width="1920" height="1280" loading="lazy" decoding="async" />
 
-## Chuyện gì xảy ra nếu tôi nhận strike bản quyền trên YouTube?
+## Bị gậy bản quyền trên YouTube thì sao?
 
-Nếu bạn nhận một strike bản quyền trên YouTube, nghĩa là chủ sở hữu quyền đã gửi thông báo gỡ nội dung vì vi phạm bản quyền hợp lệ nhắm vào video của bạn.
+Bị gậy bản quyền nghĩa là chủ sở hữu quyền đã gửi yêu cầu gỡ video hợp lệ vì vi phạm bản quyền. Đây là chế tài theo luật bản quyền số của Mỹ ([DMCA](https://www.epidemicsound.com/blog/what-is-the-dmca/)), có thể ảnh hưởng nặng tới kênh.
 
-Kết quả là một strike bản quyền: một hình phạt pháp lý theo [Đạo luật Bản quyền Thiên niên kỷ số (DMCA),](https://www.epidemicsound.com/blog/what-is-the-dmca/) có thể ảnh hưởng nghiêm trọng đến tài khoản của bạn.
+YouTube áp dụng quy tắc ba gậy. Gậy đầu tiên nhẹ nhất: video bị gỡ, gậy nằm trên kênh 90 ngày, và bạn phải học khoá Copyright School của YouTube.
 
-YouTube áp dụng cơ chế ba strike, và strike đầu tiên là nhẹ nhất. Video vi phạm bị gỡ và strike nằm trên tài khoản của bạn 90 ngày. Bạn cũng phải học Trường học bản quyền (Copyright School) của YouTube — cứ nghĩ như một lớp học luật giao thông, nhưng không nguy hiểm bằng.
+Gậy thứ hai trong vòng 90 ngày cũng xử lý tương tự. Nếu bạn đã học xong Copyright School, gậy sẽ hết hạn sau 90 ngày.
 
-Nếu bạn nhận hai strike bản quyền trên YouTube trong vòng 90 ngày, quy định cũng tương tự. Nếu bạn đã hoàn thành Copyright School, strike sẽ hết hạn sau 90 ngày.
+Nếu kênh có ba gậy còn hiệu lực, tài khoản và các kênh liên quan có thể bị xoá, và bạn không được lập tài khoản mới.
 
-Nhưng nếu bạn có ba strike bản quyền còn hiệu lực, tài khoản và các kênh liên quan có thể bị chấm dứt. Bạn không được phép lập tài khoản mới.
+## Claim và gậy bản quyền khác nhau thế nào?
 
-## Strike bản quyền khác gì claim bản quyền trên YouTube?
+Claim là thông báo tự động, cho phép chủ sở hữu quyền chặn, theo dõi hoặc kiếm tiền từ một video, nhưng không ảnh hưởng tới cả kênh. Gậy bản quyền là yêu cầu gỡ video có giá trị pháp lý và có thể ảnh hưởng tới cả kênh.
 
-Claim bản quyền trên YouTube là thông báo tự động cho phép chủ sở hữu quyền chặn, theo dõi hoặc kiếm tiền từ video của bạn, nhưng không ảnh hưởng đến toàn bộ kênh. Strike bản quyền là yêu cầu gỡ nội dung có giá trị pháp lý, có thể gây hại cho kênh của bạn.
+<img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/driving-in-a-car-to-the-coast.webp" alt="Lái xe ra biển trong một ngày nắng" width="1920" height="1280" loading="lazy" decoding="async" />
 
-<img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/driving-in-a-car-to-the-coast.webp" alt="Lái xe ra bờ biển trong một ngày nắng" width="1920" height="1280" loading="lazy" decoding="async" />
+## Ghi nguồn thì có được dùng nhạc có bản quyền không?
 
-## Ghi nguồn thì có dùng nhạc có bản quyền trên YouTube được không?
-
-Ghi nguồn nghệ sĩ hay chủ sở hữu quyền không có nghĩa là bạn được phép dùng nhạc trên YouTube. Việc ghi tên nghệ sĩ luôn được trân trọng, nhưng viết "Tôi không sở hữu quyền với bài hát này" không bảo vệ bạn khỏi claim và strike bản quyền. Nếu không có đúng giấy phép, bạn có thể gặp rắc rối.
+Không. Ghi tên nghệ sĩ là việc nên làm, nhưng dòng "Tôi không sở hữu bài hát này" không giúp bạn tránh claim hay gậy bản quyền. Không có giấy phép thì vẫn có thể gặp rắc rối.
 
 ## Làm sao để có giấy phép nhạc cho YouTube?
 
-Bạn có thể có giấy phép nhạc cho YouTube bằng cách liên hệ trực tiếp chủ sở hữu quyền. Nếu một bản nhạc có nhiều chủ sở hữu quyền, quá trình này có thể khá dài và tốn kém.
+Bạn có thể liên hệ trực tiếp chủ sở hữu quyền. Nếu một bài có nhiều chủ sở hữu quyền, việc này có thể mất nhiều thời gian và chi phí.
 
-Hoặc bạn có thể chọn một đối tác âm nhạc chuyên nghiệp để đăng và kiếm tiền từ nội dung YouTube có nhạc một cách an toàn.
+Cách khác là dùng một dịch vụ nhạc có giấy phép, để đăng và kiếm tiền từ video có nhạc mà không lo bản quyền.
 
-## Kiếm tiền an toàn cùng Epidemic Sound
+## Dùng nhạc Epidemic Sound trên YouTube
 
-Kho nhạc Epidemic Sound có hơn 55.000 bản nhạc đẳng cấp thế giới và 250.000 hiệu ứng âm thanh chuẩn Hollywood, đáp ứng gần như mọi tâm trạng bạn có thể nghĩ ra.
+Epidemic Sound có hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh, đủ cho hầu hết các thể loại video. Epidemic Sound sở hữu mọi quyền cần thiết. Bạn chỉ cần kết nối kênh với tài khoản Epidemic Sound, video dùng nhạc trong kho sẽ không bị claim.
 
-**Epidemic Sound sở hữu mọi quyền cần thiết, nên người đăng ký có thể dùng nhạc an toàn trên YouTube.**
-
-Đăng ký giúp bạn dùng không giới hạn các chức năng tìm kiếm nâng cao, công cụ thông minh và tính năng làm nhạc nền. Tìm đúng âm thanh chưa bao giờ dễ hơn.
-
-Chất lượng cao, giá phải chăng và an toàn cho YouTube, giúp bạn bớt đau đầu chuyện cấp phép để tập trung vào việc mình giỏi nhất.
-
-Hơn cả royalty-free. Là yên tâm. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để bắt đầu với Epidemic Sound và kiếm tiền từ nội dung trên YouTube, [TikTok,](https://www.epidemicsound.com/tiktok/) [Instagram](https://www.epidemicsound.com/instagram/) và nhiều nền tảng khác.
+Gói đăng ký có công cụ tìm nhạc nâng cao và công cụ làm nhạc nền cho video. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để bắt đầu dùng nhạc cho YouTube, [TikTok](https://www.epidemicsound.com/tiktok/), [Instagram](https://www.epidemicsound.com/instagram/) và các nền tảng khác.

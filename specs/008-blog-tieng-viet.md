@@ -16,7 +16,7 @@
 ## Cách làm cho nhanh và nhẹ
 - **Chọn bài:** Việt và Claude tự chọn lọc theo từng đợt; không dịch hết 618 bài. Bỏ bài xếp hạng theo số liệu và bài so sánh với bên khác.
 - **Lấy nội dung:** đọc trang bài công khai trên blog (như trình duyệt), chuyển sang Markdown sạch bằng script trong scratchpad (không nằm trong repo). Không dùng API của blog.
-- **Dịch:** Claude dịch ngay trong phiên (agent phụ), theo bảng thuật ngữ cố định. Không cần API key, không tốn tiền API; chỉ tốn hạn mức sử dụng của phiên Claude.
+- **Dịch:** Claude dịch ngay trong phiên (agent phụ), theo `docs/van-phong-tieng-viet.md` (văn phong + thuật ngữ cố định). Claude đọc lại từng bài trước khi đăng. Không cần API key, không tốn tiền API; chỉ tốn hạn mức sử dụng của phiên Claude.
 - **Website nhẹ:**
   - Mỗi bài là một tệp Markdown trong `site/src/content/blog/`, chỉ có chữ (khoảng 10 KB/bài).
   - Ảnh không chép vào repo; dùng thẳng ảnh trên `storage.ghost.io` (máy chủ ảnh của blog Epidemic Sound), có sẵn kích thước để không xô lệch, tải khi cuộn tới.
