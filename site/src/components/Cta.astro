@@ -1,21 +1,63 @@
 ---
+// Khối kêu gọi liên hệ cuối trang: ảnh cắt ghép của Epidemic Sound + một nút chính.
+import { Image } from "astro:assets";
+import img from "../assets/img/thumbs-up-pink.jpg";
+
 interface Props {
   title?: string;
   text?: string;
+  /** Nút chính; mặc định là liên hệ tư vấn. */
+  primary?: { href: string; label: string; external?: boolean };
+  secondary?: { href: string; label: string };
 }
 const {
-  title = "Cần tư vấn gói phù hợp cho đơn vị của bạn?",
-  text = "Để lại thông tin, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ để tìm hiểu nhu cầu và gửi đề xuất.",
+  title = "Tìm gói phù hợp cho đơn vị của bạn",
+  text = "Cho chúng tôi biết bạn làm nội dung gì và đăng ở đâu. Đội ngũ tại Việt Nam sẽ tư vấn và gửi báo giá.",
+  primary = { href: "/lien-he/", label: "Nhận tư vấn" },
+  secondary = { href: "/cau-hoi-thuong-gap/", label: "Câu hỏi thường gặp" },
 } = Astro.props;
 ---
 
-<section class="section dark cta">
-  <div class="wrap">
-    <h2>{title}</h2>
-    <p class="lead">{text}</p>
-    <div class="actions">
-      <a class="btn" href="/lien-he/">Nhận tư vấn</a>
-      <a class="btn ghost" href="/nha-sang-tao/">Tôi là nhà sáng tạo</a>
+<section class="section tight">
+  <div class="wrap cta">
+    <div class="copy">
+      <h2>{title}</h2>
+      <p class="lead">{text}</p>
+      <div class="actions">
+        <a class="btn" href={primary.href} rel={primary.external ? "noopener" : undefined}>{primary.label}</a>
+        <a class="link" href={secondary.href}>{secondary.label}</a>
+      </div>
+    </div>
+    <div class="media">
+      <Image src={img} alt="Ảnh cắt ghép: nhiều bàn tay giơ ngón cái trên nền hồng" widths={[480, 800, 1100]} sizes="(max-width: 760px) 100vw, 480px" />
     </div>
   </div>
 </section>
+
+<style>
+  .cta {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 56px;
+    align-items: center;
+    position: relative;
+    padding-top: 56px;
+  }
+  .cta::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: var(--gutter);
+    right: var(--gutter);
+    border-top: 1px solid var(--line);
+  }
+  .media {
+    aspect-ratio: 4 / 3;
+  }
+  @media (max-width: 760px) {
+    .cta {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 36px;
+    }
+  }
+</style>

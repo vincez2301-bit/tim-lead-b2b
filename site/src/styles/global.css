@@ -1,17 +1,18 @@
-/* Nhận diện: đen trắng theo logo Epidemic Sound, chữ Inter (font Epidemic Sound dùng trên web chính). */
+/*
+  Nhận diện: chữ đen trên nền sáng như logo Epidemic Sound; màu đến từ ảnh cắt ghép của Epidemic Sound.
+  Quy ước: một nền sáng cho cả trang, không xen mục nền tối. Bo góc 4px cho phần bấm được (nút, ô nhập, tab),
+  0 cho ảnh và khối nội dung. Không icon tự vẽ, không nhãn chữ in hoa trên mỗi mục.
+*/
 :root {
-  --bg: #ffffff;
-  --fg: #0b0b0b;
-  --muted: #5a5a5a;
-  --line: #e4e4e2;
-  --soft: #f4f4f1;
-  --inv-bg: #0b0b0b;
-  --inv-fg: #ffffff;
-  --inv-muted: #a8a8a8;
-  --inv-line: #2c2c2c;
-  --radius: 18px;
-  --wrap: 1160px;
-  --font: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bg: #fbfbf9;
+  --surface: #f0f0ec;
+  --fg: #121212;
+  --muted: #55554f;
+  --line: #deded8;
+  --ui-radius: 4px;
+  --wrap: 1200px;
+  --gutter: 24px;
+  --font: "Geist Variable", "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color-scheme: light;
 }
 
@@ -24,6 +25,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  scroll-padding-top: 88px;
 }
 
 body {
@@ -33,7 +35,6 @@ body {
   font-family: var(--font);
   font-size: 17px;
   line-height: 1.6;
-  font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
 }
 
@@ -41,78 +42,70 @@ img,
 svg {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 a {
   color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
 }
 
 h1,
 h2,
 h3 {
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  margin: 0 0 0.5em;
-  font-weight: 650;
+  margin: 0 0 0.45em;
+  font-weight: 600;
   text-wrap: balance;
 }
 
 h1 {
-  font-size: clamp(2.3rem, 6vw, 4.6rem);
-  letter-spacing: -0.035em;
+  font-size: clamp(2.4rem, 3.4vw + 1.2rem, 4.1rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
 }
 
 h2 {
-  font-size: clamp(1.8rem, 3.8vw, 3rem);
+  font-size: clamp(1.85rem, 1.9vw + 1.1rem, 2.75rem);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
 }
 
 h3 {
-  font-size: 1.25rem;
-  letter-spacing: -0.015em;
+  font-size: 1.3rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 p {
   margin: 0 0 1em;
+  max-width: 62ch;
   text-wrap: pretty;
 }
 
 .wrap {
   width: 100%;
-  max-width: var(--wrap);
+  max-width: calc(var(--wrap) + var(--gutter) * 2);
   margin-inline: auto;
-  padding-inline: 20px;
+  padding-inline: var(--gutter);
 }
 
 .section {
-  padding-block: clamp(64px, 10vw, 120px);
+  padding-block: 104px 120px;
 }
 
-.section.soft {
-  background: var(--soft);
+.section.tight {
+  padding-block: 72px 88px;
 }
 
-.section.dark,
-.dark {
-  background: var(--inv-bg);
-  color: var(--inv-fg);
-  --muted: var(--inv-muted);
-  --line: var(--inv-line);
-}
-
-.eyebrow {
-  display: inline-block;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 14px;
+.section.surface {
+  background: var(--surface);
 }
 
 .lead {
-  font-size: clamp(1.08rem, 1.6vw, 1.3rem);
+  font-size: 1.2rem;
+  line-height: 1.5;
   color: var(--muted);
-  max-width: 44rem;
 }
 
 .muted {
@@ -120,109 +113,126 @@ p {
 }
 
 .small {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
 }
 
-/* Nút */
+/* Nhãn nhỏ phía trên tiêu đề: tối đa 1 lần cho mỗi 3 mục. */
+.kicker {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* Nút: một kiểu nút chính; hành động phụ là liên kết chữ. */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
   min-height: 48px;
-  padding: 12px 24px;
-  border-radius: 999px;
-  border: 1.5px solid var(--fg);
+  padding: 0 22px;
+  border: 0;
+  border-radius: var(--ui-radius);
   background: var(--fg);
   color: var(--bg);
   font: inherit;
-  font-weight: 600;
   font-size: 1rem;
+  font-weight: 550;
   text-decoration: none;
+  white-space: nowrap;
   cursor: pointer;
-  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+  transition:
+    background-color 0.18s ease,
+    transform 0.12s ease;
 }
 
 .btn:hover {
-  transform: translateY(-1px);
+  background: #2f2f2d;
 }
 
-.btn.ghost {
-  background: transparent;
-  color: var(--fg);
+.btn:active {
+  transform: scale(0.98);
 }
 
-.dark .btn {
-  border-color: var(--inv-fg);
-  background: var(--inv-fg);
-  color: var(--inv-bg);
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 44px;
+  font-weight: 550;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 2px;
+  transition: text-decoration-color 0.18s ease;
 }
 
-.dark .btn.ghost {
-  background: transparent;
-  color: var(--inv-fg);
+.link:hover {
+  text-decoration-color: currentColor;
 }
 
-.btn:focus-visible,
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid #6b8afd;
-  outline-offset: 3px;
+.link::after {
+  content: "→";
+  transition: transform 0.18s ease;
+}
+
+.link:hover::after {
+  transform: translateX(3px);
 }
 
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
+  align-items: center;
+  gap: 12px 28px;
+  margin-top: 32px;
 }
 
-/* Lưới */
-.grid {
-  display: grid;
-  gap: 20px;
+:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 3px;
 }
 
-.grid.two {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+/* Ảnh: không bo góc, giữ nguyên màu của ảnh Epidemic Sound. */
+.media {
+  overflow: hidden;
+  background: var(--surface);
 }
 
-.grid.three {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-.grid.four {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+a .media img {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.card {
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 28px;
-  background: var(--bg);
+a:hover .media img {
+  transform: scale(1.03);
 }
 
-.dark .card {
-  background: #141414;
+/* Danh sách có đường kẻ, dùng thay cho lưới thẻ. */
+.rule-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
 }
 
-.card p:last-child {
-  margin-bottom: 0;
+.rule-list > li {
+  padding-block: 24px;
+  border-bottom: 1px solid var(--line);
 }
 
-.card .icon {
-  width: 44px;
-  height: 44px;
-  margin-bottom: 18px;
+.rule-list h3 {
+  margin-bottom: 6px;
 }
 
-.section-head {
-  max-width: 46rem;
-  margin-bottom: 44px;
+.rule-list p {
+  margin: 0;
+  color: var(--muted);
 }
 
 .checks {
@@ -233,67 +243,52 @@ textarea:focus-visible {
 
 .checks li {
   position: relative;
-  padding-left: 30px;
-  margin-bottom: 10px;
+  padding-left: 26px;
+  margin-bottom: 8px;
 }
 
 .checks li::before {
   content: "";
   position: absolute;
   left: 2px;
-  top: 0.45em;
-  width: 14px;
-  height: 8px;
+  top: 0.5em;
+  width: 12px;
+  height: 7px;
   border-left: 2px solid currentColor;
   border-bottom: 2px solid currentColor;
   transform: rotate(-45deg);
 }
 
-/* Câu hỏi thường gặp */
-.faq {
-  border-top: 1px solid var(--line);
+/* Bảng so sánh gói */
+.compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
 }
 
-.faq details {
+.compare th,
+.compare td {
+  text-align: left;
+  vertical-align: top;
+  padding: 16px 18px 16px 0;
   border-bottom: 1px solid var(--line);
 }
 
-.faq summary {
-  list-style: none;
-  cursor: pointer;
-  padding: 22px 44px 22px 0;
-  position: relative;
+.compare thead th {
+  font-size: 1.15rem;
   font-weight: 600;
-  font-size: 1.08rem;
+  letter-spacing: -0.015em;
+  border-bottom: 2px solid var(--fg);
 }
 
-.faq summary::-webkit-details-marker {
-  display: none;
-}
-
-.faq summary::after {
-  content: "+";
-  position: absolute;
-  right: 6px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 1.6rem;
-  font-weight: 400;
-  transition: transform 0.2s ease;
-}
-
-.faq details[open] summary::after {
-  transform: translateY(-50%) rotate(45deg);
-}
-
-.faq .answer {
-  padding: 0 0 22px;
+.compare tbody th {
+  font-weight: 500;
   color: var(--muted);
-  max-width: 50rem;
+  width: 28%;
 }
 
-.faq .answer p:last-child {
-  margin-bottom: 0;
+.compare-scroll {
+  overflow-x: auto;
 }
 
 .skip {
@@ -307,8 +302,8 @@ textarea:focus-visible {
   z-index: 100;
   background: var(--fg);
   color: var(--bg);
-  padding: 8px 14px;
-  border-radius: 8px;
+  padding: 10px 16px;
+  border-radius: var(--ui-radius);
 }
 
 .visually-hidden {
@@ -320,11 +315,31 @@ textarea:focus-visible {
   white-space: nowrap;
 }
 
+@media (max-width: 760px) {
+  :root {
+    --gutter: 20px;
+  }
+  body {
+    font-size: 16px;
+  }
+  .section {
+    padding-block: 72px 88px;
+  }
+  .section.tight {
+    padding-block: 56px 64px;
+  }
+  .lead {
+    font-size: 1.1rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .btn {
-    transition: none;
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
   }
 }

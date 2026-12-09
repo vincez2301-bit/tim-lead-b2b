@@ -1,6 +1,7 @@
 # Bigfish Lead Finder — ghi chú cho Claude
 
 Tổng quan, cấu trúc, triển khai: `README.md`. Frontend: `web/README.md`. Cách làm việc tiết kiệm: `docs/lam-viec-voi-claude.md`.
+Quy tắc làm việc và tài liệu tham khảo: docs/tham-khao.md
 
 ## Kiểm tra trước khi push (CI chỉ là lưới an toàn; chỉ chạy phần liên quan)
 - Edge Functions: `deno task lint && deno task check && deno task test` (chưa có deno: `npm i -g deno`)

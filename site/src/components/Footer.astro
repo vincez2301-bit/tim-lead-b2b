@@ -4,72 +4,66 @@ import { NAV, SITE } from "../data/site";
 const year = new Date().getFullYear();
 ---
 
-<footer class="site-footer dark">
-  <div class="wrap cols">
-    <div class="about">
-      <Logo variant="stacked" class="foot-logo" />
-      <p class="muted small">
-        Nhạc và hiệu ứng âm thanh bản quyền cho doanh nghiệp, đài truyền hình, agency và nhà sáng tạo tại Việt Nam.
-      </p>
-    </div>
-    <nav aria-label="Liên kết cuối trang">
-      <h2 class="foot-title">Khám phá</h2>
+<footer class="site-footer">
+  <div class="wrap top">
+    <Logo variant="stacked" class="foot-logo" />
+    <nav class="links" aria-label="Liên kết cuối trang">
       {NAV.map((n) => <a href={n.href}>{n.label}</a>)}
       <a href="/lien-he/">Liên hệ</a>
-    </nav>
-    <div>
-      <h2 class="foot-title">Thông tin chính thức</h2>
-      <a href={SITE.officialUrl} rel="noopener">epidemicsound.com</a>
-      <a href={SITE.legalUrl} rel="noopener">Điều khoản sử dụng</a>
       <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>
-      {SITE.contactEmail && <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>}
-    </div>
+      <a href={SITE.legalUrl} rel="noopener">Điều khoản sử dụng</a>
+      <a href={SITE.officialUrl} rel="noopener">epidemicsound.com</a>
+    </nav>
   </div>
-  <div class="wrap legal small muted">© {year} Epidemic Sound. Website dành cho khách hàng tại Việt Nam.</div>
+  <div class="wrap bottom small muted">
+    <span>© {year} Epidemic Sound. Trang dành cho khách hàng tại Việt Nam.</span>
+    {SITE.contactEmail && <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>}
+  </div>
 </footer>
 
 <style>
   .site-footer {
-    padding-block: 64px 32px;
+    border-top: 1px solid var(--line);
+    padding-block: 56px 28px;
   }
-  .cols {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
     gap: 40px;
   }
-  .about :global(.foot-logo) {
-    height: 56px;
-    margin-bottom: 18px;
+  .top :global(.foot-logo) {
+    height: 52px;
   }
-  .about p {
-    max-width: 26rem;
+  .links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, auto));
+    gap: 0 48px;
   }
-  .foot-title {
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 14px;
-    font-weight: 600;
-  }
-  .cols a {
-    display: block;
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
     text-decoration: none;
-    padding: 5px 0;
-    overflow-wrap: anywhere;
+    color: var(--muted);
+    transition: color 0.18s ease;
   }
-  .cols a:hover {
-    text-decoration: underline;
+  .links a:hover {
+    color: var(--fg);
   }
-  .legal {
+  .bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
     margin-top: 48px;
-    padding-top: 24px;
-    border-top: 1px solid var(--line);
   }
-  @media (max-width: 760px) {
-    .cols {
-      grid-template-columns: 1fr;
-      gap: 28px;
+  @media (max-width: 640px) {
+    .top {
+      flex-direction: column;
+    }
+    .links {
+      gap: 0 28px;
     }
   }
 </style>

@@ -1,172 +1,181 @@
 ---
+import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
-import Icon from "../components/Icon.astro";
 import Cta from "../components/Cta.astro";
+import { SITE } from "../data/site";
+import introImg from "../assets/img/tv-rainbow-sky.jpg";
+import tvImg from "../assets/img/newspaper-orange.jpg";
+import agencyImg from "../assets/img/clapperboard-orange.jpg";
+import brandImg from "../assets/img/phone-collage-yellow.jpg";
 
-const segments = [
-  {
-    id: "dai-truyen-hinh",
-    icon: "tv",
-    title: "Đài truyền hình & OTT",
-    intro: "Giấy phép đã gồm mọi quyền để phân phối mọi lúc, mọi nơi. Không cần báo cáo, không thủ tục pháp lý rườm rà.",
-    points: [
-      "Kho nhạc Epidemic Sound sở hữu 100%, không qua tổ chức thu hộ, được cấp phép cho mọi phương tiện và phân phối toàn cầu",
-      "Không cần lập cue sheet cho từng chương trình, giảm việc giấy tờ và chi phí pháp lý",
-      "Nhạc cho bản tin, thể thao, phóng sự, gameshow, promo và trailer; có stems và bản không lời",
-      "Plugin cho Adobe Premiere, After Effects, Audition và DaVinci Resolve Studio",
-    ],
-  },
+const broadcast = [
+  "Kho nhạc do Epidemic Sound sở hữu 100%, cấp phép cho mọi phương tiện và phân phối toàn cầu.",
+  "Không cần lập cue sheet cho từng chương trình, giảm giấy tờ và chi phí pháp lý.",
+  "Nhạc cho bản tin, thể thao, phóng sự, gameshow, promo và trailer, có stems và bản không lời.",
+  "Plugin cho Premiere Pro, After Effects, Audition và DaVinci Resolve Studio.",
+];
+
+const pairs = [
   {
     id: "agency",
-    icon: "clapper",
-    title: "Agency & đơn vị sản xuất",
-    intro: "Một giấy phép cho mọi nền tảng và mọi khách hàng. Đi từ bản dựng thô tới bản nhạc hoàn chỉnh nhanh hơn.",
+    img: agencyImg,
+    alt: "Ảnh cắt ghép: hai bàn tay cầm bảng clapper quay phim trên nền cam",
+    title: "Agency và đơn vị sản xuất",
+    intro: "Một giấy phép cho mọi nền tảng và mọi khách hàng.",
     points: [
-      "Dùng cùng một bài nhạc cho nhiều chiến dịch, kênh và thị trường, không lo vấn đề lãnh thổ",
-      "Tìm nhạc theo cảm xúc, bài tham khảo, video hoặc mô tả bằng lời; dán brief để nhận gợi ý",
-      "Adapt chỉnh độ dài, cấu trúc, nhạc cụ cho vừa bản dựng; làm việc trực tiếp với stems",
-      "Nhạc, hiệu ứng âm thanh và lồng tiếng trong cùng một nơi",
+      "Dùng một bài cho nhiều chiến dịch, kênh và thị trường.",
+      "Tìm nhạc theo bài tham khảo, video hoặc mô tả bằng lời.",
+      "Adapt chỉnh độ dài và cấu trúc cho vừa bản dựng; có stems.",
     ],
   },
   {
     id: "thuong-hieu",
-    icon: "brand",
+    img: brandImg,
+    alt: "Ảnh cắt ghép: bàn tay cầm điện thoại cùng son môi, tai nghe, bánh donut trên nền vàng và hồng",
     title: "Thương hiệu",
-    intro: "Kể chuyện thương hiệu bằng âm thanh nhất quán trên mọi điểm chạm, kể cả nội dung của KOL, KOC.",
+    intro: "Âm thanh nhất quán trên mọi điểm chạm, kể cả nội dung của KOL và KOC.",
     points: [
-      "Nội dung của KOL, KOC luôn được cấp phép, dù đăng hay đăng lại ở đâu; chia sẻ playlist thương hiệu để mọi người dùng nhạc thống nhất",
-      "Soundproof rà soát nội dung đã đăng trên TikTok, Instagram, Facebook, YouTube; thay nhạc rủi ro mà không phải quay lại",
-      "Gợi ý nhạc theo mùa và xu hướng, xây dựng âm thanh riêng cho thương hiệu",
-      "Một đầu mối cấp phép, không phải tự xử lý quyền với từng cộng tác viên",
+      "Nội dung của KOL, KOC được cấp phép dù đăng hay đăng lại ở đâu.",
+      "Soundproof rà soát nội dung đã đăng và thay nhạc rủi ro mà không phải quay lại.",
+      "Một đầu mối cấp phép, không phải xử lý quyền với từng cộng tác viên.",
     ],
   },
-] as const;
+];
 
-const plans = [
+const rows = [
   {
-    name: "Business",
-    who: "Thương hiệu doanh thu dưới 10 triệu USD/năm; agency, nhà xuất bản, đơn vị sản xuất dưới 5 triệu USD/năm.",
-    items: [
-      "Nội dung marketing, KOL, quảng cáo trả phí, mạng xã hội",
-      "Video doanh nghiệp, video giải thích, truyền thông nội bộ",
-      "Làm nội dung cho khách hàng, đăng trên kênh của bạn hoặc của khách",
-      "Làm việc với đối tác sản xuất bên ngoài",
-      "Tối đa 2 người dùng, hỗ trợ ưu tiên",
+    label: "Phù hợp với",
+    values: [
+      "Thương hiệu doanh thu dưới 10 triệu USD/năm; agency, đơn vị sản xuất dưới 5 triệu USD/năm",
+      "Doanh nghiệp doanh thu đến 25 triệu USD/năm",
+      "Doanh thu trên 25 triệu USD/năm, đài truyền hình, cơ quan nhà nước, nhu cầu riêng",
     ],
   },
-  {
-    name: "Business Plus",
-    who: "Đội ngũ đang mở rộng, doanh thu đến 25 triệu USD/năm.",
-    items: ["Nhiều kênh được bảo vệ hơn", "Nhiều thành viên hơn", "Dùng nhạc cho streaming và sự kiện trực tiếp"],
-  },
-  {
-    name: "Enterprise",
-    who: "Doanh nghiệp trên 25 triệu USD/năm, cơ quan nhà nước, trường đại học, tổ chức phi lợi nhuận, hoặc có nhu cầu tuỳ chỉnh.",
-    items: [
-      "Giấy phép may đo: mọi nền tảng trực tuyến, định dạng phát sóng, sự kiện ngoại tuyến",
-      "Quản lý người dùng, phân quyền, xem toàn bộ nội dung đã cấp phép",
-      "Người phụ trách riêng, đào tạo đội ngũ, tuyển chọn nhạc theo nhu cầu",
-      "Hợp đồng tối thiểu 12 tháng",
-    ],
-    featured: true,
-  },
+  { label: "Người dùng", values: ["2 người", "Tối đa 10 người", "Không giới hạn"] },
+  { label: "Kênh được bảo vệ mỗi nền tảng", values: ["3", "Tối đa 10", "Không giới hạn"] },
+  { label: "Quảng cáo trả phí, nội dung KOL", values: ["Có", "Có", "Có"] },
+  { label: "Phát sóng, OTT, sự kiện", values: ["Không", "Streaming và sự kiện trực tiếp", "Có, theo hợp đồng"] },
+  { label: "Hợp đồng", values: ["Theo gói", "Theo gói", "Tối thiểu 12 tháng"] },
+];
+
+const support = [
+  { title: "Người phụ trách riêng", text: "Cùng bạn lên kế hoạch để mọi nội dung được cấp phép đầy đủ." },
+  { title: "Tuyển chọn nhạc theo chương trình", text: "Gợi ý nhạc theo chiến dịch, mùa lễ và xây dựng âm thanh thương hiệu." },
+  { title: "Rà soát nội dung cũ", text: "Soundproof tìm nhạc chưa có bản quyền trên kênh của bạn và KOL, thay bằng nhạc đã cấp phép." },
 ];
 ---
 
 <Base
   title="Giải pháp cho doanh nghiệp"
-  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency, đơn vị sản xuất và thương hiệu tại Việt Nam: một giấy phép, đã gồm mọi quyền, phân phối toàn cầu."
+  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam: một giấy phép, đã gồm mọi quyền, phân phối toàn cầu."
 >
-  <section class="section dark intro">
-    <div class="wrap">
-      <span class="eyebrow">Cho doanh nghiệp</span>
-      <h1>Một giấy phép cho mọi kênh phát hành của bạn</h1>
-      <p class="lead">
-        Epidemic Sound sở hữu toàn bộ quyền đối với kho nhạc, nên có thể may đo giấy phép theo nhu cầu: từ mạng xã hội,
-        quảng cáo tới phát sóng, OTT và sự kiện. Nội dung đã phát hành trong thời hạn hợp đồng được bảo vệ mãi mãi.
-      </p>
-      <div class="actions">
-        <a class="btn" href="/lien-he/">Nhận tư vấn</a>
-        <a class="btn ghost" href="#goi">Xem các gói</a>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Cho doanh nghiệp</span>
+        <h1>Một giấy phép cho mọi kênh phát hành</h1>
+        <p class="lead">Giấy phép may đo theo nhu cầu: mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
+        <div class="actions">
+          <a class="btn" href="/lien-he/">Nhận tư vấn</a>
+          <a class="link" href="#goi">So sánh các gói</a>
+        </div>
       </div>
-      <nav class="jump" aria-label="Nhóm khách hàng">
-        {segments.map((s) => <a href={`#${s.id}`}>{s.title}</a>)}
-      </nav>
+      <div class="media hero-media">
+        <Image
+          src={introImg}
+          alt="Ảnh cắt ghép: chiếc tivi phát ra dải màu cầu vồng dưới bầu trời có mây và chim"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
     </div>
   </section>
 
-  {
-    segments.map((s, i) => (
-      <section class:list={["section", { soft: i % 2 === 1 }]} id={s.id}>
-        <div class="wrap seg">
-          <div>
-            <Icon name={s.icon} class="seg-icon" />
-            <h2>{s.title}</h2>
-            <p class="lead">{s.intro}</p>
-            <a class="btn" href="/lien-he/">Nhận tư vấn cho {s.title.toLowerCase()}</a>
-          </div>
-          <ul class="checks seg-points">
-            {s.points.map((p) => (
-              <li>{p}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-    ))
-  }
-
-  <section class="section dark" id="goi">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Các gói cho doanh nghiệp</span>
-        <h2>Chọn theo quy mô và nơi bạn phát hành</h2>
-        <p class="lead">Liên hệ để được tư vấn gói và báo giá phù hợp với đơn vị của bạn.</p>
+  <section class="section surface" id="dai-truyen-hinh">
+    <div class="wrap broadcast">
+      <div class="media broadcast-media">
+        <Image
+          src={tvImg}
+          alt="Ảnh cắt ghép đen trắng: người đọc báo bên tách cà phê, trên nền cam"
+          widths={[480, 800, 1100]}
+          sizes="(max-width: 900px) 100vw, 520px"
+        />
       </div>
-      <div class="grid three">
-        {
-          plans.map((p) => (
-            <article class:list={["card", "plan", { featured: p.featured }]}>
-              <h3>{p.name}</h3>
-              <p class="muted small">{p.who}</p>
-              <ul class="checks">
-                {p.items.map((it) => (
-                  <li>{it}</li>
-                ))}
-              </ul>
-            </article>
-          ))
-        }
+      <div>
+        <h2>Đài truyền hình và OTT</h2>
+        <p class="lead">Giấy phép đã gồm các quyền cần thiết để phát mọi lúc, mọi nơi, không phải báo cáo từng bài.</p>
+        <ul class="checks">{broadcast.map((p) => <li>{p}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap pairs">
+      {
+        pairs.map((s) => (
+          <article id={s.id}>
+            <div class="media pair-media">
+              <Image src={s.img} alt={s.alt} widths={[400, 700, 1000]} sizes="(max-width: 760px) 100vw, 560px" />
+            </div>
+            <h2 class="pair-title">{s.title}</h2>
+            <p class="lead">{s.intro}</p>
+            <ul class="checks">{s.points.map((p) => <li>{p}</li>)}</ul>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section surface" id="goi">
+    <div class="wrap">
+      <h2>So sánh các gói doanh nghiệp</h2>
+      <p class="lead">Liên hệ để nhận báo giá theo quy mô và nơi bạn phát hành.</p>
+      <div class="compare-scroll">
+        <table class="compare">
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">Business</th>
+              <th scope="col">Business Plus</th>
+              <th scope="col" class="hl">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              rows.map((r) => (
+                <tr>
+                  <th scope="row">{r.label}</th>
+                  {r.values.map((v, i) => (
+                    <td class:list={{ hl: i === 2 }}>{v}</td>
+                  ))}
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
       </div>
       <p class="small muted note">
-        Phạm vi chính xác của từng gói theo điều khoản chính thức tại{" "}
-        <a href="https://www.epidemicsound.com/policy/v2/legal/" rel="noopener">epidemicsound.com</a> và hợp đồng ký với bạn.
+        Tóm tắt từ trang công khai của Epidemic Sound. Phạm vi chính xác theo
+        <a href={SITE.legalUrl} rel="noopener">điều khoản chính thức</a> và hợp đồng ký với bạn.
       </p>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Đồng hành cùng bạn</span>
-        <h2>Không chỉ là kho nhạc</h2>
-      </div>
-      <div class="grid three">
-        <article class="card">
-          <Icon name="users" />
-          <h3>Người phụ trách riêng</h3>
-          <p class="muted">Cùng bạn đặt mục tiêu, lên kế hoạch và theo dõi để nội dung luôn được cấp phép đầy đủ.</p>
-        </article>
-        <article class="card">
-          <Icon name="note" />
-          <h3>Tuyển chọn nhạc theo nhu cầu</h3>
-          <p class="muted">Gợi ý nhạc theo chương trình, chiến dịch; hỗ trợ xây dựng âm thanh thương hiệu.</p>
-        </article>
-        <article class="card">
-          <Icon name="scan" />
-          <h3>Rà soát nội dung cũ</h3>
-          <p class="muted">Soundproof tìm nhạc chưa có bản quyền trên kênh của bạn và KOL, thay bằng nhạc đã cấp phép.</p>
-        </article>
-      </div>
+    <div class="wrap support">
+      <h2>Sau khi ký hợp đồng</h2>
+      <ul class="rule-list">
+        {
+          support.map((s) => (
+            <li>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
@@ -174,56 +183,76 @@ const plans = [
 </Base>
 
 <style>
-  .intro h1 {
-    max-width: 18ch;
+  .hero {
+    padding-block: 56px 80px;
   }
-  .jump {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 40px;
-  }
-  .jump a {
-    text-decoration: none;
-    padding: 8px 16px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    font-size: 0.93rem;
-  }
-  .jump a:hover {
-    border-color: var(--inv-fg);
-  }
-  .seg {
+  .hero-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
   }
-  .seg :global(.seg-icon) {
-    width: 56px;
-    height: 56px;
-    margin-bottom: 20px;
+  .hero h1 {
+    max-width: 14ch;
   }
-  .seg-points {
-    font-size: 1.05rem;
-    padding-top: 8px;
+  .hero-media {
+    aspect-ratio: 1 / 1;
   }
-  .seg-points li {
-    margin-bottom: 18px;
+  .broadcast {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
   }
-  .plan h3 {
-    font-size: 1.5rem;
+  .broadcast-media {
+    aspect-ratio: 1 / 1;
   }
-  .plan.featured {
-    border-color: var(--inv-fg);
+  .pairs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+  }
+  .pair-media {
+    aspect-ratio: 3 / 2;
+    margin-bottom: 28px;
+  }
+  .pair-title {
+    font-size: clamp(1.6rem, 1.2vw + 1rem, 2.1rem);
+  }
+  .compare {
+    margin-top: 32px;
+    min-width: 680px;
+  }
+  .compare .hl {
+    background: var(--bg);
+    padding-left: 18px;
   }
   .note {
-    margin-top: 24px;
+    margin-top: 20px;
   }
-  @media (max-width: 860px) {
-    .seg {
-      grid-template-columns: 1fr;
-      gap: 24px;
+  .support {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+  }
+  @media (max-width: 900px) {
+    .hero-grid,
+    .broadcast,
+    .support {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+    .hero-media {
+      aspect-ratio: 4 / 3;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 32px 56px;
+    }
+    .pairs {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 64px;
     }
   }
 </style>

@@ -6,18 +6,18 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
 
 <header class="site-header">
   <div class="wrap bar">
-    <a href="/" class="brand" aria-label="Epidemic Sound Việt Nam — Trang chủ">
+    <a href="/" class="brand" aria-label="Epidemic Sound Việt Nam, về trang chủ">
       <Logo class="brand-logo" />
-      <span class="brand-tag">Việt Nam</span>
+      <span class="brand-tag" aria-hidden="true">Việt Nam</span>
     </a>
     <nav class="nav" aria-label="Điều hướng chính">
       {NAV.map((n) => <a href={n.href} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
-      <a href="/lien-he/" class="btn nav-cta">Nhận tư vấn</a>
+      <a href="/lien-he/" class="btn nav-cta" aria-current={path === "/lien-he/" ? "page" : undefined}>Nhận tư vấn</a>
     </nav>
     <details class="menu">
-      <summary aria-label="Mở menu"><span></span><span></span><span></span></summary>
+      <summary aria-label="Mở menu"><span></span><span></span></summary>
       <div class="menu-panel">
-        {NAV.map((n) => <a href={n.href}>{n.label}</a>)}
+        {NAV.map((n) => <a href={n.href} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
         <a href="/lien-he/" class="btn">Nhận tư vấn</a>
       </div>
     </details>
@@ -28,8 +28,9 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
   .site-header {
     position: sticky;
     top: 0;
-    z-index: 50;
-    background: rgba(255, 255, 255, 0.94);
+    z-index: 20;
+    background: rgba(251, 251, 249, 0.92);
+    backdrop-filter: saturate(1.4) blur(10px);
     border-bottom: 1px solid var(--line);
   }
   .bar {
@@ -41,45 +42,55 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
   }
   .brand {
     display: flex;
+    gap: 12px;
+    min-height: 44px;
     align-items: center;
-    gap: 10px;
     text-decoration: none;
-    color: var(--fg);
   }
   .brand :global(.brand-logo) {
-    height: 22px;
+    height: 21px;
   }
   .brand-tag {
-    font-size: 0.78rem;
-    font-weight: 600;
-    padding: 3px 8px;
-    border: 1px solid var(--fg);
-    border-radius: 999px;
+    padding-left: 12px;
+    border-left: 1px solid var(--line);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--muted);
     white-space: nowrap;
   }
   .nav {
     display: flex;
     align-items: center;
-    gap: 26px;
+    gap: 8px;
   }
   .nav a:not(.btn) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
     text-decoration: none;
     font-weight: 500;
     font-size: 0.97rem;
+    color: var(--muted);
+    transition: color 0.18s ease;
   }
   .nav a:not(.btn):hover,
-  .nav a[aria-current="page"] {
+  .nav a:not(.btn)[aria-current="page"] {
+    color: var(--fg);
+  }
+  .nav a:not(.btn)[aria-current="page"] {
     text-decoration: underline;
-    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
   }
   .nav-cta {
-    min-height: 40px;
-    padding: 8px 18px;
+    min-height: 44px;
+    margin-left: 12px;
+    padding: 0 18px;
     font-size: 0.95rem;
   }
   .menu {
     display: none;
-    position: relative;
   }
   .menu summary {
     list-style: none;
@@ -88,7 +99,7 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
     height: 44px;
     display: grid;
     place-content: center;
-    gap: 5px;
+    gap: 6px;
   }
   .menu summary::-webkit-details-marker {
     display: none;
@@ -98,33 +109,37 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
     width: 22px;
     height: 2px;
     background: var(--fg);
+    transition: transform 0.18s ease;
+  }
+  .menu[open] summary span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+  .menu[open] summary span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
   }
   .menu-panel {
     position: absolute;
+    left: 0;
     right: 0;
-    top: 52px;
-    width: min(88vw, 300px);
+    top: 100%;
     background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 12px;
+    border-bottom: 1px solid var(--line);
+    padding: 8px var(--gutter) 24px;
     display: grid;
-    gap: 4px;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
   }
   .menu-panel a:not(.btn) {
-    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    min-height: 52px;
+    border-bottom: 1px solid var(--line);
     text-decoration: none;
+    font-size: 1.1rem;
     font-weight: 500;
-    border-radius: 10px;
-  }
-  .menu-panel a:not(.btn):hover {
-    background: var(--soft);
   }
   .menu-panel .btn {
-    margin-top: 6px;
+    margin-top: 20px;
   }
-  @media (max-width: 860px) {
+  @media (max-width: 900px) {
     .nav {
       display: none;
     }

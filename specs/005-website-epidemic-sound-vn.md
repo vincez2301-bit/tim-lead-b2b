@@ -34,7 +34,7 @@
 6. **/chinh-sach-bao-mat:** cho biết dữ liệu form dùng để làm gì và giữ trong bao lâu.
 
 ## Tiêu chí nghiệm thu
-- [x] Đủ 6 trang tiếng Việt, đúng nhận diện Epidemic Sound (logo Việt gửi, chuyển sang SVG; đen trắng; font Inter).
+- [x] Đủ 6 trang tiếng Việt, đúng nhận diện Epidemic Sound (logo Việt gửi, chuyển sang SVG; nền sáng, ảnh collage của Epidemic Sound; font Geist).
 - [ ] Gửi form → email tới hộp thư của Việt trong vòng 1 phút, đủ các trường; khách thấy thông báo "Đã nhận". *(Đã thử ở chế độ không gửi; chờ cài Resend trên Vercel để thử thật.)*
 - [x] Không gửi được form khi thiếu email hoặc chưa tick đồng ý.
 - [x] Có chặn spam cơ bản: ô bẫy cho bot và giới hạn số lần gửi.
