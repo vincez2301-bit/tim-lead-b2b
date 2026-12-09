@@ -26,8 +26,3 @@ Thumbs.db
 !.vscode/extensions.json
 *.log
 .claude/settings.local.json
-
-# Website (site/)
-site/dist/
-site/.astro/
-site/.vercel/
