@@ -109,3 +109,8 @@
 - Trang Doanh nghiệp bỏ bảng so sánh Business / Business Plus / Enterprise; thay bằng khối "Báo giá riêng theo nhu cầu": gói Enterprise và Business Pro, tính theo người dùng, kênh, nơi phát hành, kèm nút "Nhận báo giá".
 - Câu hỏi thường gặp và `/llms.txt` bỏ tên gói Business, Business Plus và mức doanh thu; trang Nhà sáng tạo giữ nguyên.
 - [x] Không còn "Business Plus" hay mức USD trên trang doanh nghiệp; build đạt, không tràn ngang ở 375px, không lỗi trên trang.
+
+## Đợt 5 (09/12/2026, Việt: web không thương mại, chỉ thu lead; không công bố bảng giá mẫu)
+- Bỏ mọi bảng gói và giá: khối "Báo giá riêng" (Doanh nghiệp), bảng so sánh gói cá nhân (Nhà sáng tạo), các câu hỏi về gói, giá, thanh toán, số kênh theo gói. Thay đợt 4.
+- Không nêu tên gói nào trên web; chữ "báo giá" đổi thành "tư vấn" (form, trang liên hệ, chính sách bảo mật, `/llms.txt`).
+- [x] Không còn tên gói, mức giá hay bảng so sánh gói; build đạt, 6/6 test form, không tràn ngang ở 375px, không lỗi trên trang.

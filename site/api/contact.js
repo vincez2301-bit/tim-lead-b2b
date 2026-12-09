@@ -14,7 +14,7 @@ const SEGMENTS = {
   khac: "Khác",
 };
 
-const KINDS = { "tu-van": "Tư vấn, báo giá", "thu-nhac": "Thử nhạc trên video" };
+const KINDS = { "tu-van": "Tư vấn", "thu-nhac": "Thử nhạc trên video" };
 const VIDEO_MAX = 500;
 const LIMITS = { name: 120, email: 200, company: 200, role: 120, phone: 30, segment: 40, message: 3000 };
 const EMAIL_RE = /^[^\s@<>(),;:"]+@[^\s@<>(),;:"]+\.[^\s@<>(),;:"]{2,}$/;

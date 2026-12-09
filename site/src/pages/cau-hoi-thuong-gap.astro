@@ -22,7 +22,7 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
       },
       {
         q: "Dùng nhạc cho quảng cáo được không?",
-        a: `<p>Được, với gói Pro hoặc gói doanh nghiệp. Gói Creator dành cho nội dung trên kênh của chính bạn, kể cả nội dung tài trợ và nội dung được chạy quảng cáo (boost).</p>`,
+        a: `<p>Được. Phạm vi sử dụng tuỳ gói; <a href="/lien-he/">liên hệ</a> để được tư vấn.</p>`,
       },
     ],
   },
@@ -35,46 +35,22 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
         a: `<p>Sau khi đăng ký, bạn kết nối (safelist) kênh với tài khoản Epidemic Sound. Nội dung dùng nhạc trên kênh đã kết nối được cấp phép. Nếu vẫn nhận claim, bạn có thể gỡ claim trong tài khoản hoặc liên hệ đội hỗ trợ.</p>`,
       },
       {
-        q: "Mỗi gói kết nối được bao nhiêu kênh?",
-        a: `<ul class="checks">
-<li>Creator: 1 kênh mỗi nền tảng.</li>
-<li>Pro, Pro Plus: 3 kênh mỗi nền tảng.</li>
-<li>Gói doanh nghiệp (Enterprise, Business Pro): theo hợp đồng.</li>
-</ul>`,
-      },
-      {
         q: "Hết hạn hoặc huỷ gói thì nội dung đã đăng có bị ảnh hưởng không?",
         a: `<p>Không. Nội dung đăng trong thời gian còn thuê bao được cấp phép vĩnh viễn. Sau khi hết hạn, bạn không dùng nhạc cho nội dung mới được nữa cho tới khi đăng ký lại.</p>`,
       },
     ],
   },
   {
-    id: "goi-va-gia",
-    title: "Gói và thanh toán",
+    id: "tu-van",
+    title: "Tư vấn",
     items: [
       {
-        q: "Có dùng thử miễn phí không?",
-        a: `<p>Có. Các gói cá nhân (Creator, Pro, Pro Plus) đều có thời gian dùng thử miễn phí. <a href="${SITE.creatorUrl}" rel="noopener">Xem giá và đăng ký trên epidemicsound.com</a>.</p>`,
+        q: "Doanh nghiệp, cơ quan nhà nước, trường học dùng thế nào?",
+        a: `<p><a href="/lien-he/">Gửi nhu cầu</a>, đội ngũ Epidemic Sound tại Việt Nam liên hệ tư vấn.</p>`,
       },
       {
-        q: "Công ty tôi nên chọn gói nào?",
-        a: `<ul class="checks">
-<li>Gói Enterprise và Business Pro, báo giá riêng.</li>
-<li>Giá tính theo số người dùng, số kênh và nơi phát hành.</li>
-</ul>
-<p><a href="/lien-he/">Gửi nhu cầu</a>, đội ngũ tại Việt Nam tư vấn và gửi báo giá.</p>`,
-      },
-      {
-        q: "Cơ quan nhà nước, trường học, tổ chức phi lợi nhuận dùng gói nào?",
-        a: `<p>Cơ quan nhà nước, tổ chức liên chính phủ và tổ chức công phù hợp với gói Enterprise. <a href="/lien-he/">Liên hệ</a> để được tư vấn.</p>`,
-      },
-      {
-        q: "Gói tháng và gói năm khác nhau thế nào? Có huỷ được không?",
-        a: `<p>Hai loại gói có tính năng như nhau; gói năm có giá ưu đãi hơn. Gói Creator và Pro trả theo tháng, không ràng buộc dài hạn. Khi huỷ, bạn dùng tới hết kỳ đã trả; Epidemic Sound không hoàn tiền theo tỉ lệ thời gian còn lại.</p>`,
-      },
-      {
-        q: "Thanh toán thế nào?",
-        a: `<p>Gói cá nhân thanh toán bằng thẻ trên epidemicsound.com. Gói doanh nghiệp: <a href="/lien-he/">liên hệ</a> để nhận báo giá và hướng dẫn thanh toán.</p>`,
+        q: "Nhà sáng tạo đăng ký ở đâu?",
+        a: `<p>Trên <a href="${SITE.creatorUrl}" rel="noopener">epidemicsound.com</a>, có bản dùng thử.</p>`,
       },
     ],
   },
@@ -112,7 +88,7 @@ const jsonLd = {
 
 <Base
   title="Câu hỏi thường gặp"
-  description="Giải đáp về bản quyền, tiền tác quyền, claim YouTube, chọn gói và thanh toán khi dùng nhạc Epidemic Sound tại Việt Nam."
+  description="Giải đáp về bản quyền, tiền tác quyền và claim YouTube khi dùng nhạc Epidemic Sound tại Việt Nam."
 >
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
 

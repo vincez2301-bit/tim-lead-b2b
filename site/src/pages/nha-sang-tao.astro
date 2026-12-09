@@ -8,23 +8,13 @@ import ToolsGraphic from "../components/ToolsGraphic.astro";
 
 const platforms = ["YouTube", "TikTok", "Facebook", "Instagram"];
 
-const rows = [
-  { label: "Phù hợp với", values: ["Cá nhân làm nội dung cho kênh của mình", "Freelancer, người làm nghề", "Nhà sáng tạo có đội nhóm, phát hành lên OTT"] },
-  { label: "Kiếm tiền trên", values: ["1 kênh mỗi nền tảng", "3 kênh mỗi nền tảng", "3 kênh mỗi nền tảng"] },
-  { label: "Nội dung tài trợ, boost", values: ["Có", "Có", "Có"] },
-  { label: "Quảng cáo trả phí", values: ["Không", "Có", "Có"] },
-  { label: "Làm nội dung cho khách hàng", values: ["Không", "Có", "Có"] },
-  { label: "Phát hành lên OTT", values: ["Không", "Không", "Có"] },
-  { label: "Thành viên", values: ["1", "1", "2"] },
-];
-
 const faqs = [
   {
     q: "Huỷ gói thì video đã đăng có bị claim không?",
     a: "Không. Video đăng khi còn thuê bao được cấp phép vĩnh viễn.",
   },
   { q: "Video kiếm tiền có phải trả thêm không?", a: "Không. Chỉ trả phí thuê bao." },
-  { q: "Dùng nhạc cho quảng cáo được không?", a: "Được, từ gói Pro trở lên." },
+  { q: "Dùng nhạc cho quảng cáo được không?", a: "Được, tuỳ gói. Chi tiết trên epidemicsound.com." },
   { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Toàn bộ nhạc do nghệ sĩ sáng tác." },
 ];
 ---
@@ -41,7 +31,6 @@ const faqs = [
         <p class="lead">55.000 bản nhạc, 250.000 hiệu ứng âm thanh. Tải không giới hạn.</p>
         <div class="actions">
           <a class="btn" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
-          <a class="link" href="#goi">So sánh các gói</a>
         </div>
       </div>
       <div class="media hero-media">
@@ -80,41 +69,6 @@ const faqs = [
     </div>
   </section>
 
-  <section class="section surface" id="goi">
-    <div class="wrap">
-      <h2>So sánh các gói cá nhân</h2>
-      <p class="lead">Gói nào cũng tải không giới hạn. Gói tháng huỷ lúc nào cũng được.</p>
-      <div class="compare-scroll">
-        <table class="compare">
-          <thead>
-            <tr>
-              <td></td>
-              <th scope="col">Creator</th>
-              <th scope="col">Pro</th>
-              <th scope="col">Pro Plus</th>
-            </tr>
-          </thead>
-          <tbody>
-            {
-              rows.map((r) => (
-                <tr>
-                  <th scope="row">{r.label}</th>
-                  {r.values.map((v) => (
-                    <td>{v}</td>
-                  ))}
-                </tr>
-              ))
-            }
-          </tbody>
-        </table>
-      </div>
-      <div class="actions">
-        <a class="link" href={SITE.creatorUrl} rel="noopener">Xem giá trên epidemicsound.com</a>
-        <a class="link" href="/doanh-nghiep/">Làm cho công ty hoặc agency?</a>
-      </div>
-    </div>
-  </section>
-
   <ToolsGraphic title="Tìm và chỉnh nhạc nhanh hơn" />
 
   <section class="section surface" id="cau-hoi">
@@ -135,7 +89,7 @@ const faqs = [
   </section>
 
   <Cta
-    title="Dùng thử trước khi trả phí"
+    title="Bắt đầu với bản dùng thử"
     text="Cần nhiều tài khoản cho công ty hoặc MCN? Liên hệ chúng tôi."
     primary={{ href: SITE.creatorUrl, label: "Dùng thử miễn phí", external: true }}
     secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
@@ -245,10 +199,6 @@ const faqs = [
     font-size: 0.85rem;
     font-weight: 600;
     border-radius: var(--ui-radius);
-  }
-  .compare {
-    margin-top: 32px;
-    min-width: 640px;
   }
   .qa {
     display: grid;

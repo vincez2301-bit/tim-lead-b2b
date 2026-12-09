@@ -40,12 +40,6 @@ const pairs = [
   },
 ];
 
-const quoteBasis = [
-  { title: "Người dùng", text: "Số người trong đội cần tải nhạc", color: "yellow" as const },
-  { title: "Kênh", text: "Số kênh và nền tảng cần bảo vệ", color: "blue" as const },
-  { title: "Nơi phát hành", text: "Mạng xã hội, quảng cáo, phát sóng, OTT, sự kiện", color: "green" as const },
-];
-
 const support = [
   { title: "Người phụ trách riêng" },
   { title: "Tuyển chọn nhạc theo chiến dịch" },
@@ -65,7 +59,6 @@ const support = [
         <p class="lead">Mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
-          <a class="link" href="#bao-gia">Cách tính báo giá</a>
         </div>
       </div>
       <div class="media hero-media">
@@ -117,31 +110,6 @@ const support = [
           </article>
         ))
       }
-    </div>
-  </section>
-
-  <section class="section surface" id="bao-gia">
-    <div class="wrap">
-      <h2>Báo giá riêng theo nhu cầu</h2>
-      <p class="lead">Gói Enterprise và Business Pro, tính theo ba yếu tố.</p>
-      <ol class="basis">
-        {
-          quoteBasis.map((q, i) => (
-            <li class={`c-${q.color}`}>
-              <span class="basis-num" aria-hidden="true">{i + 1}</span>
-              <h3>{q.title}</h3>
-              <p>{q.text}</p>
-            </li>
-          ))
-        }
-      </ol>
-      <div class="actions">
-        <a class="btn" href="/lien-he/">Nhận báo giá</a>
-      </div>
-      <p class="small muted note">
-        Phạm vi cấp phép theo{" "}
-        <a href={SITE.legalUrl} rel="noopener">điều khoản chính thức</a> và hợp đồng ký với bạn.
-      </p>
     </div>
   </section>
 
@@ -209,42 +177,6 @@ const support = [
   }
   .pair-title {
     font-size: clamp(1.6rem, 1.2vw + 1rem, 2.1rem);
-  }
-  .basis {
-    list-style: none;
-    margin: 32px 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-  }
-  .basis li {
-    border-radius: var(--ui-radius);
-    padding: 28px 24px;
-    min-height: 200px;
-    display: flex;
-    flex-direction: column;
-  }
-  .basis-num {
-    font-size: 3.5rem;
-    font-weight: 700;
-    line-height: 1;
-    margin-bottom: auto;
-    padding-bottom: 24px;
-  }
-  .basis h3 {
-    margin: 0 0 6px;
-  }
-  .basis p {
-    margin: 0;
-  }
-  @media (max-width: 760px) {
-    .basis {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    .basis li {
-      min-height: 0;
-    }
   }
   .note {
     margin-top: 20px;
