@@ -28,7 +28,7 @@ export const CASES: Case[] = [
     name: "Premier League",
     sector: "Giải bóng đá Ngoại hạng Anh",
     metric: "Gấp 1,5 lần",
-    text: "là hiệu quả của video dùng bài PRESSURE!, so với video thường của giải.",
+    text: "hiệu quả của video thường, khi dùng bài PRESSURE!",
     url: `${BASE}premier-league/`,
   },
   {

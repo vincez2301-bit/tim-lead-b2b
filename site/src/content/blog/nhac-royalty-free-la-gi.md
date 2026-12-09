@@ -51,7 +51,7 @@ Có nhiều loại giấy phép royalty-free, và mỗi nhà cung cấp gọi m�
 - Nhạc trả trước (pre-paid)
 - Nhạc cấp phép trọn gói (one-stop)
 - Nhạc tất cả trong một (all-in-one)
-- [Nhạc không bản quyền](https://www.epidemicsound.com/blog/how-to-download-copyright-free-music/) (copyright-free)
+- [Nhạc không bản quyền](https://www.epidemicsound.com/blog/how-to-download-copyright-free-music/)
 
 Khá dễ nhầm. Nói ngắn gọn: nhạc của Epidemic Sound không chỉ là royalty-free, vì Epidemic Sound cấp giấy phép trực tiếp.
 

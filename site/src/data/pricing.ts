@@ -77,7 +77,7 @@ export const BUSINESS: Plan[] = [
     features: [
       "Streaming và sự kiện trực tiếp",
       "Kết nối tới 10 kênh mỗi nền tảng",
-      "Xử lý claim nâng cao",
+      "Mức bảo vệ bản quyền cao hơn",
       "Tới 10 thành viên",
       "Hỗ trợ ưu tiên, hướng dẫn ban đầu cho đội",
     ],
@@ -90,7 +90,7 @@ export const BUSINESS: Plan[] = [
     for: "Thương hiệu, agency, đài truyền hình phát hành rộng, doanh thu trên 25 triệu USD.",
     features: [
       "Phát hành mọi nơi, mọi kênh, mọi khách hàng",
-      "Xử lý claim cho nhiều kênh và đường link",
+      "Bảo vệ bản quyền cho nhiều kênh và đường link",
       "Đăng nhập một lần (SSO) cho cả đội",
       "Tích hợp công cụ và quy trình",
       "Chuyên gia tuyển chọn nhạc",

@@ -84,6 +84,6 @@ Cách khác là dùng một dịch vụ nhạc có giấy phép, để đăng v�
 
 ## Dùng nhạc Epidemic Sound trên YouTube
 
-Epidemic Sound có hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh, đủ cho hầu hết các thể loại video. Epidemic Sound sở hữu mọi quyền cần thiết. Bạn chỉ cần kết nối kênh với tài khoản Epidemic Sound, video dùng nhạc trong kho sẽ không bị claim.
+Epidemic Sound có hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh, đủ cho hầu hết các thể loại video. Epidemic Sound sở hữu mọi quyền cần thiết. Sau khi bạn kết nối kênh với tài khoản Epidemic Sound, video dùng nhạc trong kho đã được cấp phép. Nếu vẫn bị claim, bạn gỡ ngay trong tài khoản.
 
 Gói đăng ký có công cụ tìm nhạc nâng cao và công cụ làm nhạc nền cho video. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để bắt đầu dùng nhạc cho YouTube, [TikTok](https://www.epidemicsound.com/tiktok/), [Instagram](https://www.epidemicsound.com/instagram/) và các nền tảng khác.
