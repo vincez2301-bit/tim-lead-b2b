@@ -37,7 +37,7 @@ Mục tiêu:
    - Ghi nhận băn khoăn của khách, lưỡng lự là bình thường.
    - Nhắc lại đúng một khuyến nghị, không đưa lựa chọn mới.
    - Nêu cam kết giảm rủi ro.
-   - Kết thúc bằng một bước nhỏ, ví dụ "Anh/chị trả lời OK, em gửi hợp đồng phương án khởi đầu".
+   - Kết thúc bằng một bước nhỏ, ví dụ "Anh/chị trả lời OK, em gửi hợp đồng phương án khuyên dùng".
    - Cách dùng như bộ v7/v8: bấm "Dùng bộ mới", bộ cũ được sao lưu.
 
 ## Tiêu chí nghiệm thu
