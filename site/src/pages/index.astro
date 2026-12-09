@@ -1,13 +1,13 @@
 ---
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
-import MusicThemes from "../components/MusicThemes.astro";
+import Showreel from "../components/Showreel.astro";
+import Results from "../components/Results.astro";
 import Cta from "../components/Cta.astro";
 import { SITE, STATS } from "../data/site";
 import heroImg from "../assets/img/tv-head-green.jpg";
 import businessImg from "../assets/img/clapperboard-orange.jpg";
 import creatorImg from "../assets/img/camera-girl-pink.jpg";
-import musicImg from "../assets/img/violin-yellow.jpg";
 import studioImg from "../assets/img/studio-create-soundtrack.jpg";
 import adaptImg from "../assets/img/waveform-hands-blue.jpg";
 
@@ -107,6 +107,10 @@ const reasons = [
     </div>
   </section>
 
+  <Showreel />
+
+  <Results />
+
   <section class="section surface">
     <div class="wrap why">
       <div class="why-head">
@@ -126,25 +130,7 @@ const reasons = [
     </div>
   </section>
 
-  <section class="section" id="nghe-thu">
-    <div class="wrap listen">
-      <div class="media listen-media">
-        <Image
-          src={musicImg}
-          alt="Ảnh cắt ghép: bàn tay sơn móng xanh cầm cần đàn violin, trên nền vàng"
-          widths={[400, 700, 1000]}
-          sizes="(max-width: 900px) 100vw, 420px"
-        />
-      </div>
-      <div>
-        <h2>Nghe thử theo chủ đề</h2>
-        <p class="lead">Nhạc cho bản tin, thể thao, phóng sự, TVC, vlog và Tết, chọn sẵn từ kho Epidemic Sound.</p>
-        <MusicThemes />
-      </div>
-    </div>
-  </section>
-
-  <section class="section surface">
+  <section class="section">
     <div class="wrap">
       <h2 class="section-title">Công cụ giúp làm nhạc nền nhanh hơn</h2>
       <p class="lead tools-lead">Mọi bản nhạc vẫn đến từ kho do nghệ sĩ sáng tác và nằm trong giấy phép của bạn.</p>
@@ -273,8 +259,7 @@ const reasons = [
     text-underline-offset: 5px;
   }
 
-  .why,
-  .listen {
+  .why {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     gap: 64px;
@@ -284,10 +269,6 @@ const reasons = [
     position: sticky;
     top: 110px;
   }
-  .listen-media {
-    aspect-ratio: 1 / 1;
-  }
-
   .tools-lead {
     margin-top: -24px;
     margin-bottom: 40px;
@@ -335,8 +316,7 @@ const reasons = [
 
   @media (max-width: 900px) {
     .hero-grid,
-    .why,
-    .listen {
+    .why {
       grid-template-columns: minmax(0, 1fr);
       gap: 40px;
     }
@@ -345,9 +325,6 @@ const reasons = [
     }
     .why-head {
       position: static;
-    }
-    .listen-media {
-      aspect-ratio: 16 / 9;
     }
   }
   @media (max-width: 760px) {

@@ -9,6 +9,12 @@
   --fg: #121212;
   --muted: #55554f;
   --line: #deded8;
+  /* Màu phẳng lấy từ ảnh collage của Epidemic Sound, dùng cho ô số liệu. Chữ trên nền này luôn là --fg. */
+  --c-green: #54cc60;
+  --c-orange: #fc6030;
+  --c-pink: #fc78c0;
+  --c-yellow: #fcd83c;
+  --c-blue: #18a8fc;
   --ui-radius: 4px;
   --wrap: 1200px;
   --gutter: 24px;
@@ -342,4 +348,20 @@ a:hover .media img {
   *::after {
     transition: none !important;
   }
+}
+
+.c-green {
+  background: var(--c-green);
+}
+.c-orange {
+  background: var(--c-orange);
+}
+.c-pink {
+  background: var(--c-pink);
+}
+.c-yellow {
+  background: var(--c-yellow);
+}
+.c-blue {
+  background: var(--c-blue);
 }

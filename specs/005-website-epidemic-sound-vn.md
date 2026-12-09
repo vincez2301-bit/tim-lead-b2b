@@ -39,7 +39,7 @@
 - [x] Không gửi được form khi thiếu email hoặc chưa tick đồng ý.
 - [x] Có chặn spam cơ bản: ô bẫy cho bot và giới hạn số lần gửi.
 - [ ] Nút cho nhà sáng tạo mở đúng link đăng ký Việt cung cấp. *(Đang dùng trang giá chính thức; đổi bằng `PUBLIC_CREATOR_URL`.)*
-- [ ] Nghe thử nhạc chạy được trên điện thoại. *(Mạng ở máy cloud chặn audiocdn; kiểm tra trên điện thoại sau khi deploy.)*
+- [x] ~~Nghe thử nhạc chạy được trên điện thoại.~~ Bỏ ở đợt 2 (trang chính thức không có trình nghe nhạc).
 - [x] Mỗi trang có tiêu đề, mô tả và ảnh chia sẻ (OG); có sitemap. Lighthouse điện thoại: tốc độ 95–97, SEO 100.
 - [x] Trên điện thoại (rộng 375px) xem và dùng tốt.
 - [x] Không nêu tên đối thủ. Số liệu (số bài nhạc, hiệu ứng…) lấy từ trang chính thức của Epidemic Sound.
@@ -80,3 +80,16 @@
   - `site/README.md`: cài đặt Vercel và biến môi trường.
 - **Form:** bắt buộc họ tên, email, công ty/kênh, chức vụ, nhóm khách, nhu cầu và ô đồng ý; số điện thoại tuỳ chọn.
 - **Kiểm tra:** build; test; chụp màn hình điện thoại và máy tính bằng Playwright (không lỗi CSP, không tràn ngang); gửi thử form; Lighthouse.
+
+## Đợt 2 (09/12/2026, Việt yêu cầu)
+- **Bỏ trình nghe nhạc** (trang chính thức không có): xoá `MusicThemes`, `themes.json`, `audiocdn` khỏi CSP.
+- **Showreel 2026:** video "Epidemic Sound | Brand Showreel 2026" trên kênh YouTube chính thức. Ảnh bìa tự dựng từ ảnh collage có sẵn; bấm mới tải YouTube (`youtube-nocookie.com`), không JS thì mở YouTube. Chính sách bảo mật ghi rõ bấm xem sẽ tải YouTube.
+- **Kết quả khách hàng:** khối số liệu ở trang chủ và trang Doanh nghiệp. Chỉ dùng case study công khai của Epidemic Sound (ghi rõ "khách hàng trên thế giới", không phải khách Việt Nam), chép đúng số liệu, mỗi case có link bài gốc. Chỉ chữ, không logo hay ảnh chiến dịch của khách. Số liệu nằm ở `src/data/cases.ts`.
+- **Thiết kế:** showreel là khối nền tối toàn chiều ngang; kết quả là các ô màu phẳng theo bảng màu collage, số cỡ lớn. Không thêm hiệu ứng chuyển động.
+- Trang riêng cho case study: chưa làm, để sau nếu cần.
+
+### Nghiệm thu đợt 2
+- [x] Không còn trình nghe nhạc, không còn `audiocdn` trong CSP.
+- [x] Bấm ảnh bìa showreel thì video phát ngay trên trang; không lỗi CSP. *(Đã thử: iframe youtube-nocookie hiện đúng chỗ, CSP cho phép. Máy cloud chặn YouTube nên chưa xem được video chạy; kiểm tra sau khi deploy.)*
+- [x] Mỗi số liệu khớp bài gốc và có link nguồn.
+- [x] Lighthouse điện thoại giữ tốc độ ≥ 95, các mục khác 100; không tràn ngang ở 375px. *(Trang chủ 98, Doanh nghiệp 97.)*

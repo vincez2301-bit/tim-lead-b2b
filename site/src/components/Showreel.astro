@@ -1,0 +1,196 @@
+---
+// Showreel 2026 trên kênh YouTube chính thức. Ảnh bìa ghép từ ảnh collage có sẵn (không tải gì từ YouTube
+// trước khi người xem bấm). Bấm thì thay bằng iframe youtube-nocookie; không có JS thì link mở YouTube.
+import { Image } from "astro:assets";
+import { SHOWREEL } from "../data/cases";
+import rainbow from "../assets/img/tv-rainbow-sky.jpg";
+import newspaper from "../assets/img/newspaper-orange.jpg";
+import camcorder from "../assets/img/camcorder-blue.jpg";
+import phone from "../assets/img/phone-collage-yellow.jpg";
+import tvHead from "../assets/img/tv-head-green.jpg";
+import cameraGirl from "../assets/img/camera-girl-pink.jpg";
+import turntable from "../assets/img/turntable-grey.jpg";
+
+interface Props {
+  title?: string;
+  text?: string;
+  /** Bộ ảnh bìa: chọn bộ không trùng ảnh đã có trên trang. */
+  frames?: "home" | "business";
+}
+const {
+  title = "Showreel 2026",
+  text = "Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung của các thương hiệu lớn trên thế giới.",
+  frames: set = "home",
+} = Astro.props;
+const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead, camcorder, cameraGirl, turntable];
+---
+
+<section class="reel-section" aria-labelledby="showreel-title">
+  <div class="wrap">
+    <div class="reel-head">
+      <h2 id="showreel-title">{title}</h2>
+      <p>{text}</p>
+    </div>
+    <div class="reel">
+      <a class="reel-poster" href={SHOWREEL.url} data-yt={SHOWREEL.id} data-title={SHOWREEL.title} rel="noopener">
+        <span class="reel-frames" aria-hidden="true">
+          {frames.map((f) => <Image src={f} alt="" widths={[200, 400]} sizes="(max-width: 760px) 25vw, 300px" />)}
+        </span>
+        <span class="reel-play" aria-hidden="true"></span>
+        <span class="reel-caption">Xem Brand Showreel 2026{" "}<span class="reel-src">qua YouTube</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  for (const a of document.querySelectorAll<HTMLAnchorElement>("a[data-yt]")) {
+    a.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0`;
+      f.title = a.dataset.title ?? "Showreel";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.className = "reel-video";
+      a.replaceWith(f);
+      f.focus();
+    });
+  }
+</script>
+
+<style>
+  .reel-section {
+    background: #121212;
+    color: #fbfbf9;
+    padding-block: 104px;
+  }
+  .reel-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: end;
+    margin-bottom: 40px;
+  }
+  .reel-head h2 {
+    margin: 0;
+    font-size: clamp(3rem, 6vw + 1rem, 6.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+  }
+  .reel-head p {
+    margin: 0;
+    max-width: 40ch;
+    color: #b9b9b2;
+    font-size: 1.15rem;
+    line-height: 1.55;
+  }
+  .reel {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+  }
+  .reel-poster {
+    position: absolute;
+    inset: 0;
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  .reel-frames {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: minmax(0, 1fr);
+    gap: 6px;
+    height: 100%;
+    background: #121212;
+  }
+  .reel-frames :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .reel-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 104px;
+    height: 104px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: #fbfbf9;
+    transition: transform 0.18s ease;
+  }
+  .reel-play::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-35%, -50%);
+    border-left: 30px solid #121212;
+    border-block: 18px solid transparent;
+  }
+  .reel-poster:hover .reel-play {
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+  .reel-poster:focus-visible {
+    outline: 3px solid #fbfbf9;
+    outline-offset: 4px;
+  }
+  .reel-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    padding: 14px 18px;
+    background: #121212;
+    font-weight: 550;
+  }
+  .reel-src {
+    color: #b9b9b2;
+    font-weight: 400;
+    font-size: 0.9rem;
+  }
+  .reel :global(.reel-video) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  @media (max-width: 760px) {
+    .reel-section {
+      padding-block: 72px;
+    }
+    .reel-head {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .reel-frames {
+      gap: 3px;
+    }
+    .reel-play {
+      width: 72px;
+      height: 72px;
+    }
+    .reel-play::after {
+      border-left-width: 22px;
+      border-block-width: 13px;
+    }
+    .reel-caption {
+      padding: 10px 12px;
+      font-size: 0.9rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reel-play {
+      transition: none;
+    }
+  }
+</style>

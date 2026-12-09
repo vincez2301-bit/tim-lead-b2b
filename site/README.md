@@ -4,7 +4,7 @@ Website giới thiệu Epidemic Sound cho khách hàng tại Việt Nam và nh�
 
 - Astro xuất HTML tĩnh (`dist/`), không dùng adapter.
 - `api/contact.js`: Vercel Function nhận form, gửi email qua Resend. Không lưu dữ liệu.
-- Không có script hay style nội tuyến, nên CSP trong `vercel.json` chỉ cần `'self'`. Nhạc nghe thử lấy từ `audiocdn.epidemicsound.com`.
+- Không có script hay style nội tuyến, nên CSP trong `vercel.json` chỉ cần `'self'`. Video showreel chỉ tải từ `youtube-nocookie.com` khi người xem bấm.
 
 ## Chạy và kiểm tra
 
@@ -55,7 +55,7 @@ Vercel → Project → Settings → Domains → thêm tên miền, trỏ DNS the
 
 ## Sửa nội dung
 
-- Trang: `src/pages/*.astro`. Số liệu, link chính thức: `src/data/site.ts`. Nhạc nghe thử: `src/data/themes.json`.
+- Trang: `src/pages/*.astro`. Số liệu, link chính thức: `src/data/site.ts`. Kết quả khách hàng và link showreel: `src/data/cases.ts` (chép đúng số liệu trong bài gốc).
 - Chỉ dùng thông tin công khai trên epidemicsound.com; không đưa nội dung hợp đồng/MLA, tên khách hàng, số điện thoại vào repo (repo công khai).
 - Ảnh minh hoạ: tài nguyên của Epidemic Sound hoặc tự vẽ (SVG), không dùng ảnh stock.
 - Ảnh chia sẻ `public/og.png` (1200×630).

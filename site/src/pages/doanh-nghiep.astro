@@ -2,6 +2,8 @@
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
+import Showreel from "../components/Showreel.astro";
+import Proof from "../components/Proof.astro";
 import { SITE } from "../data/site";
 import introImg from "../assets/img/tv-rainbow-sky.jpg";
 import tvImg from "../assets/img/newspaper-orange.jpg";
@@ -27,6 +29,8 @@ const pairs = [
       "Tìm nhạc theo bài tham khảo, video hoặc mô tả bằng lời.",
       "Adapt chỉnh độ dài và cấu trúc cho vừa bản dựng; có stems.",
     ],
+    proof: "attn",
+    color: "yellow" as const,
   },
   {
     id: "thuong-hieu",
@@ -39,6 +43,8 @@ const pairs = [
       "Soundproof rà soát nội dung đã đăng và thay nhạc rủi ro mà không phải quay lại.",
       "Một đầu mối cấp phép, không phải xử lý quyền với từng cộng tác viên.",
     ],
+    proof: "eternal-group",
+    color: "pink" as const,
   },
 ];
 
@@ -93,6 +99,8 @@ const support = [
     </div>
   </section>
 
+  <Showreel frames="business" title="Showreel 2026" text="Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung thương hiệu trên toàn cầu." />
+
   <section class="section surface" id="dai-truyen-hinh">
     <div class="wrap broadcast">
       <div class="media broadcast-media">
@@ -107,6 +115,7 @@ const support = [
         <h2>Đài truyền hình và OTT</h2>
         <p class="lead">Giấy phép đã gồm các quyền cần thiết để phát mọi lúc, mọi nơi, không phải báo cáo từng bài.</p>
         <ul class="checks">{broadcast.map((p) => <li>{p}</li>)}</ul>
+        <Proof id="img-singapore" color="green" />
       </div>
     </div>
   </section>
@@ -122,6 +131,7 @@ const support = [
             <h2 class="pair-title">{s.title}</h2>
             <p class="lead">{s.intro}</p>
             <ul class="checks">{s.points.map((p) => <li>{p}</li>)}</ul>
+            <Proof id={s.proof} color={s.color} />
           </article>
         ))
       }
@@ -211,6 +221,16 @@ const support = [
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 48px;
+  }
+  .pairs article {
+    display: flex;
+    flex-direction: column;
+  }
+  .pairs .checks {
+    margin-bottom: 32px;
+  }
+  .pairs article > :global(.proof) {
+    margin-top: auto;
   }
   .pair-media {
     aspect-ratio: 3 / 2;
