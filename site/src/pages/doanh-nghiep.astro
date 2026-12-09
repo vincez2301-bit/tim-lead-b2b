@@ -40,20 +40,10 @@ const pairs = [
   },
 ];
 
-const rows = [
-  {
-    label: "Phù hợp với",
-    values: [
-      "Thương hiệu dưới 10 triệu USD/năm, agency dưới 5 triệu USD/năm",
-      "Doanh thu đến 25 triệu USD/năm",
-      "Trên 25 triệu USD/năm, đài truyền hình, cơ quan nhà nước",
-    ],
-  },
-  { label: "Người dùng", values: ["2 người", "Tối đa 10 người", "Không giới hạn"] },
-  { label: "Kênh được bảo vệ mỗi nền tảng", values: ["3", "Tối đa 10", "Không giới hạn"] },
-  { label: "Quảng cáo trả phí, nội dung KOL", values: ["Có", "Có", "Có"] },
-  { label: "Phát sóng, OTT, sự kiện", values: ["Không", "Streaming và sự kiện trực tiếp", "Có, theo hợp đồng"] },
-  { label: "Hợp đồng", values: ["Theo gói", "Theo gói", "Tối thiểu 12 tháng"] },
+const quoteBasis = [
+  { title: "Người dùng", text: "Số người trong đội cần tải nhạc", color: "yellow" as const },
+  { title: "Kênh", text: "Số kênh và nền tảng cần bảo vệ", color: "blue" as const },
+  { title: "Nơi phát hành", text: "Mạng xã hội, quảng cáo, phát sóng, OTT, sự kiện", color: "green" as const },
 ];
 
 const support = [
@@ -75,7 +65,7 @@ const support = [
         <p class="lead">Mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
-          <a class="link" href="#goi">So sánh các gói</a>
+          <a class="link" href="#bao-gia">Cách tính báo giá</a>
         </div>
       </div>
       <div class="media hero-media">
@@ -130,36 +120,26 @@ const support = [
     </div>
   </section>
 
-  <section class="section surface" id="goi">
+  <section class="section surface" id="bao-gia">
     <div class="wrap">
-      <h2>So sánh các gói doanh nghiệp</h2>
-      <p class="lead">Báo giá theo quy mô và nơi phát hành.</p>
-      <div class="compare-scroll">
-        <table class="compare">
-          <thead>
-            <tr>
-              <td></td>
-              <th scope="col">Business</th>
-              <th scope="col">Business Plus</th>
-              <th scope="col" class="hl">Enterprise</th>
-            </tr>
-          </thead>
-          <tbody>
-            {
-              rows.map((r) => (
-                <tr>
-                  <th scope="row">{r.label}</th>
-                  {r.values.map((v, i) => (
-                    <td class:list={{ hl: i === 2 }}>{v}</td>
-                  ))}
-                </tr>
-              ))
-            }
-          </tbody>
-        </table>
+      <h2>Báo giá riêng theo nhu cầu</h2>
+      <p class="lead">Gói Enterprise và Business Pro, tính theo ba yếu tố.</p>
+      <ol class="basis">
+        {
+          quoteBasis.map((q, i) => (
+            <li class={`c-${q.color}`}>
+              <span class="basis-num" aria-hidden="true">{i + 1}</span>
+              <h3>{q.title}</h3>
+              <p>{q.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+      <div class="actions">
+        <a class="btn" href="/lien-he/">Nhận báo giá</a>
       </div>
       <p class="small muted note">
-        Tóm tắt từ trang công khai của Epidemic Sound. Phạm vi chính xác theo{" "}
+        Phạm vi cấp phép theo{" "}
         <a href={SITE.legalUrl} rel="noopener">điều khoản chính thức</a> và hợp đồng ký với bạn.
       </p>
     </div>
@@ -230,13 +210,41 @@ const support = [
   .pair-title {
     font-size: clamp(1.6rem, 1.2vw + 1rem, 2.1rem);
   }
-  .compare {
-    margin-top: 32px;
-    min-width: 680px;
+  .basis {
+    list-style: none;
+    margin: 32px 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
   }
-  .compare .hl {
-    background: var(--bg);
-    padding-left: 18px;
+  .basis li {
+    border-radius: var(--ui-radius);
+    padding: 28px 24px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+  }
+  .basis-num {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: auto;
+    padding-bottom: 24px;
+  }
+  .basis h3 {
+    margin: 0 0 6px;
+  }
+  .basis p {
+    margin: 0;
+  }
+  @media (max-width: 760px) {
+    .basis {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .basis li {
+      min-height: 0;
+    }
   }
   .note {
     margin-top: 20px;

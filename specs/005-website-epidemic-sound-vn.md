@@ -104,3 +104,8 @@
 - [x] Số từ: trang chủ 641 → 362, Doanh nghiệp 600 → 387, Nhà sáng tạo 461 → 297.
 - [x] Form thử nhạc: thiếu link hoặc link không phải http(s) thì không gửi; có link thì gửi được (đã thử ở chế độ không gửi email thật, 6/6 bài test).
 - [x] `/llms.txt` và JSON-LD sinh đúng; Lighthouse điện thoại ≥ 97, các mục khác 100; không tràn ngang ở 375px.
+
+## Đợt 4 (09/12/2026, Việt: chỉ phụ trách gói báo giá riêng)
+- Trang Doanh nghiệp bỏ bảng so sánh Business / Business Plus / Enterprise; thay bằng khối "Báo giá riêng theo nhu cầu": gói Enterprise và Business Pro, tính theo người dùng, kênh, nơi phát hành, kèm nút "Nhận báo giá".
+- Câu hỏi thường gặp và `/llms.txt` bỏ tên gói Business, Business Plus và mức doanh thu; trang Nhà sáng tạo giữ nguyên.
+- [x] Không còn "Business Plus" hay mức USD trên trang doanh nghiệp; build đạt, không tràn ngang ở 375px, không lỗi trên trang.
