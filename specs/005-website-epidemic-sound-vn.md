@@ -177,3 +177,10 @@
 - [x] Không còn chữ "mọi", "làm nghề" trong bản build; không tràn ngang ở 375/1280/1600 px; không lỗi trên trang.
 - [x] Lighthouse điện thoại (máy cloud): trang chủ 93, Doanh nghiệp 96, CLS 0; trợ năng, best practices, SEO 100.
 - [ ] Video khách hàng phát thật: máy cloud chặn YouTube; Việt bấm thử trên link Vercel.
+
+## Đợt 14 (10/12/2026, Việt: không gửi lại video có nhạc cho khách; bỏ gạch ngang dài; viết lại cho giống người Việt)
+- Bỏ toàn bộ lời mời "gửi link video, chúng tôi gửi lại bản có nhạc": khối cuối trang chủ đổi thành "Cần nhạc cho nhiều video?" (Gửi email tư vấn, Xem bảng giá); trang Liên hệ chỉ còn gợi ý ghi đơn vị, kênh, số video; chính sách bảo mật bỏ mục link video; `llms.txt` bỏ câu thử nhạc. Lý do: Việt không kiểm soát được nơi khách đăng video đã ghép nhạc.
+- Bỏ dấu gạch ngang dài trên website và blog (khoảng số viết "50-100"). Viết lại chữ các trang cho tự nhiên (bảng giá, credit, Doanh nghiệp, Nhà sáng tạo, Video, Câu hỏi thường gặp, Liên hệ, 404). Ghi quy tắc vào `docs/van-phong-tieng-viet.md`.
+- [x] Bản build không còn "thử nhạc", "link video", "gửi lại"; không còn "–" hay "—" ở các trang (kể cả blog).
+- [x] Mỗi mục trang chủ và Liên hệ vẫn gọn một màn hình ở 1280×800 và 390×844; không tràn ngang.
+

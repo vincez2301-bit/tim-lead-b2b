@@ -12,7 +12,7 @@ const { tone = "dark" } = Astro.props;
 <section class:list={["themes", `tone-${tone}`]} aria-labelledby="chu-de">
   <div class="wrap">
     <h2 id="chu-de">Chọn nhạc theo <em>chủ đề</em></h2>
-    <p class="lead">Danh sách nhạc do đội ngũ Epidemic Sound tuyển chọn theo chủ đề.</p>
+    <p class="lead">Các playlist do đội ngũ Epidemic Sound chọn lọc sẵn.</p>
     <ul class="tgrid strip">
       {
         THEMES.map((t) => (

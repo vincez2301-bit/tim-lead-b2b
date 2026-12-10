@@ -81,7 +81,7 @@ Nhạc của Epidemic Sound do các nghệ sĩ được chọn lọc sáng tác,
 
 *Jordin Sparks, nghệ sĩ của Epidemic Sound, từng được đề cử Grammy và có nhiều đĩa Bạch kim.*
 
-Nghệ sĩ cũng được trả công sòng phẳng. Tính đến quý 1/2026, Epidemic Sound trả 2.000–8.000 USD cho mỗi bài. Nghệ sĩ còn được chia đôi tiền tác quyền streaming, được trả thêm khi nhạc dùng cho tính năng AI, và nhận một phần khoản thưởng Soundtrack Bonus 4,2 triệu USD mỗi năm.
+Nghệ sĩ cũng được trả công sòng phẳng. Tính đến quý 1/2026, Epidemic Sound trả 2.000-8.000 USD cho mỗi bài. Nghệ sĩ còn được chia đôi tiền tác quyền streaming, được trả thêm khi nhạc dùng cho tính năng AI, và nhận một phần khoản thưởng Soundtrack Bonus 4,2 triệu USD mỗi năm.
 
 ## Bắt đầu với Epidemic Sound
 

@@ -15,10 +15,10 @@ const segments = [
     id: "dai-truyen-hinh",
     tone: "blue" as const,
     title: "Đài truyền hình và OTT",
-    intro: "Giấy phép đã gồm đủ quyền phát sóng, không phải báo cáo từng bài.",
+    intro: "Giấy phép đã gồm quyền phát sóng, không cần báo cáo từng bài.",
     points: [
-      "Epidemic Sound sở hữu 100% kho nhạc, phát sóng toàn cầu",
-      "Không cần lập cue sheet",
+      "Sở hữu 100% bản quyền, phát sóng toàn cầu",
+      "Không cần làm cue sheet",
       "Nhạc cho tin tức, thể thao, gameshow, trailer",
       "Plugin cho Premiere Pro, Audition, DaVinci Resolve",
     ],
@@ -29,8 +29,8 @@ const segments = [
     id: "agency",
     tone: "white" as const,
     title: "Agency và đơn vị sản xuất",
-    intro: "Một giấy phép dùng được cho nhiều khách hàng.",
-    points: ["Dùng một bài cho nhiều chiến dịch", "Tìm nhạc theo bài tham khảo", "Chỉnh độ dài, tách stems"],
+    intro: "Một giấy phép dùng cho dự án của nhiều khách hàng.",
+    points: ["Dùng một bài cho nhiều chiến dịch", "Tìm nhạc tương tự bài tham khảo", "Chỉnh độ dài, tách stems"],
     proof: "attn",
     color: "yellow" as const,
   },
@@ -38,8 +38,8 @@ const segments = [
     id: "thuong-hieu",
     tone: "tan" as const,
     title: "Thương hiệu",
-    intro: "Âm thanh thương hiệu nhất quán, kể cả nội dung của KOL.",
-    points: ["Dùng được cho chiến dịch với KOL, KOC", "Soundproof rà soát nhạc có rủi ro bản quyền", "Một đầu mối cho toàn bộ việc cấp phép"],
+    intro: "Giữ âm thanh thương hiệu đồng nhất, kể cả trong video của KOL.",
+    points: ["Dùng được cho chiến dịch với KOL, KOC", "Soundproof kiểm tra nhạc có nguy cơ vi phạm bản quyền", "Một đầu mối lo toàn bộ giấy phép nhạc"],
     proof: "eternal-group",
     color: "pink" as const,
   },
@@ -47,21 +47,21 @@ const segments = [
 
 const support = [
   { title: "Người phụ trách tài khoản riêng" },
-  { title: "Tuyển chọn nhạc theo chiến dịch" },
-  { title: "Rà soát nội dung cũ bằng Soundproof" },
+  { title: "Chọn nhạc theo từng chiến dịch" },
+  { title: "Kiểm tra nội dung cũ bằng Soundproof" },
 ];
 ---
 
 <Base
   title="Cho doanh nghiệp"
-  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam: một giấy phép, đã gồm đủ quyền, phát hành toàn cầu."
+  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam. Một giấy phép dùng cho tất cả các kênh, phát hành toàn cầu."
 >
   <section class="hero tone-cream">
     <div class="wrap hero-grid">
       <div>
         <span class="kicker">Cho doanh nghiệp</span>
-        <h1>Một giấy phép cho <em>toàn bộ</em> kênh phát hành</h1>
-        <p class="lead">Mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
+        <h1>Một giấy phép cho <em>tất cả</em> các kênh</h1>
+        <p class="lead">Từ mạng xã hội, quảng cáo đến truyền hình, OTT và sự kiện.</p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
           <a class="link" href="/bang-gia/#doanh-nghiep">Xem bảng giá</a>
@@ -121,8 +121,8 @@ const support = [
 
   <Cta
     tone="dark"
-    title="Trao đổi về nhu cầu của <em>đơn vị bạn</em>"
-    text="Chi phí tuỳ vào lượng nội dung bạn sản xuất. Nhắn cho đội ngũ tại Việt Nam để được tư vấn."
+    title="Cho chúng tôi biết <em>nhu cầu</em> của bạn"
+    text="Chi phí tuỳ theo lượng nội dung bạn sản xuất. Gửi email cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp."
   />
 </Base>
 

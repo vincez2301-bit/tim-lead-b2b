@@ -6,7 +6,9 @@ Dùng cho mọi chữ trên website Epidemic Sound Việt Nam và bài dịch bl
 - Dịch ý, không dịch chữ. Đọc to một lần; câu nào nghe như dịch máy thì viết lại.
 - Câu ngắn, chủ ngữ rõ, xưng "bạn". Không dùng "ta", "chúng ta" trong bài dịch.
 - Thuật ngữ tiếng Anh chỉ chú thích một lần, ở lần xuất hiện đầu.
-- Không dùng dấu gạch ngang dài (—). Dùng dấu phẩy, dấu hai chấm hoặc tách câu.
+- Không dùng dấu gạch ngang dài (— hoặc –), kể cả trong khoảng số: viết "50-100", "1-2 ngày". Không dùng dấu chấm phẩy trong câu văn, tách thành hai câu.
+- Viết như người Việt nói với khách: "tuỳ theo", "Vui lòng ghi rõ…", "Dùng hết thì mua thêm". Tránh câu cụt kiểu ghi chú ("Giá lấy từ…", "Không trả thêm tiền tác quyền.").
+- Không hứa ghép thử nhạc vào video của khách, không mời khách gửi video hay nhận lại bản có nhạc (không kiểm soát được nơi khách đăng).
 - Không dịch khẩu hiệu tiếng Anh. Đoạn kêu gọi cuối bài viết mới, ngắn, trỏ về Bảng giá hoặc Liên hệ.
 - Không tính từ phóng đại, không nêu tên đối thủ hay thư viện nhạc khác.
 

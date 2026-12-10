@@ -11,8 +11,8 @@ export const CHANNEL_URL = "https://www.youtube.com/@EpidemicSound";
 /** Tính năng AI mới (playlist "AI Tools & Workflows", "Product News and Updates"). */
 export const AI_VIDEOS: Video[] = [
   { id: "P7xxYH0tfC0", title: "Studio: làm nhạc nền khớp với video", duration: "0:42" },
-  { id: "TgXax1E057o", title: "Adapt: đổi tâm trạng, thể loại của bài nhạc bằng AI", duration: "0:42" },
-  { id: "acJzqU0u5xw", title: "Trợ lý AI: hỏi để tìm nhạc nhanh hơn", duration: "1:15" },
+  { id: "TgXax1E057o", title: "Adapt: đổi cảm xúc, thể loại bài nhạc bằng AI", duration: "0:42" },
+  { id: "acJzqU0u5xw", title: "Trợ lý AI giúp tìm nhạc nhanh hơn", duration: "1:15" },
   { id: "mQZPr9kbReU", title: "Voices: lồng tiếng cho video bằng AI", duration: "1:59" },
   { id: "AF13HzDotOU", title: "Chỉnh âm thanh nhanh hơn với công cụ AI", duration: "6:13" },
   { id: "Ue2ec2rMmxM", title: "Tạo hiệu ứng âm thanh cho video bằng AI", duration: "7:35" },

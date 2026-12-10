@@ -38,7 +38,7 @@ Không. Nhạc cấp phép theo Creative Commons không phải nhạc không b�
 
 Nói ngắn gọn, Creative Commons là tổ chức giúp công chúng tiếp cận tác phẩm sáng tạo miễn phí. Khi phát hành nhạc theo giấy phép Creative Commons, nghệ sĩ chủ động nới bớt một số quyền của mình. Họ muốn nhạc được nghe hoặc chỉnh sửa mà không cần nhận tiền, và Creative Commons đưa ra khung pháp lý cho việc đó.
 
-Một ví dụ nổi bật là album *Ghosts I–IV* (2008) của Nine Inch Nails. Ban nhạc từng đoạt giải Grammy này phát hành *Ghosts* theo giấy phép Creative Commons BY-NC-SA, cho phép người dùng chia sẻ và phối lại các bài nhạc cho mục đích phi thương mại.
+Một ví dụ nổi bật là album *Ghosts I-IV* (2008) của Nine Inch Nails. Ban nhạc từng đoạt giải Grammy này phát hành *Ghosts* theo giấy phép Creative Commons BY-NC-SA, cho phép người dùng chia sẻ và phối lại các bài nhạc cho mục đích phi thương mại.
 
 Bài nổi tiếng nhất trong album, *34 Ghosts IV*, giờ được nhiều người biết đến vì được lấy mẫu (sample) trong *Old Town Road* của Lil Nas X. Chi tiết không được công bố, nhưng nhiều khả năng Lil Nas X chia tiền tác quyền với Nine Inch Nails, vì *Old Town Road* được phát hành thương mại.
 

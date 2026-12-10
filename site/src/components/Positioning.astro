@@ -8,18 +8,18 @@ const { tone = "white" } = Astro.props;
 type Mark = "yes" | "part" | "no";
 const cols = ["Nhạc miễn phí trên mạng", "Mua lẻ từng bài", "Thuê sáng tác", "Epidemic Sound"];
 const rows: { label: string; marks: Mark[] }[] = [
-  { label: "Kênh được cấp phép, không bị claim", marks: ["no", "part", "yes", "yes"] },
+  { label: "Kênh không bị claim", marks: ["no", "part", "yes", "yes"] },
   { label: "Dùng cho quảng cáo, truyền hình", marks: ["part", "part", "yes", "yes"] },
   { label: "Chi phí không tăng theo số video", marks: ["yes", "no", "no", "yes"] },
-  { label: "Có nhạc trong vài phút", marks: ["yes", "yes", "no", "yes"] },
-  { label: "Kho nhạc lớn, có stems, chỉnh được độ dài", marks: ["no", "part", "part", "yes"] },
+  { label: "Có nhạc dùng ngay", marks: ["yes", "yes", "no", "yes"] },
+  { label: "Kho nhạc lớn, tách stems, chỉnh độ dài", marks: ["no", "part", "part", "yes"] },
 ];
 const TEXT: Record<Mark, string> = { yes: "Có", part: "Tuỳ trường hợp", no: "Không" };
 ---
 
 <section class:list={["section", `tone-${tone}`]} aria-labelledby="so-sanh">
   <div class="wrap">
-    <h2 id="so-sanh" class="pos-title">So với cách <em>bạn đang làm</em></h2>
+    <h2 id="so-sanh" class="pos-title">So với <em>các cách khác</em></h2>
     <div class="compare-scroll">
       <table class="pos">
         <thead>
@@ -50,7 +50,7 @@ const TEXT: Record<Mark, string> = { yes: "Có", part: "Tuỳ trường hợp", 
       <span><span class="mark yes" aria-hidden="true"></span> Có</span>
       <span><span class="mark part" aria-hidden="true"></span> Tuỳ trường hợp</span>
       <span><span class="mark no" aria-hidden="true"></span> Không</span>
-      <span>Quảng cáo và truyền hình theo phạm vi giấy phép.</span>
+      <span>Dùng cho quảng cáo, truyền hình tuỳ theo gói.</span>
     </p>
   </div>
 </section>

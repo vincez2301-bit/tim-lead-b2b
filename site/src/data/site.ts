@@ -7,7 +7,7 @@ export const SITE = {
   name: "Epidemic Sound Việt Nam",
   shortName: "Epidemic Sound",
   description:
-    "Nhạc và hiệu ứng âm thanh bản quyền cho doanh nghiệp, đài truyền hình, agency và nhà sáng tạo tại Việt Nam. Một giấy phép, đã gồm đủ quyền.",
+    "Nhạc và hiệu ứng âm thanh bản quyền cho doanh nghiệp, đài truyền hình, agency và nhà sáng tạo tại Việt Nam. Một giấy phép dùng cho tất cả các kênh, không phát sinh phí tác quyền.",
   contactEmail: String(env.PUBLIC_CONTACT_EMAIL || "viet@epidemicsound.com.sg"),
   zaloUrl: zaloDigits ? `https://zalo.me/${zaloDigits}` : "",
   creatorUrl: String(env.PUBLIC_CREATOR_URL || "https://www.epidemicsound.com/pricing/"),
@@ -28,8 +28,8 @@ export const NAV = [
 
 /** Số liệu công khai trên epidemicsound.com (kiểm tra lại trước mỗi lần cập nhật nội dung). */
 export const STATS = [
-  { value: "55.000+", label: "bản nhạc, Epidemic Sound sở hữu độc quyền" },
-  { value: "250.000+", label: "hiệu ứng âm thanh và biến thể" },
+  { value: "55.000+", label: "bản nhạc, Epidemic Sound sở hữu 100% bản quyền" },
+  { value: "250.000+", label: "hiệu ứng âm thanh" },
   { value: "390+", label: "thể loại nhạc" },
   { value: "2,5 tỷ", label: "lượt nghe mỗi ngày trên YouTube" },
 ];

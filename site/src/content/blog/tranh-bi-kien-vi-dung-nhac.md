@@ -14,7 +14,7 @@ Johnson & Johnson. Hilton Hotels. Marriott. Đều là những thương hiệu d
 
 Họ cũng nằm trong số rất nhiều cái tên từng bị kiện vì bị cho là dùng nhạc chưa được cấp phép. Có vụ trông như sơ suất: quên liên hệ một chủ sở hữu quyền nào đó, hoặc quên xin quyền cho một thị trường nào đó. Dù vậy, hậu quả vẫn rất rõ ràng.
 
-Thiệt hại tài chính có thể rất nặng. Theo luật bản quyền Mỹ, mức bồi thường có thể từ 750 đến 150.000 USD cho mỗi tác phẩm bị vi phạm. Đó mới chỉ là ở Mỹ; có vụ dàn xếp ở mức thấp hơn, có vụ cao hơn.
+Thiệt hại tài chính có thể rất nặng. Theo luật bản quyền Mỹ, mức bồi thường có thể từ 750 đến 150.000 USD cho mỗi tác phẩm bị vi phạm. Đó mới chỉ là ở Mỹ. Có vụ dàn xếp ở mức thấp hơn, có vụ cao hơn.
 
 Những vụ này có thể kéo dài nhiều tháng, thậm chí *nhiều năm*, và có thể gây thiệt hại khó bù đắp về uy tín lẫn tài chính. Âm nhạc quan trọng với nội dung như vậy, nên đây là chuyện doanh nghiệp có thể và nên tránh.
 

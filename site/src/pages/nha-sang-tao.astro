@@ -13,11 +13,11 @@ const platforms = ["YouTube", "TikTok", "Facebook", "Instagram"];
 const faqs = [
   {
     q: "Huỷ gói thì video đã đăng có bị claim không?",
-    a: "Không. Video đăng trong thời gian còn gói được cấp phép vĩnh viễn.",
+    a: "Không. Video đăng khi gói còn hiệu lực được dùng nhạc vĩnh viễn.",
   },
   { q: "Video kiếm tiền có phải trả thêm không?", a: "Không. Bạn chỉ trả phí gói." },
   { q: "Dùng nhạc cho quảng cáo được không?", a: "Được, từ gói Pro trở lên." },
-  { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Toàn bộ nhạc do nghệ sĩ sáng tác." },
+  { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Tất cả đều do nghệ sĩ sáng tác." },
 ];
 ---
 
@@ -51,7 +51,7 @@ const faqs = [
 
   <section class="section tight steps-band tone-white" aria-labelledby="ba-buoc">
     <div class="wrap">
-      <h2 id="ba-buoc" class="visually-hidden">Ba bước bắt đầu</h2>
+      <h2 id="ba-buoc" class="visually-hidden">Bắt đầu với 3 bước</h2>
       <ol class="flow">
         <li class="step c-yellow">
           <span class="num" aria-hidden="true">1</span>
@@ -75,7 +75,7 @@ const faqs = [
   <VideoGrid
     id="ai-moi"
     title="Tính năng <em>AI</em> mới"
-    text="Studio làm nhạc nền khớp với video của bạn. Adapt đổi tâm trạng hoặc thể loại của bài nhạc."
+    text="Studio tự làm nhạc nền khớp với từng cảnh trong video. Adapt đổi cảm xúc hoặc thể loại của một bài nhạc."
     videos={AI_VIDEOS.slice(0, 3)}
     more={[{ href: "/video/", label: "Xem tất cả video" }]}
     tone="dark"
@@ -102,8 +102,8 @@ const faqs = [
 
   <Cta
     tone="pink"
-    title="Bắt đầu với <em>bản dùng thử</em>"
-    text="Cần nhiều tài khoản cho công ty hoặc MCN? Liên hệ chúng tôi."
+    title="Dùng thử <em>miễn phí</em> 30 ngày"
+    text="Công ty hoặc MCN cần nhiều tài khoản? Liên hệ để được tư vấn."
     primary={{ href: SITE.creatorUrl, label: "Dùng thử miễn phí", external: true }}
     secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
   />

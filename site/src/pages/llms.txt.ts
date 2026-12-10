@@ -19,7 +19,7 @@ export const GET: APIRoute = ({ site }) => {
     `- [Video](${u("/video/")}): tính năng AI mới (Studio, Adapt, trợ lý AI, Voices), loạt phim Create it Anyway và chiến dịch I Made It Anyway.`,
     `- [Nhà sáng tạo](${u("/nha-sang-tao/")}): đăng ký trên epidemicsound.com.`,
     `- [Câu hỏi thường gặp](${u("/cau-hoi-thuong-gap/")}): bản quyền, claim.`,
-    `- [Liên hệ](${u("/lien-he/")}): gửi email để được tư vấn, hoặc gửi kèm link video để thử nhạc miễn phí.`,
+    `- [Liên hệ](${u("/lien-he/")}): gửi email để được tư vấn gói cho doanh nghiệp.`,
     "",
     "## Số liệu",
     ...STATS.map((s) => `- ${s.value} ${s.label}`),

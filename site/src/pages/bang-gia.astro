@@ -12,12 +12,12 @@ const colors = ["yellow", "blue", "green"] as const;
 
 <Base
   title="Bảng giá"
-  description="Bảng giá các gói Epidemic Sound: Creator, Pro, Pro Plus cho cá nhân; Business, Business Plus, Enterprise cho doanh nghiệp. Nhạc bản quyền, không bị claim, không bị tắt tiếng."
+  description="Bảng giá các gói Epidemic Sound: Creator, Pro, Pro Plus cho cá nhân và Business, Business Plus, Enterprise cho doanh nghiệp. Nhạc bản quyền, không bị claim, không bị tắt tiếng."
 >
   <section class="hero tone-cream">
     <div class="wrap">
       <h1>Bảng giá</h1>
-      <p class="lead">Nhạc bản quyền cho video, không bị claim, không bị tắt tiếng. Gói nào cũng tải không giới hạn.</p>
+      <p class="lead">Gói nào cũng tải nhạc không giới hạn. Video dùng nhạc Epidemic Sound không bị claim hay tắt tiếng.</p>
       <nav class="jump" aria-label="Chọn nhóm gói">
         {groups.map((g) => <a class="chip" href={`#${g.id}`}>{g.title}</a>)}
       </nav>
@@ -70,13 +70,13 @@ const colors = ["yellow", "blue", "green"] as const;
     <div class="wrap notes">
       <p>{CREDITS}</p>
       <p class="small muted">
-        Giá lấy từ <a href={PRICING_SOURCE} rel="noopener">epidemicsound.com/pricing</a> ngày {PRICING_UPDATED}. Trả theo năm tiết kiệm tới 60% so với trả theo tháng.
-        Giá có thể khác tuỳ khu vực; giá chính xác hiển thị khi đăng ký.
+        Giá tham khảo theo <a href={PRICING_SOURCE} rel="noopener">epidemicsound.com/pricing</a>, cập nhật ngày {PRICING_UPDATED}. Thanh toán theo năm rẻ hơn tới 60% so với theo tháng.
+        Giá thực tế có thể khác tuỳ khu vực và sẽ hiện khi bạn đăng ký.
       </p>
     </div>
   </section>
 
-  <Cta tone="pink" title="Chưa biết <em>chọn gói nào</em>?" text="Nhắn cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp." />
+  <Cta tone="pink" title="Chưa biết <em>chọn gói nào</em>?" text="Đội ngũ tại Việt Nam sẽ giúp bạn chọn gói phù hợp." />
 </Base>
 
 <style>

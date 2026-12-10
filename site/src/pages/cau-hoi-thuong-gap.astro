@@ -13,12 +13,12 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
     items: [
       {
         q: "Ngoài phí gói, có phải trả thêm tiền tác quyền khi dùng nhạc không?",
-        a: `<p>Không. Epidemic Sound sở hữu 100% quyền đối với toàn bộ nhạc trong kho và không thông qua tổ chức quản lý tập thể quyền tác giả nào kể từ năm 2009. Giấy phép được cấp trực tiếp, đã gồm các quyền cần thiết, nên bạn chỉ trả phí gói. Đăng hay kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
+        a: `<p>Không. Epidemic Sound sở hữu 100% bản quyền kho nhạc và từ năm 2009 không làm việc qua tổ chức quản lý tập thể quyền tác giả nào. Giấy phép được cấp trực tiếp, đã gồm các quyền cần thiết, nên bạn chỉ trả phí gói. Đăng hay kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
 <p>Với đài truyền hình và doanh nghiệp lớn, phạm vi sử dụng được ghi rõ trong hợp đồng.</p>`,
       },
       {
         q: "Nhạc có phải do AI tạo ra không?",
-        a: `<p>Không. Nhạc do nghệ sĩ sáng tác và thu âm. Epidemic Sound làm việc trực tiếp với nghệ sĩ ở nhiều nước, trong đó có những người từng đoạt giải Grammy. Các công cụ AI chỉ giúp tìm nhạc và chỉnh nhạc có sẵn trong kho (cắt độ dài, tách lớp nhạc).</p>`,
+        a: `<p>Không. Nhạc do nghệ sĩ sáng tác và thu âm. Epidemic Sound làm việc trực tiếp với nghệ sĩ ở nhiều nước, trong đó có những người từng đoạt giải Grammy. Công cụ AI chỉ dùng để tìm và chỉnh nhạc có sẵn trong kho, như cắt độ dài hay tách lớp nhạc.</p>`,
       },
       {
         q: "Dùng nhạc cho quảng cáo được không?",
@@ -32,11 +32,11 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
     items: [
       {
         q: "Làm sao để video không bị claim trên YouTube, Facebook, TikTok?",
-        a: `<p>Sau khi đăng ký, bạn kết nối (safelist) kênh với tài khoản Epidemic Sound. Nội dung dùng nhạc trên kênh đã kết nối được cấp phép. Nếu vẫn nhận claim, bạn có thể gỡ claim trong tài khoản hoặc liên hệ đội hỗ trợ.</p>`,
+        a: `<p>Sau khi đăng ký, bạn kết nối kênh với tài khoản Epidemic Sound (bước này gọi là safelist). Video dùng nhạc Epidemic Sound trên kênh đã kết nối được cấp phép đầy đủ. Nếu vẫn bị claim, bạn có thể gỡ claim trong tài khoản hoặc liên hệ đội hỗ trợ.</p>`,
       },
       {
         q: "Hết hạn hoặc huỷ gói thì nội dung đã đăng có bị ảnh hưởng không?",
-        a: `<p>Không. Nội dung đăng trong thời gian còn thuê bao được cấp phép vĩnh viễn. Sau khi hết hạn, bạn không dùng nhạc cho nội dung mới được nữa cho tới khi đăng ký lại.</p>`,
+        a: `<p>Không. Video đăng khi gói còn hiệu lực được dùng nhạc vĩnh viễn. Hết hạn thì bạn không dùng nhạc cho video mới được nữa, trừ khi đăng ký lại.</p>`,
       },
     ],
   },
@@ -46,10 +46,10 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
     items: [
       {
         q: "Chi phí cho doanh nghiệp tính thế nào?",
-        a: `<p>Gói Business có giá niêm yết; Business Plus và Enterprise tuỳ vào lượng nội dung bạn sản xuất và phát hành. Xem <a href="/bang-gia/#doanh-nghiep">bảng giá</a> hoặc <a href="/lien-he/">nhắn cho chúng tôi</a> để được tư vấn.</p>`,
+        a: `<p>Gói Business có giá công khai. Gói Business Plus và Enterprise được báo giá theo lượng nội dung bạn sản xuất và phát hành. Xem <a href="/bang-gia/#doanh-nghiep">bảng giá</a> hoặc <a href="/lien-he/">nhắn cho chúng tôi</a> để được tư vấn.</p>`,
       },
       {
-        q: "Doanh nghiệp, cơ quan nhà nước, trường học dùng thế nào?",
+        q: "Doanh nghiệp, cơ quan, trường học muốn dùng thì làm thế nào?",
         a: `<p><a href="/lien-he/">Gửi email</a> cho đội ngũ Epidemic Sound tại Việt Nam để được tư vấn gói phù hợp.</p>`,
       },
       {
@@ -64,7 +64,7 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
     items: [
       {
         q: "Đọc điều khoản sử dụng đầy đủ ở đâu?",
-        a: `<p>Điều khoản chính thức ở <a href="${SITE.legalUrl}" rel="noopener">epidemicsound.com/policy/v2/legal</a>. Trang này chỉ tóm tắt bằng tiếng Việt cho dễ hiểu; khi có khác biệt, điều khoản chính thức và hợp đồng đã ký là căn cứ.</p>`,
+        a: `<p>Điều khoản chính thức có tại <a href="${SITE.legalUrl}" rel="noopener">epidemicsound.com/policy/v2/legal</a>. Trang này chỉ tóm tắt bằng tiếng Việt cho dễ hiểu. Nếu có khác biệt, điều khoản chính thức và hợp đồng đã ký là căn cứ.</p>`,
       },
     ],
   },
@@ -129,8 +129,7 @@ const jsonLd = {
 
   <div class="wrap">
     <p class="small muted note">
-      Thông tin tóm tắt từ trang công khai của Epidemic Sound, cập nhật tháng 12/2026. Điều khoản chính thức và hợp đồng đã ký
-      là căn cứ cuối cùng.
+      Thông tin tóm tắt từ website Epidemic Sound, cập nhật tháng 12/2026.
     </p>
   </div>
 

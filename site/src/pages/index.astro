@@ -12,7 +12,7 @@ import Marquee from "../components/Marquee.astro";
 import Mosaic from "../components/Mosaic.astro";
 import { SITE, STATS } from "../data/site";
 
-const trialMail = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Thử nhạc trên video")}`;
+const consultMail = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Tư vấn gói Epidemic Sound")}`;
 import posterSrc from "../assets/img/hero-video-poster.jpg";
 import businessImg from "../assets/img/clapperboard-orange.jpg";
 import creatorImg from "../assets/img/camera-girl-pink.jpg";
@@ -48,7 +48,7 @@ const ld = {
       <div class="hero-copy">
         <h1>Nhạc bản quyền cho <em>video</em> của bạn</h1>
         <p class="lead">
-          Giấy phép trực tiếp từ Epidemic Sound. Không trả thêm tiền tác quyền.
+          Nhạc được cấp phép trực tiếp từ Epidemic Sound, không phát sinh phí tác quyền.
         </p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
@@ -83,7 +83,7 @@ const ld = {
           ))
         }
       </dl>
-      <p class="small muted source">Số liệu công bố trên epidemicsound.com.</p>
+      <p class="small muted source">Nguồn: epidemicsound.com</p>
     </div>
   </section>
 
@@ -130,7 +130,7 @@ const ld = {
   <VideoGrid
     id="ai-moi"
     title="Tính năng <em>AI</em> mới"
-    text="Studio làm nhạc nền khớp với video của bạn. Adapt đổi tâm trạng hoặc thể loại của bài nhạc."
+    text="Studio tự làm nhạc nền khớp với từng cảnh trong video. Adapt đổi cảm xúc hoặc thể loại của một bài nhạc."
     videos={AI_VIDEOS.slice(0, 3)}
     more={[{ href: "/video/", label: "Xem tất cả video" }]}
     tone="dark"
@@ -138,10 +138,10 @@ const ld = {
 
   <Cta
     tone="pink"
-    title="Thử nhạc trên <em>chính</em> video của bạn"
-    text="Gửi link video qua email, chúng tôi gửi lại bản có nhạc Epidemic Sound. Miễn phí."
-    primary={{ href: trialMail, label: "Gửi email kèm link video" }}
-    secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
+    title="Cần nhạc cho <em>nhiều</em> video?"
+    text="Gửi email cho đội ngũ Epidemic Sound tại Việt Nam. Chi phí tuỳ vào lượng nội dung bạn sản xuất."
+    primary={{ href: consultMail, label: "Gửi email tư vấn" }}
+    secondary={{ href: "/bang-gia/", label: "Xem bảng giá" }}
   >
     <Mosaic slot="media" />
   </Cta>
