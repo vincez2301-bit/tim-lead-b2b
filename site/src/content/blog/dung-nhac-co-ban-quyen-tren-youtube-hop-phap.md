@@ -30,11 +30,11 @@ Dùng nhạc có bản quyền trên YouTube mà không có giấy phép là vi 
 
 Được, nếu bạn thuộc một trong các trường hợp sau:
 
-- **Bạn sở hữu bài nhạc:** bạn tự sáng tác, thu âm và phát hành, hoặc đã mua đủ mọi quyền cần thiết.
+- **Bạn sở hữu bài nhạc:** bạn tự sáng tác, thu âm và phát hành, hoặc đã mua đủ quyền cần thiết.
 - **Bạn có giấy phép cho bài nhạc:** bạn đã liên hệ chủ sở hữu quyền và được cấp phép dùng trên YouTube.
 - **Bạn dùng thư viện nhạc không bản quyền:** ví dụ thư viện nhạc miễn phí của YouTube. Bạn dùng được những bài đủ điều kiện.
 - **Bạn mua giấy phép qua chương trình cấp phép của YouTube:** bạn chia doanh thu với chủ sở hữu quyền hoặc mua giấy phép từng bài. Kho nhạc còn ít và hiện chỉ dành cho nhà sáng tạo ở Mỹ.
-- **Bạn dùng một dịch vụ nhạc có giấy phép như Epidemic Sound:** giấy phép gồm mọi quyền. Bạn dùng được hơn 55.000 bài nhạc cho video YouTube, các [mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/) khác và [podcast](https://www.epidemicsound.com/podcasts/).
+- **Bạn dùng một dịch vụ nhạc có giấy phép như Epidemic Sound:** giấy phép gồm đủ quyền. Bạn dùng được hơn 55.000 bài nhạc cho video YouTube, các [mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/) khác và [podcast](https://www.epidemicsound.com/podcasts/).
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/ES_Blog_55k_tracks_006_288KB-2.gif" alt="" width="1536" height="480" loading="lazy" decoding="async" />
 
@@ -44,11 +44,11 @@ Không. Chủ sở hữu quyền ký thoả thuận cấp phép riêng cho [YouT
 
 ## YouTube xử lý nhạc có bản quyền thế nào?
 
-YouTube dùng Content ID, hệ thống tự nhận diện âm thanh. Content ID quét mọi video được tải lên và so với một kho dữ liệu âm thanh rất lớn. Khi tìm thấy đoạn trùng, hệ thống báo cho chủ sở hữu quyền và áp dụng cách xử lý họ đã chọn.
+YouTube dùng Content ID, hệ thống tự nhận diện âm thanh. Content ID quét tất cả video được tải lên và so với một kho dữ liệu âm thanh rất lớn. Khi tìm thấy đoạn trùng, hệ thống báo cho chủ sở hữu quyền và áp dụng cách xử lý họ đã chọn.
 
 Khi có khiếu nại bản quyền (claim) qua Content ID, chủ sở hữu quyền có thể:
 
-- **Chặn video:** video bị tắt tiếng hoặc không xem được ở một số nước, có khi ở mọi nước.
+- **Chặn video:** video bị tắt tiếng hoặc không xem được ở một số nước, có khi ở tất cả các nước.
 - **Theo dõi video:** xem số liệu lượt xem của video.
 - **Kiếm tiền từ video:** [chạy quảng cáo](https://www.epidemicsound.com/blog/how-to-use-youtube-advertising/) trên video của bạn và nhận doanh thu.
 
@@ -84,6 +84,6 @@ Cách khác là dùng một dịch vụ nhạc có giấy phép, để đăng v�
 
 ## Dùng nhạc Epidemic Sound trên YouTube
 
-Epidemic Sound có hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh, đủ cho hầu hết các thể loại video. Epidemic Sound sở hữu mọi quyền cần thiết. Sau khi bạn kết nối kênh với tài khoản Epidemic Sound, video dùng nhạc trong kho đã được cấp phép. Nếu vẫn bị claim, bạn gỡ ngay trong tài khoản.
+Epidemic Sound có hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh, đủ cho hầu hết các thể loại video. Epidemic Sound sở hữu toàn bộ quyền cần thiết. Sau khi bạn kết nối kênh với tài khoản Epidemic Sound, video dùng nhạc trong kho đã được cấp phép. Nếu vẫn bị claim, bạn gỡ ngay trong tài khoản.
 
 Gói đăng ký có công cụ tìm nhạc nâng cao và công cụ làm nhạc nền cho video. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để bắt đầu dùng nhạc cho YouTube, [TikTok](https://www.epidemicsound.com/tiktok/), [Instagram](https://www.epidemicsound.com/instagram/) và các nền tảng khác.

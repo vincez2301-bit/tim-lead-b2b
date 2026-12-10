@@ -121,7 +121,7 @@ YouTube có thể mất tới một tháng để xem xét và duyệt đơn tham
 
 ## Làm gì nếu đơn bị từ chối?
 
-Nếu Chương trình Đối tác YouTube từ chối đơn, bạn sẽ nhận thông báo kèm lý do. Bạn có 21 ngày để kháng nghị. Nếu không kháng nghị, bạn có thể gửi đơn mới sau 30 ngày, miễn là vẫn đáp ứng mọi điều kiện. Nếu bị từ chối nhiều hơn một lần, bạn phải chờ 90 ngày mới được đăng ký lại.
+Nếu Chương trình Đối tác YouTube từ chối đơn, bạn sẽ nhận thông báo kèm lý do. Bạn có 21 ngày để kháng nghị. Nếu không kháng nghị, bạn có thể gửi đơn mới sau 30 ngày, miễn là vẫn đáp ứng đủ điều kiện. Nếu bị từ chối nhiều hơn một lần, bạn phải chờ 90 ngày mới được đăng ký lại.
 
 ## Bật kiếm tiền sau khi được duyệt thế nào?
 
@@ -177,7 +177,7 @@ Phí hội viên từ 0,99 USD đến 499,99 USD mỗi tháng. Như các tính n
 
 ### YouTube Premium
 
-Bạn nhận tiền khi người xem có gói YouTube Premium xem nội dung của bạn. Điều này áp dụng cho mọi nội dung trên kênh, miễn là tuân thủ Nguyên tắc cộng đồng. Nhà sáng tạo cùng chia một quỹ doanh thu Premium riêng, tính trên doanh thu ròng từ gói đăng ký.
+Bạn nhận tiền khi người xem có gói YouTube Premium xem nội dung của bạn. Điều này áp dụng cho toàn bộ nội dung trên kênh, miễn là tuân thủ Nguyên tắc cộng đồng. Nhà sáng tạo cùng chia một quỹ doanh thu Premium riêng, tính trên doanh thu ròng từ gói đăng ký.
 
 ### YouTube Shopping
 

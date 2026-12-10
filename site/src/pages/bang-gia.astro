@@ -26,11 +26,13 @@ const colors = ["yellow", "blue", "green"] as const;
 
   {
     groups.map((g, gi) => (
-      <section class:list={["section", gi === 1 ? "tone-tan" : "tone-white"]} id={g.id}>
+      <section class:list={["section tight", gi === 1 ? "tone-tan" : "tone-white"]} id={g.id}>
         <div class="wrap">
-          <h2>{g.title}</h2>
-          <p class="lead">{g.lead}</p>
-          <ul class="plans">
+          <div class="group-head">
+            <h2>{g.title}</h2>
+            <p class="muted">{g.lead}</p>
+          </div>
+          <ul class="plans strip">
             {g.plans.map((p, i) => (
               <li class="plan">
                 <div class:list={["plan-head", `c-${colors[i]}`]}>
@@ -55,7 +57,6 @@ const colors = ["yellow", "blue", "green"] as const;
                       Nhận tư vấn
                     </a>
                   )}
-                  {p.cta === "consult" && <p class="small muted vn">Đội ngũ tại Việt Nam tư vấn trực tiếp.</p>}
                 </div>
               </li>
             ))}
@@ -69,8 +70,8 @@ const colors = ["yellow", "blue", "green"] as const;
     <div class="wrap notes">
       <p>{CREDITS}</p>
       <p class="small muted">
-        Giá theo <a href={PRICING_SOURCE} rel="noopener">epidemicsound.com/pricing</a>, cập nhật {PRICING_UPDATED}. Gói năm rẻ hơn gói tháng, tiết kiệm tới 60%.
-        Giá có thể khác theo khu vực; giá chính xác hiện khi đăng ký.
+        Giá lấy từ <a href={PRICING_SOURCE} rel="noopener">epidemicsound.com/pricing</a> ngày {PRICING_UPDATED}. Trả theo năm tiết kiệm tới 60% so với trả theo tháng.
+        Giá có thể khác tuỳ khu vực; giá chính xác hiển thị khi đăng ký.
       </p>
     </div>
   </section>
@@ -103,9 +104,20 @@ const colors = ["yellow", "blue", "green"] as const;
     background: var(--fg);
     color: var(--on-fg);
   }
+  .group-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 20px;
+  }
+  .group-head h2,
+  .group-head p {
+    margin: 0;
+  }
   .plans {
+    --strip-w: 86%;
     list-style: none;
-    margin: 32px 0 0;
+    margin: 20px 0 0;
     padding: 0;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -120,13 +132,13 @@ const colors = ["yellow", "blue", "green"] as const;
     overflow: hidden;
   }
   .plan-head {
-    padding: 24px;
+    padding: 18px 20px;
   }
   .plan-head h3 {
-    margin: 0 0 12px;
+    margin: 0 0 6px;
   }
   .price {
-    font-size: clamp(1.8rem, 1.2vw + 1.2rem, 2.4rem);
+    font-size: clamp(1.6rem, 1vw + 1.1rem, 2.1rem);
     font-weight: 700;
     line-height: 1.1;
     margin: 0;
@@ -137,11 +149,12 @@ const colors = ["yellow", "blue", "green"] as const;
     font-size: 0.92rem;
   }
   .plan-body {
-    padding: 24px;
+    padding: 18px 20px 20px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
     flex: 1;
+    font-size: 0.95rem;
   }
   .plan-body p {
     margin: 0;
@@ -150,7 +163,10 @@ const colors = ["yellow", "blue", "green"] as const;
     font-weight: 600;
   }
   .plan-body .checks {
-    margin: 0 0 8px;
+    margin: 0 0 6px;
+  }
+  .plan-body .checks :global(li) {
+    margin-bottom: 4px;
   }
   .plan-body .btn {
     margin-top: auto;
@@ -162,9 +178,19 @@ const colors = ["yellow", "blue", "green"] as const;
   .notes p + p {
     margin-top: 12px;
   }
-  @media (max-width: 900px) {
+  @media (max-width: 900px) and (min-width: 761px) {
     .plans {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 760px) {
+    .plan-head {
+      padding: 14px 16px;
+    }
+    .plan-body {
+      padding: 14px 16px 16px;
+      gap: 8px;
+      font-size: 0.92rem;
     }
   }
 </style>

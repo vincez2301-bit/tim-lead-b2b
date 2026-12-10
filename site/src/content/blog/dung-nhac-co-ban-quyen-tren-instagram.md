@@ -10,7 +10,7 @@ cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/co
 
 > **Tóm tắt:** Bạn được dùng nhạc có bản quyền trên Instagram nếu có đủ quyền cần thiết. Nhiều người nghĩ nhạc có sẵn trên Instagram thì dùng ở đâu, lúc nào cũng được. Hiểu như vậy dễ khiến video bị tắt tiếng, thậm chí bị gỡ.
 
-Nếu từng muốn dùng nhạc có bản quyền trên Instagram, chắc bạn đã gặp nhiều thông tin trái ngược: chỗ nói cứ ghi nguồn là được, chỗ lại nói không. Instagram còn liên tục thêm và đổi quy định, tính năng qua từng năm, nên mọi thứ càng rối.
+Nếu từng muốn dùng nhạc có bản quyền trên Instagram, chắc bạn đã gặp nhiều thông tin trái ngược: chỗ nói cứ ghi nguồn là được, chỗ lại nói không. Instagram còn liên tục thêm và đổi quy định, tính năng qua từng năm, nên càng dễ rối.
 
 Bài này tổng hợp các quy định và yêu cầu khi dùng nhạc có bản quyền trên Instagram, chia theo từng tính năng, để bạn tìm nhanh thông tin cần thiết khi làm video có nhạc.
 
@@ -65,7 +65,7 @@ Bạn dùng được nhạc trên [Reels](https://www.epidemicsound.com/blog/wha
 
 ## Có phát nhạc trên Instagram Live được không?
 
-Được, nhưng có điều kiện. Phần biểu diễn trực tiếp của nghệ sĩ *được* phép phát, nên đây là lựa chọn an toàn nhất. Phát các bài nhạc thu âm trọn bài có thể khiến buổi phát bị hạn chế, thậm chí bị dừng. Bạn càng phát nhiều bài trọn vẹn, khả năng bị hạn chế càng cao. Cũng như mọi khi, buổi phát trực tiếp có nhạc có bản quyền nên có phần hình rõ ràng.
+Được, nhưng có điều kiện. Phần biểu diễn trực tiếp của nghệ sĩ *được* phép phát, nên đây là lựa chọn an toàn nhất. Phát các bài nhạc thu âm trọn bài có thể khiến buổi phát bị hạn chế, thậm chí bị dừng. Bạn càng phát nhiều bài trọn vẹn, khả năng bị hạn chế càng cao. Như thường lệ, buổi phát trực tiếp có nhạc có bản quyền nên có phần hình rõ ràng.
 
 ## Phát nhạc trên Instagram Live có bị khoá tài khoản không?
 
@@ -89,13 +89,13 @@ Nhưng cũng có thể có sao. Instagram không nói cụ thể được dùng 
 
 Không có cách chắc chắn nào để nhìn một bài hát mà biết nó có bản quyền hay không. Bạn có thể tra tình trạng bản quyền của từng bài, nhưng nguyên tắc chung là cứ coi như bạn cần giấy phép để dùng trên Instagram. Có vài ngoại lệ:
 
-- **Bài hát là của chính bạn**, và bạn sở hữu mọi quyền cần thiết.
+- **Bài hát là của chính bạn**, và bạn sở hữu đủ quyền cần thiết.
 - **Bài hát được ghi rõ là thuộc phạm vi công cộng (public domain).** Nhạc này không có chủ sở hữu "chính thức" và bạn dùng thế nào cũng được. Có những danh sách bài hát thuộc phạm vi công cộng mà bạn có thể tham khảo để chọn nhạc cho Instagram.
 - **Bài nhạc đã hết thời hạn bảo hộ bản quyền.** Ở Mỹ, bài hát phát hành từ năm 1978 trở về sau được bảo hộ 70 năm sau khi tác giả cuối cùng qua đời. Nhạc phát hành trước đó được bảo hộ 95 năm kể từ khi phát hành. Hết thời hạn này, bài nhạc thuộc phạm vi công cộng.
 
 ## Làm gì khi Instagram chặn video của bạn?
 
-Nếu đã làm đúng mọi quy định mà Instagram *vẫn* chặn video, bạn đừng quá lo. Gậy bản quyền và việc gỡ video do nhầm lẫn xảy ra khá thường xuyên, chỉ vì Instagram dùng hệ thống tự động để quét nhạc trong nội dung. Không có người thật xem từng bài đăng, nên nhầm lẫn không hiếm.
+Nếu đã làm đúng quy định mà Instagram *vẫn* chặn video, bạn đừng quá lo. Gậy bản quyền và việc gỡ video do nhầm lẫn xảy ra khá thường xuyên, chỉ vì Instagram dùng hệ thống tự động để quét nhạc trong nội dung. Không có người thật xem từng bài đăng, nên nhầm lẫn không hiếm.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2022/10/music-ig-4.webp" alt="" width="1920" height="1280" loading="lazy" decoding="async" />
 
@@ -103,8 +103,8 @@ Nếu đã làm đúng mọi quy định mà Instagram *vẫn* chặn video, b�
 
 - **Vào mục thông báo**, rồi bấm vào tin báo video của bạn đã bị chặn, tắt tiếng hoặc gỡ.
 - **Bạn sẽ thấy thông tin về bên đã gắn cờ nội dung** và lý do. Nếu chủ sở hữu quyền báo cáo bạn vi phạm bản quyền, thông tin và lý do của họ sẽ hiện ở đây.
-- **Đọc nội dung xác nhận** rằng bạn thật sự có quyền chia sẻ mọi thứ trong video, rồi bấm đồng ý ("I agree").
-- **Bấm nút kháng nghị ("Appeal").** Thường bạn sẽ nhận kết quả trong vòng 24 giờ. Nếu bạn đã làm đúng quy định và có quyền dùng nhạc trong nội dung, Instagram thường sẽ gỡ mọi hạn chế.
+- **Đọc nội dung xác nhận** rằng bạn thật sự có quyền chia sẻ toàn bộ nội dung trong video, rồi bấm đồng ý ("I agree").
+- **Bấm nút kháng nghị ("Appeal").** Thường bạn sẽ nhận kết quả trong vòng 24 giờ. Nếu bạn đã làm đúng quy định và có quyền dùng nhạc trong nội dung, Instagram thường sẽ gỡ hạn chế.
 
 ## Cách khác để dùng nhạc có bản quyền hợp pháp trên Instagram
 
@@ -142,6 +142,6 @@ Nếu muốn dùng một bài cụ thể trong video, bạn luôn có thể xin 
 
 ## Trả phí để dùng kho nhạc an toàn
 
-Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/): bạn được cấp phép trực tiếp, không phải tự lo thủ tục cho từng bài. Kho nhạc có 55.000 bài, gần như đủ mọi thể loại, kèm công cụ tìm kiếm nâng cao.
+Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/): bạn được cấp phép trực tiếp, không phải tự lo thủ tục cho từng bài. Kho nhạc có 55.000 bài, gần như đủ thể loại, kèm công cụ tìm kiếm nâng cao.
 
 Nếu bạn làm Reels, Stories hay video Instagram thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói. Nếu dùng nhạc cho thương hiệu, bạn có thể [nhận tư vấn](/lien-he/).

@@ -12,8 +12,8 @@ const { tone = "dark" } = Astro.props;
 <section class:list={["themes", `tone-${tone}`]} aria-labelledby="chu-de">
   <div class="wrap">
     <h2 id="chu-de">Chọn nhạc theo <em>chủ đề</em></h2>
-    <p class="lead">Mỗi chủ đề là một danh sách nhạc do Epidemic Sound tuyển chọn.</p>
-    <ul class="tgrid">
+    <p class="lead">Danh sách nhạc do đội ngũ Epidemic Sound tuyển chọn theo chủ đề.</p>
+    <ul class="tgrid strip">
       {
         THEMES.map((t) => (
           <li>
@@ -35,21 +35,22 @@ const { tone = "dark" } = Astro.props;
 
 <style>
   .themes {
-    padding-block: 96px;
+    padding-block: 72px 80px;
+    --strip-w: 40%;
   }
   .themes h2 {
     margin: 0;
   }
   .themes .lead {
-    margin: 12px 0 40px;
+    margin: 8px 0 28px;
   }
   .tgrid {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 14px;
   }
   .tcard {
     display: block;
@@ -73,9 +74,9 @@ const { tone = "dark" } = Astro.props;
   }
   .tname {
     display: block;
-    padding: 12px 16px 16px;
+    padding: 10px 12px 12px;
     font-family: var(--font-display);
-    font-size: 1.3rem;
+    font-size: 1.05rem;
     font-weight: 500;
     line-height: 1.2;
   }
@@ -93,7 +94,7 @@ const { tone = "dark" } = Astro.props;
   .tmore {
     display: flex;
     justify-content: flex-end;
-    margin-top: 32px;
+    margin-top: 24px;
   }
   .pill {
     display: inline-flex;
@@ -114,17 +115,17 @@ const { tone = "dark" } = Astro.props;
     outline: 2px solid var(--c-yellow);
     outline-offset: 3px;
   }
+  @media (max-width: 1100px) and (min-width: 761px) {
+    .tgrid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
   @media (max-width: 760px) {
     .themes {
-      padding-block: 64px;
-    }
-    .tgrid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+      padding-block: 48px 56px;
     }
     .tname {
-      padding: 10px 12px 12px;
-      font-size: 1rem;
+      font-size: 0.95rem;
     }
     .tmore {
       justify-content: flex-start;

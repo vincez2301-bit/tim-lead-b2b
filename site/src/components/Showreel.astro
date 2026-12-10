@@ -29,7 +29,7 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
 ---
 
 <section class:list={["reel-section", `tone-${tone}`]} aria-labelledby="showreel-title">
-  <div class="wrap">
+  <div class="wrap reel-grid">
     <div class="reel-head">
       <h2 id="showreel-title" set:html={title} />
       <p>{text}</p>
@@ -40,7 +40,7 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
           {frames.map((f) => <Image src={f} alt="" widths={[200, 400]} sizes="(max-width: 760px) 25vw, 300px" />)}
         </span>
         <span class="reel-play" aria-hidden="true"></span>
-        <span class="reel-caption">Xem Brand Showreel 2026{" "}<span class="reel-src">qua YouTube</span></span>
+        <span class="reel-caption">Xem Brand Showreel 2026{" "}<span class="reel-src">trên YouTube</span></span>
       </a>
     </div>
   </div>
@@ -52,18 +52,18 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
 
 <style>
   .reel-section {
-    padding-block: 104px;
+    padding-block: 72px 80px;
   }
-  .reel-head {
+  /* Máy tính: tiêu đề bên trái, video bên phải, cả mục gọn trong một màn hình. */
+  .reel-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 40px;
-    align-items: end;
-    margin-bottom: 40px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 48px;
+    align-items: center;
   }
   .reel-head h2 {
-    margin: 0;
-    font-size: clamp(3rem, 6vw + 1rem, 6.5rem);
+    margin: 0 0 16px;
+    font-size: clamp(2.6rem, 3.4vw + 1rem, 4.4rem);
     line-height: 1;
     letter-spacing: -0.03em;
   }
@@ -153,12 +153,14 @@ const frames = set === "home" ? [rainbow, newspaper, camcorder, phone] : [tvHead
 
   @media (max-width: 760px) {
     .reel-section {
-      padding-block: 72px;
+      padding-block: 48px 56px;
     }
-    .reel-head {
+    .reel-grid {
       grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
-      margin-bottom: 28px;
+      gap: 20px;
+    }
+    .reel-head h2 {
+      margin-bottom: 8px;
     }
     .reel-frames {
       gap: 3px;

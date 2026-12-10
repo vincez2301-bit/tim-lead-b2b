@@ -26,6 +26,11 @@ Dùng cho mọi chữ trên website Epidemic Sound Việt Nam và bài dịch bl
 | hãy … | bạn có thể … / câu mệnh lệnh ngắn |
 | theo câu chuyện họ công bố | theo số liệu khách hàng công bố |
 | onboarding, CSM, influencer marketing | hướng dẫn ban đầu, người phụ trách tài khoản, nội dung KOL/KOC |
+| mọi (mọi video, mọi kênh, mọi quyền, mọi thứ) | chọn theo câu: toàn bộ, tất cả, đủ (quyền), các, từng, … nào cũng |
+| người làm nghề (professional) | người chuyên nghiệp |
+| bản nháp nhạc nền hoàn chỉnh | nhạc nền khớp với video |
+| chỉ với vài cú bấm | bỏ |
+| Mọi thứ của gói X, thêm: | Toàn bộ quyền lợi gói X, thêm: |
 
 ## Thuật ngữ cố định
 | Tiếng Anh | Tiếng Việt |

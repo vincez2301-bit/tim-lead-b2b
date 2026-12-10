@@ -14,7 +14,7 @@ Nếu làm nội dung, chắc bạn đã gặp cụm từ "nhạc không bản q
 
 Nhạc không bản quyền là [nhạc](https://www.epidemicsound.com/music/) không chịu ràng buộc của [bản quyền](https://www.epidemicsound.com/blog/tag/copyright/). Nghe thì đơn giản, nhưng khái niệm này đi kèm khá nhiều điều kiện và ngoại lệ.
 
-Về lý thuyết, ai cũng có thể dùng nhạc không bản quyền trên mọi nền tảng, vì không có chủ sở hữu quyền nào giới hạn việc dùng. Thực tế, hiếm bài nhạc nào hoàn toàn không có ràng buộc, vì người làm nhạc tự động có quyền với phần sáng tác của mọi tác phẩm họ tạo ra. Đó là lý do phần lớn các bài nhạc không thật sự "không bản quyền".
+Về lý thuyết, ai cũng có thể dùng nhạc không bản quyền trên tất cả nền tảng, vì không có chủ sở hữu quyền nào giới hạn việc dùng. Thực tế, hiếm bài nhạc nào hoàn toàn không có ràng buộc, vì người làm nhạc tự động có quyền với phần sáng tác của tác phẩm họ tạo ra. Đó là lý do phần lớn các bài nhạc không thật sự "không bản quyền".
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2025/03/old-school-phone.webp" alt="Điện thoại quay số" width="1920" height="1281" loading="lazy" decoding="async" />
 
@@ -36,7 +36,7 @@ Tuy vậy, các bản thể hiện mới này của nghệ sĩ Epidemic Sound v�
 
 Không. Nhạc cấp phép theo Creative Commons không phải nhạc không bản quyền, dù hai khái niệm này rất dễ nhầm.
 
-Nói ngắn gọn, Creative Commons là tổ chức giúp mọi người tiếp cận tác phẩm sáng tạo miễn phí. Khi phát hành nhạc theo giấy phép Creative Commons, nghệ sĩ chủ động nới bớt một số quyền của mình. Họ muốn nhạc được nghe hoặc chỉnh sửa mà không cần nhận tiền, và Creative Commons đưa ra khung pháp lý cho việc đó.
+Nói ngắn gọn, Creative Commons là tổ chức giúp công chúng tiếp cận tác phẩm sáng tạo miễn phí. Khi phát hành nhạc theo giấy phép Creative Commons, nghệ sĩ chủ động nới bớt một số quyền của mình. Họ muốn nhạc được nghe hoặc chỉnh sửa mà không cần nhận tiền, và Creative Commons đưa ra khung pháp lý cho việc đó.
 
 Một ví dụ nổi bật là album *Ghosts I–IV* (2008) của Nine Inch Nails. Ban nhạc từng đoạt giải Grammy này phát hành *Ghosts* theo giấy phép Creative Commons BY-NC-SA, cho phép người dùng chia sẻ và phối lại các bài nhạc cho mục đích phi thương mại.
 
@@ -44,7 +44,7 @@ Bài nổi tiếng nhất trong album, *34 Ghosts IV*, giờ được nhiều ng
 
 [Xem video trên YouTube](https://www.youtube.com/watch?v=XF_ceFugJjQ)
 
-Đây chính là điểm khác với nhạc không bản quyền: nhạc theo giấy phép Creative Commons vẫn có quy tắc, luật và quyền bảo vệ. Tổ chức này có sáu loại giấy phép, từ BY khá thoáng, cho phép phân phối thương mại và phối lại, đến BY-NC-ND chặt hơn, chỉ cho phép phân phối phi thương mại. Mọi giấy phép Creative Commons đều yêu cầu ghi nguồn đúng cách, và dùng sai có thể bị kiện.
+Đây chính là điểm khác với nhạc không bản quyền: nhạc theo giấy phép Creative Commons vẫn có quy tắc, luật và quyền bảo vệ. Tổ chức này có sáu loại giấy phép, từ BY khá thoáng, cho phép phân phối thương mại và phối lại, đến BY-NC-ND chặt hơn, chỉ cho phép phân phối phi thương mại. Tất cả giấy phép Creative Commons đều yêu cầu ghi nguồn đúng cách, và dùng sai có thể bị kiện.
 
 ## Bạn có được dùng nhạc không bản quyền trong nội dung không?
 
@@ -72,4 +72,4 @@ Epidemic Sound [không chỉ cung cấp nhạc royalty-free](https://www.epidemi
 
 Bạn có thể đăng nội dung có nhạc ở bất kỳ đâu trên mạng, trong phạm vi thoả thuận, mà không lo bản quyền hay tiền tác quyền. Nội dung đăng trong thời gian bạn còn gói đăng ký được cấp phép vĩnh viễn.
 
-Kho nhạc có gần như mọi thể loại, kèm công cụ tìm kiếm nâng cao để bạn tìm bài hợp với nội dung nhanh hơn. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Kho nhạc có gần như đủ thể loại, kèm công cụ tìm kiếm nâng cao để bạn tìm bài hợp với nội dung nhanh hơn. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

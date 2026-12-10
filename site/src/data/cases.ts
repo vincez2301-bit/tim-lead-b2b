@@ -1,5 +1,7 @@
 // Câu chuyện khách hàng công khai trên epidemicsound.com/enterprise/success-stories (khách trên thế giới, không phải khách Việt Nam).
 // Chép đúng số liệu trong bài gốc; sửa số thì đọc lại bài gốc ở `url`. Đối chiếu lần cuối: 12/2026.
+// Ảnh: src/assets/img/cases/<id>.jpg, cắt 16:9 từ ảnh trong bài gốc (ảnh bìa video, hoặc ảnh đầu bài khi bài không có video).
+// Premier League chỉ dùng ảnh: video trong bài là bản nhạc PRESSURE!, website không phát nhạc.
 export interface Case {
   id: string;
   name: string;
@@ -9,6 +11,8 @@ export interface Case {
   url: string;
   /** Trích dẫn dịch từ bài gốc (ghi rõ là bản dịch). */
   quote?: string;
+  /** Video YouTube nhúng trong bài gốc (nội dung của chính khách hàng). Không có thì chỉ hiện ảnh. */
+  video?: string;
 }
 
 const BASE = "https://www.epidemicsound.com/enterprise/";
@@ -38,6 +42,7 @@ export const CASES: Case[] = [
     metric: "Gấp đôi",
     text: "số reels đăng mỗi tuần.",
     url: `${BASE}eternal-group/`,
+    video: "FLZthrHOIF8",
   },
   {
     id: "rare-beauty",
@@ -54,6 +59,7 @@ export const CASES: Case[] = [
     metric: "150 giờ",
     text: "tiết kiệm mỗi năm nhờ không phải làm cue sheet (ước tính).",
     url: `${BASE}attn/`,
+    video: "1CP_zMa1d9E",
   },
   {
     id: "atp-media",
@@ -62,6 +68,7 @@ export const CASES: Case[] = [
     metric: "60+ giờ",
     text: "tiết kiệm mỗi năm, khoảng 1 giờ cho mỗi sản phẩm phát sóng.",
     url: `${BASE}atp-media/`,
+    video: "sd1MvTL1qog",
   },
   {
     id: "fabfitfun",
@@ -70,6 +77,7 @@ export const CASES: Case[] = [
     metric: "Nhanh 2-3 lần",
     text: "ở khâu hậu kỳ video.",
     url: `${BASE}fabfitfun/`,
+    video: "Idg4hk3atO8",
   },
 ];
 

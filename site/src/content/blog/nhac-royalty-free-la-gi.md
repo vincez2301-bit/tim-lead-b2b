@@ -8,7 +8,7 @@ topic: ban-quyen
 cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1200/2025/10/Frame-21.webp"
 ---
 
-> **Tóm tắt:** Nhạc royalty-free là nhạc bạn trả phí một lần hoặc theo gói, sau đó dùng trong video mà không phải trả tiền tác quyền theo từng lượt phát. Royalty-free không có nghĩa là miễn phí, và giấy phép royalty-free thường không gồm đủ mọi quyền. Epidemic Sound cấp giấy phép trực tiếp, đã gồm cả quyền biểu diễn công cộng.
+> **Tóm tắt:** Nhạc royalty-free là nhạc bạn trả phí một lần hoặc theo gói, sau đó dùng trong video mà không phải trả tiền tác quyền theo từng lượt phát. Royalty-free không có nghĩa là miễn phí, và giấy phép royalty-free thường không gồm đủ các quyền. Epidemic Sound cấp giấy phép trực tiếp, đã gồm cả quyền biểu diễn công cộng.
 
 ## Nhạc royalty-free nghĩa là gì?
 
@@ -24,7 +24,7 @@ Không. Chữ "free" ở đây chỉ có nghĩa là bạn không phải trả ti
 
 ## Royalty-free có phải một thể loại nhạc không?
 
-Không. Nhiều người dùng chữ royalty-free để chỉ loại nhạc chuyên cho quảng cáo, nhưng hiểu như vậy là chưa đúng. Nhạc royalty-free dùng được ở mọi nơi: [YouTube](https://www.epidemicsound.com/youtube/), [Instagram](https://www.epidemicsound.com/instagram/), [podcast](https://www.epidemicsound.com/podcasts/), phim điện ảnh, và cả quảng cáo.
+Không. Nhiều người dùng chữ royalty-free để chỉ loại nhạc chuyên cho quảng cáo, nhưng hiểu như vậy là chưa đúng. Nhạc royalty-free dùng được ở nhiều nơi: [YouTube](https://www.epidemicsound.com/youtube/), [Instagram](https://www.epidemicsound.com/instagram/), [podcast](https://www.epidemicsound.com/podcasts/), phim điện ảnh, và cả quảng cáo.
 
 Về âm thanh, nhạc royalty-free có đủ kiểu: [sôi động](https://www.epidemicsound.com/music/themes/workout-wellness/uplifting-workout/), [thư giãn](https://www.epidemicsound.com/music/genres/chillout/), [bồn chồn](https://www.epidemicsound.com/music/moods/restless/), [điện ảnh](https://www.epidemicsound.com/music/genres/cinematic/), [ambient](https://www.epidemicsound.com/music/genres/ambient/), [doanh nghiệp](https://www.epidemicsound.com/music/themes/corporate/). Bạn có thể dùng làm nền cho [phim kinh dị](https://www.epidemicsound.com/music/themes/ads-promos-trailers/horror-trailers/), phát ở sự kiện ngoài trời, thêm chút [jazz](https://www.epidemicsound.com/music/genres/jazz/) cho chương trình truyền hình, hay cho bất cứ việc gì khác.
 
@@ -63,7 +63,7 @@ Như đã nói, các công ty nhạc royalty-free thường không nắm toàn b
 
 Vì vậy, khách hàng có thể phải tự lo những quyền không có trong giấy phép, như quyền biểu diễn công cộng. Giấy phép royalty-free không mặc nhiên gồm quyền này, nên bạn vẫn có thể phải trả tiền tác quyền khi đăng nội dung có nhạc. Phần lớn khách hàng không biết điều này.
 
-[Giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) gồm mọi quyền cần thiết, kể cả quyền biểu diễn công cộng. Bạn đăng nội dung trong phạm vi giấy phép mà không phải lo về bản quyền hay tiền tác quyền. Epidemic Sound sở hữu toàn bộ quyền với nhạc trong kho, nên người đăng ký được cấp phép trực tiếp.
+[Giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) gồm đủ quyền cần thiết, kể cả quyền biểu diễn công cộng. Bạn đăng nội dung trong phạm vi giấy phép mà không phải lo về bản quyền hay tiền tác quyền. Epidemic Sound sở hữu toàn bộ quyền với nhạc trong kho, nên người đăng ký được cấp phép trực tiếp.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2025/12/a-cat-sat-in-front-of-a-microphone--1-.webp" alt="Một chú mèo ngồi trước micro" width="1600" height="1000" loading="lazy" decoding="async" />
 

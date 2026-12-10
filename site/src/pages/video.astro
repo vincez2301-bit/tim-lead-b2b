@@ -13,32 +13,35 @@ import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE
     <div class="wrap">
       <h1>Video</h1>
       <p class="lead">Tính năng AI mới, loạt phim Create it Anyway và chiến dịch I Made It Anyway, từ kênh YouTube của Epidemic Sound.</p>
-      <p class="note">Video tiếng Anh, có phụ đề. Phụ đề tự bật và ưu tiên tiếng Việt khi YouTube hỗ trợ.</p>
+      <p class="note">Video tiếng Anh. Phụ đề tự bật, chọn tiếng Việt khi YouTube có hỗ trợ.</p>
     </div>
   </section>
 
   <VideoGrid
+    cols={4}
     id="tinh-nang-ai"
     title="Tính năng <em>AI</em> mới"
-    text="Tải video lên là có bản nháp nhạc nền. Đổi tâm trạng, thể loại của bài nhạc, hỏi trợ lý để tìm nhạc, lồng tiếng bằng AI."
+    text="Làm nhạc nền khớp với video, đổi tâm trạng của bài nhạc, hỏi trợ lý để tìm nhạc, lồng tiếng bằng AI."
     tone="dark"
     videos={AI_VIDEOS}
     more={[{ href: CHANNEL_URL, label: "Kênh YouTube Epidemic Sound" }]}
   />
 
   <VideoGrid
+    cols={4}
     id="create-it-anyway"
     title="Create it Anyway"
-    text="Loạt phim ngắn: nhà sáng tạo ở nhiều nước kể chuyện cầu toàn, gặp trở ngại, ngại xuất hiện, và cách họ vẫn tiếp tục làm."
+    text="Phim ngắn về các nhà sáng tạo ở nhiều nước: điều gì khiến họ chùn bước, và vì sao họ vẫn tiếp tục làm."
     videos={CREATE_ANYWAY}
     more={[{ href: CREATE_ANYWAY_URL, label: "Xem cả loạt trên YouTube" }]}
     tone="white"
   />
 
   <VideoGrid
+    cols={4}
     id="i-made-it-anyway"
     title="I Made It Anyway"
-    text="Chiến dịch năm 2026: nhà sáng tạo nhìn lại một năm làm nghề và những tác phẩm họ vẫn làm ra."
+    text="Chiến dịch năm 2026: các nhà sáng tạo nhìn lại một năm làm nội dung, và những video họ vẫn hoàn thành dù gặp khó."
     videos={MADE_IT}
     more={[{ href: MADE_IT_URL, label: "Xem cả danh sách trên YouTube" }]}
     tone="tan"

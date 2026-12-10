@@ -133,13 +133,13 @@ h2 em {
 }
 
 h1 {
-  font-size: clamp(2.6rem, 3.6vw + 1.2rem, 4.5rem);
+  font-size: clamp(2.4rem, 3.2vw + 1.1rem, 4rem);
   line-height: 1.06;
   letter-spacing: -0.02em;
 }
 
 h2 {
-  font-size: clamp(2rem, 2vw + 1.15rem, 3rem);
+  font-size: clamp(1.85rem, 1.6vw + 1.15rem, 2.6rem);
   line-height: 1.1;
   letter-spacing: -0.015em;
 }
@@ -163,12 +163,13 @@ p {
   padding-inline: var(--gutter);
 }
 
+/* Mỗi mục gọn trong một màn hình (1280×800, 390×844): khoảng đệm vừa phải, nội dung dài thì vuốt ngang (.strip). */
 .section {
-  padding-block: 104px 120px;
+  padding-block: clamp(48px, 8vh, 72px) clamp(56px, 9vh, 80px);
 }
 
 .section.tight {
-  padding-block: 72px 88px;
+  padding-block: clamp(36px, 6vh, 56px) clamp(44px, 7vh, 64px);
 }
 
 .section.surface {
@@ -396,13 +397,16 @@ a:hover .media img {
     font-size: 16px;
   }
   .section {
-    padding-block: 72px 88px;
+    padding-block: 48px 56px;
   }
   .section.tight {
-    padding-block: 56px 64px;
+    padding-block: 40px 48px;
   }
   .lead {
     font-size: 1.1rem;
+  }
+  .checks li {
+    margin-bottom: 6px;
   }
 }
 
@@ -466,4 +470,30 @@ a:hover .media img {
 .motion .pause-btn {
   display: inline-flex;
   align-items: center;
+}
+
+/* Danh sách vuốt ngang trên điện thoại: thẻ rộng ~80% màn hình, dừng đúng từng thẻ, không tràn trang.
+   Dùng !important vì lưới của từng thành phần (CSS có phạm vi) có độ ưu tiên cao hơn lớp tiện ích này. */
+@media (max-width: 760px) {
+  .strip {
+    display: grid !important;
+    grid-template-columns: none !important;
+    grid-auto-flow: column !important;
+    grid-auto-columns: var(--strip-w, 80%) !important;
+    gap: 14px !important;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+  .strip::-webkit-scrollbar {
+    display: none;
+  }
+  .strip > * {
+    scroll-snap-align: start;
+  }
 }

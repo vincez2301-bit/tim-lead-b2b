@@ -5,44 +5,48 @@ import Cta from "../components/Cta.astro";
 import Marquee from "../components/Marquee.astro";
 import Showreel from "../components/Showreel.astro";
 import Proof from "../components/Proof.astro";
+import CaseMedia from "../components/CaseMedia.astro";
 import { SITE } from "../data/site";
 import introImg from "../assets/img/tv-rainbow-sky.jpg";
-import tvImg from "../assets/img/newspaper-orange.jpg";
-import agencyImg from "../assets/img/clapperboard-orange.jpg";
-import brandImg from "../assets/img/phone-collage-yellow.jpg";
 
-const broadcast = [
-  "Kho nhạc sở hữu 100%, phát toàn cầu",
-  "Không cần lập cue sheet",
-  "Nhạc cho tin tức, thể thao, gameshow, trailer",
-  "Plugin Premiere Pro, Audition, Resolve",
-];
-
-const pairs = [
+// Ba nhóm khách, mỗi nhóm một mục: ảnh hoặc video thật của khách hàng + quyền lợi + số liệu từ bài gốc.
+const segments = [
+  {
+    id: "dai-truyen-hinh",
+    tone: "blue" as const,
+    title: "Đài truyền hình và OTT",
+    intro: "Giấy phép đã gồm đủ quyền phát sóng, không phải báo cáo từng bài.",
+    points: [
+      "Epidemic Sound sở hữu 100% kho nhạc, phát sóng toàn cầu",
+      "Không cần lập cue sheet",
+      "Nhạc cho tin tức, thể thao, gameshow, trailer",
+      "Plugin cho Premiere Pro, Audition, DaVinci Resolve",
+    ],
+    proof: "img-singapore",
+    color: "green" as const,
+  },
   {
     id: "agency",
-    img: agencyImg,
-    alt: "Ảnh cắt ghép: hai bàn tay cầm bảng clapper quay phim trên nền cam",
+    tone: "white" as const,
     title: "Agency và đơn vị sản xuất",
-    intro: "Một giấy phép cho mọi khách hàng.",
-    points: ["Một bài cho nhiều chiến dịch", "Tìm nhạc theo bài tham khảo", "Chỉnh độ dài, tách stems"],
+    intro: "Một giấy phép dùng được cho nhiều khách hàng.",
+    points: ["Dùng một bài cho nhiều chiến dịch", "Tìm nhạc theo bài tham khảo", "Chỉnh độ dài, tách stems"],
     proof: "attn",
     color: "yellow" as const,
   },
   {
     id: "thuong-hieu",
-    img: brandImg,
-    alt: "Ảnh cắt ghép: bàn tay cầm điện thoại cùng son môi, tai nghe, bánh donut trên nền vàng và hồng",
+    tone: "tan" as const,
     title: "Thương hiệu",
-    intro: "Âm thanh nhất quán, kể cả nội dung KOL.",
-    points: ["KOL, KOC đăng ở đâu cũng hợp lệ", "Soundproof rà nhạc rủi ro", "Một đầu mối cấp phép"],
+    intro: "Âm thanh thương hiệu nhất quán, kể cả nội dung của KOL.",
+    points: ["Dùng được cho chiến dịch với KOL, KOC", "Soundproof rà soát nhạc có rủi ro bản quyền", "Một đầu mối cho toàn bộ việc cấp phép"],
     proof: "eternal-group",
     color: "pink" as const,
   },
 ];
 
 const support = [
-  { title: "Người phụ trách riêng" },
+  { title: "Người phụ trách tài khoản riêng" },
   { title: "Tuyển chọn nhạc theo chiến dịch" },
   { title: "Rà soát nội dung cũ bằng Soundproof" },
 ];
@@ -50,13 +54,13 @@ const support = [
 
 <Base
   title="Cho doanh nghiệp"
-  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam: một giấy phép, đã gồm mọi quyền, phân phối toàn cầu."
+  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam: một giấy phép, đã gồm đủ quyền, phát hành toàn cầu."
 >
   <section class="hero tone-cream">
     <div class="wrap hero-grid">
       <div>
         <span class="kicker">Cho doanh nghiệp</span>
-        <h1>Một giấy phép cho <em>mọi kênh</em> phát hành</h1>
+        <h1>Một giấy phép cho <em>toàn bộ</em> kênh phát hành</h1>
         <p class="lead">Mạng xã hội, quảng cáo, phát sóng, OTT và sự kiện.</p>
         <div class="actions">
           <a class="btn" href="/lien-he/">Nhận tư vấn</a>
@@ -84,42 +88,21 @@ const support = [
 
   <Showreel frames="business" tone="dark" title="Showreel 2026" text="Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung thương hiệu trên toàn cầu." />
 
-  <section class="section tone-blue" id="dai-truyen-hinh">
-    <div class="wrap broadcast">
-      <div class="media broadcast-media">
-        <Image
-          src={tvImg}
-          alt="Ảnh cắt ghép đen trắng: người đọc báo bên tách cà phê, trên nền cam"
-          widths={[480, 800, 1100]}
-          sizes="(max-width: 900px) 100vw, 520px"
-        />
-      </div>
-      <div>
-        <h2>Đài truyền hình và OTT</h2>
-        <p class="lead">Đã gồm mọi quyền để phát sóng, không báo cáo từng bài.</p>
-        <ul class="checks">{broadcast.map((p) => <li>{p}</li>)}</ul>
-        <Proof id="img-singapore" color="green" />
-      </div>
-    </div>
-  </section>
-
-  <section class="section tone-white">
-    <div class="wrap pairs">
-      {
-        pairs.map((s) => (
-          <article id={s.id}>
-            <div class="media pair-media">
-              <Image src={s.img} alt={s.alt} widths={[400, 700, 1000]} sizes="(max-width: 760px) 100vw, 560px" />
-            </div>
-            <h2 class="pair-title">{s.title}</h2>
-            <p class="lead">{s.intro}</p>
-            <ul class="checks">{s.points.map((p) => <li>{p}</li>)}</ul>
-            <Proof id={s.proof} color={s.color} />
-          </article>
-        ))
-      }
-    </div>
-  </section>
+  {
+    segments.map((g, i) => (
+      <section class:list={["section", `tone-${g.tone}`]} id={g.id}>
+        <div class:list={["wrap seg", { flip: i % 2 === 1 }]}>
+          <CaseMedia id={g.proof} sizes="(max-width: 900px) 100vw, 560px" />
+          <div>
+            <h2>{g.title}</h2>
+            <p class="lead">{g.intro}</p>
+            <ul class="checks">{g.points.map((p) => <li>{p}</li>)}</ul>
+            <Proof id={g.proof} color={g.color} />
+          </div>
+        </div>
+      </section>
+    ))
+  }
 
   <section class="section tone-pink">
     <div class="wrap support">
@@ -159,36 +142,26 @@ const support = [
   .hero-media {
     aspect-ratio: 1 / 1;
   }
-  .broadcast {
+  .seg {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 64px;
+    gap: 56px;
     align-items: center;
   }
-  .broadcast-media {
-    aspect-ratio: 1 / 1;
+  .seg.flip > :global(.case-media) {
+    order: 2;
   }
-  .pairs {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 48px;
+  .seg h2 {
+    margin-bottom: 8px;
   }
-  .pairs article {
-    display: flex;
-    flex-direction: column;
+  .seg .lead {
+    margin: 0 0 16px;
   }
-  .pairs .checks {
-    margin-bottom: 32px;
+  .seg .checks {
+    margin-bottom: 0;
   }
-  .pairs article > :global(.proof) {
-    margin-top: auto;
-  }
-  .pair-media {
-    aspect-ratio: 3 / 2;
-    margin-bottom: 28px;
-  }
-  .pair-title {
-    font-size: clamp(1.6rem, 1.2vw + 1rem, 2.1rem);
+  .seg :global(.proof) {
+    margin-top: 24px;
   }
   .note {
     margin-top: 20px;
@@ -200,7 +173,7 @@ const support = [
   }
   @media (max-width: 900px) {
     .hero-grid,
-    .broadcast,
+    .seg,
     .support {
       grid-template-columns: minmax(0, 1fr);
       gap: 40px;
@@ -208,14 +181,16 @@ const support = [
     .hero-media {
       aspect-ratio: 4 / 3;
     }
+    .seg {
+      gap: 20px;
+    }
+    .seg.flip > :global(.case-media) {
+      order: 0;
+    }
   }
   @media (max-width: 760px) {
     .hero {
       padding-block: 32px 56px;
-    }
-    .pairs {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 64px;
     }
   }
 </style>

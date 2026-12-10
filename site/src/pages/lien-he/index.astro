@@ -1,58 +1,32 @@
 ---
-// Liên hệ trực tiếp: khách nhắn email (soạn sẵn tiêu đề, nội dung gợi ý) hoặc Zalo khi có số. Website không có form, không lưu dữ liệu.
+// Liên hệ: khách gửi email thẳng cho đội ngũ Việt Nam (hoặc Zalo khi có số). Không form, không mẫu soạn sẵn.
 import Base from "../../layouts/Base.astro";
 import { SITE } from "../../data/site";
 
-const mailto = (subject: string, body: string) =>
-  `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
-const consultMail = mailto(
-  "Tư vấn Epidemic Sound",
-  "Chào anh/chị,\n\nTên:\nCông ty / kênh:\nNhu cầu (kênh phát hành, số video mỗi tháng):\n",
-);
-const trialMail = mailto(
-  "Thử nhạc Epidemic Sound trên video",
-  "Chào anh/chị,\n\nLink video:\nTên, công ty / kênh:\nVideo dùng ở đâu (YouTube, quảng cáo, TV...):\n",
-);
+const mail = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Liên hệ Epidemic Sound")}`;
 ---
 
 <Base
   title="Liên hệ tư vấn"
-  description="Nhắn trực tiếp cho đội ngũ Epidemic Sound tại Việt Nam để được tư vấn gói nhạc bản quyền hoặc thử nhạc miễn phí trên video của bạn."
+  description="Gửi email cho đội ngũ Epidemic Sound tại Việt Nam để được tư vấn gói nhạc bản quyền, hoặc gửi link video để thử nhạc miễn phí."
 >
-  <section class="intro">
+  <section class="section contact">
     <div class="wrap">
       <h1>Liên hệ</h1>
-      <p class="lead">Nhắn trực tiếp cho đội ngũ Epidemic Sound tại Việt Nam.</p>
-    </div>
-  </section>
-
-  <section class="section tight">
-    <div class="wrap">
-      <div class="ways">
-        <div class="way">
-          <h2>Tư vấn gói cho đơn vị</h2>
-          <p class="muted">Cho biết đơn vị, kênh phát hành và số video mỗi tháng.</p>
-          <div class="way-actions">
-            <a class="btn" href={consultMail}>Gửi email tư vấn</a>
-            {SITE.zaloUrl && <a class="link" href={SITE.zaloUrl} rel="noopener">Nhắn Zalo</a>}
-          </div>
-        </div>
-        <div class="way" id="thu-nhac">
-          <h2>Thử nhạc trên video của bạn</h2>
-          <p class="muted">Gửi link video (YouTube, Google Drive hoặc link tải). Miễn phí, chúng tôi gửi lại bản có nhạc Epidemic Sound.</p>
-          <div class="way-actions">
-            <a class="btn" href={trialMail}>Gửi link video</a>
-          </div>
-        </div>
+      <p class="lead">Gửi email cho đội ngũ Epidemic Sound tại Việt Nam.</p>
+      <p class="email"><a href={mail}>{SITE.contactEmail}</a></p>
+      <ul class="tips">
+        <li><strong>Cần tư vấn gói:</strong> cho biết đơn vị, kênh phát hành và số video mỗi tháng.</li>
+        <li><strong>Muốn thử nhạc:</strong> gửi kèm link video, chúng tôi gửi lại bản có nhạc Epidemic Sound. Miễn phí.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href={mail}>Gửi email</a>
+        {SITE.zaloUrl && <a class="link" href={SITE.zaloUrl} rel="noopener">Nhắn Zalo</a>}
       </div>
-      <p class="address">
-        Email: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
-      </p>
     </div>
   </section>
 
-  <section class="section tight">
+  <section class="section tight tone-white">
     <div class="wrap creator">
       <h2>Là nhà sáng tạo cá nhân?</h2>
       <p class="muted">Đăng ký và dùng thử ngay trên epidemicsound.com, không cần chờ tư vấn.</p>
@@ -62,51 +36,32 @@ const trialMail = mailto(
 </Base>
 
 <style>
-  .intro {
-    padding-block: 72px 8px;
-  }
-  .intro h1 {
+  .contact h1 {
     margin-bottom: 12px;
   }
-  .ways {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+  .email {
+    margin: 28px 0 20px;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.4vw + 0.9rem, 2.6rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
   }
-  .way {
-    display: flex;
-    flex-direction: column;
-    padding: 32px;
-    border: 1px solid var(--line);
-    border-radius: var(--ui-radius);
-    background: var(--surface);
-    scroll-margin-top: 96px;
+  .email a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
   }
-  .way:target {
-    border-color: var(--fg);
-  }
-  .way h2 {
-    font-size: 1.5rem;
-    margin: 0 0 12px;
-  }
-  .way p {
+  .tips {
     margin: 0 0 28px;
-    max-width: 44ch;
+    padding-left: 1.2em;
+    max-width: 60ch;
+    display: grid;
+    gap: 8px;
   }
-  .way-actions {
-    margin-top: auto;
+  .actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 16px 24px;
-  }
-  .address {
-    margin: 24px 0 0;
-    color: var(--muted);
-  }
-  .address a {
-    color: var(--fg);
-    font-weight: 550;
   }
   .creator h2 {
     font-size: 1.35rem;
@@ -114,17 +69,5 @@ const trialMail = mailto(
   }
   .creator p {
     margin: 0 0 16px;
-  }
-  @media (max-width: 760px) {
-    .intro {
-      padding-top: 40px;
-    }
-    .ways {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
-    }
-    .way {
-      padding: 24px;
-    }
   }
 </style>

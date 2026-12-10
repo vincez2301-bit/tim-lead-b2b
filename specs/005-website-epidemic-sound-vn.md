@@ -165,3 +165,15 @@
 - [x] Lighthouse điện thoại trên link Vercel: trang chủ 97, LCP 1,7 s, CLS 0; trợ năng, best practices, SEO 100. (Chạy thử trên máy cloud: trang chủ 93, Doanh nghiệp 94, Nhà sáng tạo 95.)
 - [x] Tương phản chữ trên mọi nền ≥ 6:1 (chuẩn tối thiểu 4,5:1); không tràn ngang ở 375/1280/1600 px trên 9 trang.
 - [ ] Độ mượt khi cuộn: máy cloud không đo được phần vẽ của card đồ hoạ; Việt kiểm tra trên máy thật.
+
+## Đợt 13 (10/12/2026, Việt: bỏ chữ "mọi", mỗi mục gọn trong một màn hình, kết quả khách hàng dùng ảnh/clip thật, thử nhạc chỉ cần gửi email, dịch lại cho tự nhiên)
+- Chữ: bỏ toàn bộ chữ "mọi" trên website và 14 bài blog, thay theo từng câu (toàn bộ, tất cả, đủ quyền, từng…). "Professional" dịch là "người chuyên nghiệp". Bảng giá dịch lại theo bản tiếng Anh của epidemicsound.com/pricing; sửa các câu dịch cứng ở trang Video, Nhà sáng tạo, Doanh nghiệp, Câu hỏi thường gặp. Ghi thêm vào `docs/van-phong-tieng-viet.md`.
+- Kết quả khách hàng: ảnh thật lấy từ bài gốc trên epidemicsound.com (lưu trong repo, cắt 16:9). Bài nào có video của khách thì bấm phát tại chỗ: ATTN:, Eternal Group, FabFitFun, ATP Media. IMG Singapore chỉ có ảnh. Premier League không dùng video vì video trong bài là bản nhạc.
+  - Trang chủ: một hàng 4 khách (IMG Singapore, ATTN:, Eternal Group, FabFitFun), điện thoại vuốt ngang.
+  - Trang Doanh nghiệp: tách thành 3 mục (đài truyền hình, agency, thương hiệu), mỗi mục có ảnh/video thật của khách và số liệu.
+- Thử nhạc: bỏ thẻ riêng và mẫu email soạn sẵn; trang Liên hệ chỉ còn địa chỉ email, hai dòng gợi ý (tư vấn gói, gửi kèm link video) và nút "Gửi email".
+- Gọn một màn hình: giảm khoảng đệm các mục (theo chiều cao màn hình), tiêu đề nhỏ hơn; Showreel đặt tiêu đề cạnh video; chủ đề nhạc một hàng 8 ô; danh sách dài (chủ đề, kết quả, video, công cụ, bảng giá) vuốt ngang trên điện thoại; câu hỏi thường gặp thu gọn, bấm để mở.
+- [x] Mỗi mục trên 7 trang chính cao không quá màn hình trừ thanh menu ở 1280×800, 1366×768 và 390×844 (đo trên bản build). Màn hình thấp hơn (điện thoại 375×667) chưa đặt mục tiêu.
+- [x] Không còn chữ "mọi", "làm nghề" trong bản build; không tràn ngang ở 375/1280/1600 px; không lỗi trên trang.
+- [x] Lighthouse điện thoại (máy cloud): trang chủ 93, Doanh nghiệp 96, CLS 0; trợ năng, best practices, SEO 100.
+- [ ] Video khách hàng phát thật: máy cloud chặn YouTube; Việt bấm thử trên link Vercel.

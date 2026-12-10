@@ -1,5 +1,7 @@
 ---
-// Kết quả khách hàng doanh nghiệp: ô đầu lớn, các ô còn lại nhỏ, mỗi ô một màu collage. Bấm để mở bài gốc.
+// Kết quả khách hàng doanh nghiệp: mỗi ô có ảnh hoặc video thật trong bài gốc, số liệu và tên khách.
+// Máy tính: một hàng 4 ô. Điện thoại: vuốt ngang.
+import CaseMedia from "./CaseMedia.astro";
 import { getCase } from "../data/cases";
 import type { Tone } from "../data/tone";
 
@@ -7,48 +9,49 @@ interface Props {
   ids?: string[];
   tone?: Tone;
 }
-const { ids = ["img-singapore", "premier-league", "eternal-group", "rare-beauty", "attn"], tone } = Astro.props;
-const COLORS = ["green", "orange", "pink", "yellow", "blue"];
-const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.length] }));
+const { ids = ["img-singapore", "attn", "eternal-group", "fabfitfun"], tone } = Astro.props;
+const items = ids.map(getCase);
 ---
 
 <section class:list={["section", tone && `tone-${tone}`]} aria-labelledby="ket-qua">
   <div class="wrap">
     <div class="results-head">
       <h2 id="ket-qua">Kết quả từ <em>khách hàng</em></h2>
-      <p class="lead">Số liệu do các khách hàng của Epidemic Sound công bố.</p>
+      <p class="muted">Số liệu và video do khách hàng của Epidemic Sound công bố. Bấm tên khách để đọc bài gốc.</p>
     </div>
-    <ul class="results">
+    <ul class="results strip">
       {
-        items.map((c, i) => (
-          <li class:list={["result", `c-${c.color}`, { "result-lead": i === 0 }]}>
-            <a href={c.url} rel="noopener">
-              <span class="metric">{c.metric}</span>
-              <span class="text">{c.text}</span>
-              <span class="who">
-                <strong>{c.name}</strong>
-                <span>{c.sector}</span>
-              </span>
-            </a>
+        items.map((c) => (
+          <li class="result">
+            <CaseMedia id={c.id} />
+            <p class="metric">{c.metric}</p>
+            <p class="text">{c.text}</p>
+            <p class="who">
+              <a href={c.url} rel="noopener"><strong>{c.name}</strong></a>
+              <span>{c.sector}</span>
+            </p>
           </li>
         ))
       }
     </ul>
-    <p class="small muted note">Nguồn: epidemicsound.com. Bấm vào ô để đọc bài gốc.</p>
   </div>
 </section>
 
 <style>
   .results-head {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 40px;
+    display: flex;
+    flex-wrap: wrap;
     align-items: end;
-    margin-bottom: 40px;
+    justify-content: space-between;
+    gap: 12px 40px;
+    margin-bottom: 28px;
   }
-  .results-head h2,
-  .results-head .lead {
+  .results-head h2 {
     margin: 0;
+  }
+  .results-head p {
+    margin: 0;
+    max-width: 44ch;
   }
   .results {
     list-style: none;
@@ -56,84 +59,44 @@ const items = ids.map((id, i) => ({ ...getCase(id), color: COLORS[i % COLORS.len
     padding: 0;
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-auto-rows: minmax(250px, auto);
-    gap: 8px;
+    gap: 24px;
   }
-  .result a {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    padding: 28px;
-    color: #121212;
-    text-decoration: none;
-  }
-  .result-lead {
-    grid-column: span 2;
-    grid-row: span 2;
+  .result {
+    min-width: 0;
   }
   .metric {
+    margin: 18px 0 6px;
     font-family: var(--font-display);
-    font-size: clamp(2.1rem, 1.4vw + 1.1rem, 2.8rem);
+    font-size: clamp(1.9rem, 1vw + 1.3rem, 2.4rem);
     font-weight: 500;
     line-height: 1;
     letter-spacing: -0.02em;
   }
-  .result-lead .metric {
-    font-size: clamp(4rem, 8vw + 1rem, 9rem);
-    letter-spacing: -0.03em;
-  }
   .text {
-    margin-top: 14px;
-    max-width: 34ch;
+    margin: 0;
     line-height: 1.45;
   }
-  .result-lead .text {
-    font-size: 1.3rem;
-  }
   .who {
-    margin-top: auto;
-    padding-top: 24px;
+    margin: 10px 0 0;
     display: grid;
     gap: 2px;
     font-size: 0.9rem;
+    color: var(--muted);
   }
-  .who strong {
-    font-weight: 600;
+  .who a {
+    color: var(--fg);
+    text-decoration: none;
   }
   .who strong::after {
     content: " ↗";
   }
-  .result a:hover strong {
+  .who a:hover strong {
     text-decoration: underline;
     text-underline-offset: 3px;
   }
-  .note {
-    margin-top: 16px;
-  }
-
-  @media (max-width: 900px) {
-    .results-head {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
-    }
+  @media (max-width: 1000px) and (min-width: 761px) {
     .results {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      grid-auto-rows: minmax(220px, auto);
-    }
-    .result-lead {
-      grid-row: span 1;
-    }
-  }
-  @media (max-width: 560px) {
-    .results {
-      grid-template-columns: minmax(0, 1fr);
-      grid-auto-rows: auto;
-    }
-    .result-lead {
-      grid-column: span 1;
-    }
-    .result a {
-      padding: 24px 20px;
     }
   }
 </style>

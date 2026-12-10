@@ -10,15 +10,15 @@ export const CHANNEL_URL = "https://www.youtube.com/@EpidemicSound";
 
 /** Tính năng AI mới (playlist "AI Tools & Workflows", "Product News and Updates"). */
 export const AI_VIDEOS: Video[] = [
-  { id: "P7xxYH0tfC0", title: "Studio: từ video ra bản nháp nhạc nền hoàn chỉnh", duration: "0:42" },
+  { id: "P7xxYH0tfC0", title: "Studio: làm nhạc nền khớp với video", duration: "0:42" },
   { id: "TgXax1E057o", title: "Adapt: đổi tâm trạng, thể loại của bài nhạc bằng AI", duration: "0:42" },
   { id: "acJzqU0u5xw", title: "Trợ lý AI: hỏi để tìm nhạc nhanh hơn", duration: "1:15" },
   { id: "mQZPr9kbReU", title: "Voices: lồng tiếng cho video bằng AI", duration: "1:59" },
   { id: "AF13HzDotOU", title: "Chỉnh âm thanh nhanh hơn với công cụ AI", duration: "6:13" },
-  { id: "Ue2ec2rMmxM", title: "Làm hiệu ứng âm thanh bằng AI cho video", duration: "7:35" },
+  { id: "Ue2ec2rMmxM", title: "Tạo hiệu ứng âm thanh cho video bằng AI", duration: "7:35" },
 ];
 
-/** Chiến dịch "I Made It Anyway" 2026: nhà sáng tạo nhìn lại một năm làm nghề. */
+/** Chiến dịch "I Made It Anyway" 2026: nhà sáng tạo nhìn lại một năm làm nội dung. */
 export const MADE_IT_URL = "https://www.youtube.com/playlist?list=PLcwspQOjK1pI";
 export const MADE_IT: Video[] = [
   { id: "zkMw0hJ6ulM", title: "Một năm, mỗi tháng một thử thách", duration: "2:56" },
@@ -29,7 +29,7 @@ export const MADE_IT: Video[] = [
   { id: "-YKEnVgUpqA", who: "Teo Crawford", title: "Năm thứ 10 làm video", duration: "6:35" },
 ];
 
-/** Loạt phim "Create it Anyway": nhà sáng tạo kể chuyện làm nghề. */
+/** Loạt phim "Create it Anyway": nhà sáng tạo kể chuyện sáng tạo. */
 export const CREATE_ANYWAY_URL = "https://www.youtube.com/playlist?list=PLzZ9tKmYSRdqYNnhroALg6UVcYAJA9T7X";
 export const CREATE_ANYWAY: Video[] = [
   { id: "9Td0pBHFPSc", who: "Bupe Kyakilika", title: "Cầu toàn", duration: "4:17" },

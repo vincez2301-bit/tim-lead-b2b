@@ -60,11 +60,11 @@ Nếu bài nhạc chỉ được cấp phép để dùng trong [podcast](https:/
 
 ### 2. Chưa xin đủ quyền
 
-Doanh nghiệp có thể dùng bài nhạc trong video với thiện chí, sau khi đã xin giấy phép từ chủ sở hữu quyền. Tuy vậy, không phải mọi quyền đều nằm trong tay một chủ sở hữu. Các quyền khác nhau của cùng một bài nhạc có thể chia cho nhiều hãng thu âm, nhà xuất bản âm nhạc và tổ chức quản lý tập thể quyền tác giả.
+Doanh nghiệp có thể dùng bài nhạc trong video với thiện chí, sau khi đã xin giấy phép từ chủ sở hữu quyền. Tuy vậy, không phải quyền nào cũng nằm trong tay một chủ sở hữu. Các quyền khác nhau của cùng một bài nhạc có thể chia cho nhiều hãng thu âm, nhà xuất bản âm nhạc và tổ chức quản lý tập thể quyền tác giả.
 
 ### 3. Nguồn gốc bài nhạc không rõ ràng
 
-Có thể bài nhạc nghe không giống bản gốc, hoặc chủ sở hữu quyền không có ghi nhận nào về việc đã cung cấp bài nhạc đó. Nếu bài nhạc được tải từ nguồn "vùng xám" thay vì nguồn chính thức, mọi thoả thuận cấp phép có thể không còn hiệu lực.
+Có thể bài nhạc nghe không giống bản gốc, hoặc chủ sở hữu quyền không có ghi nhận nào về việc đã cung cấp bài nhạc đó. Nếu bài nhạc được tải từ nguồn "vùng xám" thay vì nguồn chính thức, các thoả thuận cấp phép có thể không còn hiệu lực.
 
 ### 4. Nền tảng mới chưa nằm trong giấy phép
 
@@ -157,9 +157,9 @@ Dưới đây là cách doanh nghiệp của bạn có thể đi trước một 
 
 ### 1. Đào tạo đội ngũ
 
-Nhân viên nào làm việc với nhạc cũng nên nắm những điều cơ bản về cấp phép nhạc. Dành thời gian giải thích rõ họ được dùng nhạc gì, dùng ở đâu, dùng khi nào. Điều này áp dụng cho mọi thứ, từ quảng cáo ATL đến mạng xã hội. Riêng mạng xã hội, quy định khác nhau rất nhiều tuỳ nền tảng.
+Nhân viên nào làm việc với nhạc cũng nên nắm những điều cơ bản về cấp phép nhạc. Dành thời gian giải thích rõ họ được dùng nhạc gì, dùng ở đâu, dùng khi nào. Điều này áp dụng cho tất cả, từ quảng cáo ATL đến mạng xã hội. Riêng mạng xã hội, quy định khác nhau rất nhiều tuỳ nền tảng.
 
-Việc này có thể tốn thời gian và chi phí. Nếu không đủ nguồn lực để tư vấn riêng cho từng người, bạn có thể soạn quy định nội bộ về việc dùng nhạc. Quy định nên bao quát mọi thứ, từ marketing, mạng xã hội đến sự kiện trực tiếp. Đừng để chỗ nào bỏ ngỏ, và đừng ngại giải thích kỹ.
+Việc này có thể tốn thời gian và chi phí. Nếu không đủ nguồn lực để tư vấn riêng cho từng người, bạn có thể soạn quy định nội bộ về việc dùng nhạc. Quy định nên bao quát tất cả, từ marketing, mạng xã hội đến sự kiện trực tiếp. Đừng để chỗ nào bỏ ngỏ, và đừng ngại giải thích kỹ.
 
 ### 2. Lên kế hoạch nhạc cho chiến dịch từ sớm
 

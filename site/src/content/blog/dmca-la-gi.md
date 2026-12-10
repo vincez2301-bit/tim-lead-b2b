@@ -16,11 +16,11 @@ DMCA là một phần của luật bản quyền Mỹ, được thông qua năm 
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/05/using-a-laptop.webp" alt="Dùng máy tính xách tay" width="1920" height="1234" loading="lazy" decoding="async" />
 
-Mọi nội dung có bản quyền đều thuộc phạm vi của DMCA, trên mọi website và nền tảng. Đó có thể là [Twitch](https://www.epidemicsound.com/blog/tag/twitch/), [YouTube](https://www.epidemicsound.com/blog/tag/youtube/), [Instagram](https://www.epidemicsound.com/blog/tag/instagram/), website của chính bạn hay bất cứ đâu khác. Đã đưa lên mạng là nằm trong tầm ngắm của DMCA. Nhiều người gắn DMCA với nhạc, vì [đợt gỡ nội dung hàng loạt trên Twitch năm 2020](https://www.epidemicsound.com/blog/twitch-streaming-and-music/), nhưng luật này áp dụng cả cho ảnh, video, văn bản và nhiều loại nội dung khác.
+Nội dung có bản quyền nào cũng thuộc phạm vi của DMCA, trên tất cả website và nền tảng. Đó có thể là [Twitch](https://www.epidemicsound.com/blog/tag/twitch/), [YouTube](https://www.epidemicsound.com/blog/tag/youtube/), [Instagram](https://www.epidemicsound.com/blog/tag/instagram/), website của chính bạn hay bất cứ đâu khác. Đã đưa lên mạng là nằm trong tầm ngắm của DMCA. Nhiều người gắn DMCA với nhạc, vì [đợt gỡ nội dung hàng loạt trên Twitch năm 2020](https://www.epidemicsound.com/blog/twitch-streaming-and-music/), nhưng luật này áp dụng cả cho ảnh, video, văn bản và nhiều loại nội dung khác.
 
 ## DMCA chỉ áp dụng ở Mỹ?
 
-DMCA là luật của Mỹ, nhưng nhiều nơi trên thế giới có quy định tương tự. Bạn có thể coi như mọi nền tảng lớn đều áp dụng DMCA hoặc quy trình giống DMCA trên toàn cầu. Vì vậy, nếu bạn dùng nội dung có bản quyền trái phép, hậu quả nhiều khả năng giống hoặc gần giống nhau, dù bạn ở nước nào.
+DMCA là luật của Mỹ, nhưng nhiều nơi trên thế giới có quy định tương tự. Bạn có thể coi như nền tảng lớn nào cũng áp dụng DMCA hoặc quy trình giống DMCA trên toàn cầu. Vì vậy, nếu bạn dùng nội dung có bản quyền trái phép, hậu quả nhiều khả năng giống hoặc gần giống nhau, dù bạn ở nước nào.
 
 ## Yêu cầu gỡ bỏ theo DMCA là gì?
 
@@ -31,7 +31,7 @@ Nói ngắn gọn, yêu cầu gỡ bỏ theo DMCA (DMCA takedown) là thủ tụ
 Quy trình gỡ bỏ theo DMCA thường diễn ra như sau:
 
 1.  **Chủ sở hữu quyền phát hiện nội dung của họ đang bị dùng trên mạng theo cách vi phạm bản quyền (ví dụ, không có giấy phép phù hợp).** Họ gửi thông báo gỡ bỏ theo DMCA tới nhà cung cấp dịch vụ. Cách gửi tuỳ vào nền tảng hoặc website đang lưu nội dung. Với một website độc lập, chủ sở hữu quyền phải tìm ra bên nào đang lưu trữ địa chỉ IP đó.
-2.  **Chủ sở hữu quyền phải nêu đủ mọi trường hợp vi phạm luật bản quyền.** Nếu yêu cầu thiếu một phần thông tin, nhà cung cấp dịch vụ có thể từ chối xử lý.
+2.  **Chủ sở hữu quyền phải nêu đủ các trường hợp vi phạm luật bản quyền.** Nếu yêu cầu thiếu một phần thông tin, nhà cung cấp dịch vụ có thể từ chối xử lý.
 3.  **Nhà cung cấp dịch vụ liên hệ người dùng bị cáo buộc vi phạm bản quyền.** Có nơi gỡ hoặc tắt tiếng nội dung ngay, có nơi yêu cầu người dùng tự gỡ. Nếu cho rằng mình bị cáo buộc sai, người dùng có thể gửi thông báo phản đối (counter-notice). Nhà cung cấp dịch vụ cũng có thể bác yêu cầu gỡ nếu thấy yêu cầu đó sai.
 
 ## Yêu cầu gỡ bỏ theo DMCA mất bao lâu?
@@ -66,6 +66,6 @@ Các dịch vụ này thường làm được vậy vì họ cấp phép theo ki
 
 Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép.
 
-Nếu bạn dùng nhạc Epidemic Sound mà *vẫn* bị gửi yêu cầu gỡ bỏ sai, Epidemic Sound có đội ngũ quản lý quyền kỹ thuật số riêng để phản đối yêu cầu đó. Vì sở hữu độc quyền mọi quyền với nhạc trong kho, Epidemic Sound có thể xử lý nhanh để yêu cầu gỡ sai sớm bị bác.
+Nếu bạn dùng nhạc Epidemic Sound mà *vẫn* bị gửi yêu cầu gỡ bỏ sai, Epidemic Sound có đội ngũ quản lý quyền kỹ thuật số riêng để phản đối yêu cầu đó. Vì sở hữu độc quyền toàn bộ quyền với nhạc trong kho, Epidemic Sound có thể xử lý nhanh để yêu cầu gỡ sai sớm bị bác.
 
-Kho nhạc có gần như mọi thể loại bạn cần, kèm công cụ tìm kiếm nâng cao dùng không giới hạn. Nếu bạn làm nội dung thường xuyên và muốn bớt lo chuyện bị gỡ video vì bản quyền, giấy phép trực tiếp giúp bạn không phải tự kiểm tra quyền của từng bài nhạc. Xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần giấy phép cho doanh nghiệp.
+Kho nhạc có gần như đủ thể loại bạn cần, kèm công cụ tìm kiếm nâng cao dùng không giới hạn. Nếu bạn làm nội dung thường xuyên và muốn bớt lo chuyện bị gỡ video vì bản quyền, giấy phép trực tiếp giúp bạn không phải tự kiểm tra quyền của từng bài nhạc. Xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần giấy phép cho doanh nghiệp.

@@ -36,11 +36,11 @@ Vậy có đáng không? Dưới đây là 5 rủi ro chính khi thương hiệu
 
 **Rủi ro nằm ở đâu?**
 
-Tạo nhạc bằng AI chưa phải là xong. Bạn cần xác minh giấy phép áp dụng cho phép dùng bài nhạc trong nội dung của bạn, giấy phép có đủ mọi quyền cần thiết, và bạn biết ai chịu trách nhiệm nếu có khiếu nại vi phạm bản quyền.
+Tạo nhạc bằng AI chưa phải là xong. Bạn cần xác minh giấy phép áp dụng cho phép dùng bài nhạc trong nội dung của bạn, giấy phép có đủ quyền cần thiết, và bạn biết ai chịu trách nhiệm nếu có khiếu nại vi phạm bản quyền.
 
 Nhiều vụ kiện cho thấy một số mô hình AI tạo sinh có thể tạo ra nhạc gần như giống hệt các bài thương mại nổi tiếng, như Barbie Girl của Aqua. Rõ ràng, nhạc do mô hình AI tạo sinh tạo ra có thể vi phạm bản quyền của bài gốc.
 
-Mô hình được huấn luyện bằng nhạc thu thập tràn lan, không có giấy phép là rủi ro lớn nhất, nhưng không phải rủi ro duy nhất. Ngay cả mô hình chỉ huấn luyện bằng dữ liệu có giấy phép cũng không mặc nhiên tránh được những rủi ro này. Đã có trường hợp điều khoản người dùng đảo ngược hoàn toàn, đẩy khách hàng vào thế có thể bị kiện, khi ghi rằng người dùng tự chịu rủi ro với mọi nội dung tạo ra, kể cả khi vi phạm bản quyền.
+Mô hình được huấn luyện bằng nhạc thu thập tràn lan, không có giấy phép là rủi ro lớn nhất, nhưng không phải rủi ro duy nhất. Ngay cả mô hình chỉ huấn luyện bằng dữ liệu có giấy phép cũng không mặc nhiên tránh được những rủi ro này. Đã có trường hợp điều khoản người dùng đảo ngược hoàn toàn, đẩy khách hàng vào thế có thể bị kiện, khi ghi rằng người dùng tự chịu rủi ro với toàn bộ nội dung tạo ra, kể cả khi vi phạm bản quyền.
 
 [Theo McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), gần 1/10 người được khảo sát từng gặp vấn đề vi phạm sở hữu trí tuệ khi dùng công cụ AI tạo sinh. Rủi ro này cao hơn ở nhóm "dẫn đầu về AI" (AI high performers). Nghiên cứu của McKinsey cho thấy:
 
@@ -98,7 +98,7 @@ Công nghệ và luật pháp thay đổi rất nhanh, nên hiện còn quá s�
 
 Khung pháp lý về phí cho tổ chức quản lý tập thể với nhạc AI còn lâu mới ổn định, và Epidemic Sound dự đoán sẽ còn thay đổi trong nhiều năm tới.
 
-Dù vậy, Epidemic Sound sở hữu mọi quyền cần thiết với 55.000 bài nhạc trong kho, và các bài này không thuộc tổ chức quản lý tập thể nào. Bạn có thể dùng Adapt để chỉnh các bài này cho hợp với sản phẩm của mình, mà không lo nhạc tạo ra sao chép nhạc do tổ chức quản lý tập thể quản lý. Adapt **chỉ** tạo ra biến thể của các bài nhạc Epidemic Sound sở hữu.
+Dù vậy, Epidemic Sound sở hữu toàn bộ quyền cần thiết với 55.000 bài nhạc trong kho, và các bài này không thuộc tổ chức quản lý tập thể nào. Bạn có thể dùng Adapt để chỉnh các bài này cho hợp với sản phẩm của mình, mà không lo nhạc tạo ra sao chép nhạc do tổ chức quản lý tập thể quản lý. Adapt **chỉ** tạo ra biến thể của các bài nhạc Epidemic Sound sở hữu.
 
 ### 4. Phản ứng tiêu cực của công chúng có thể gây hại cho thương hiệu
 
@@ -108,7 +108,7 @@ Dù vậy, Epidemic Sound sở hữu mọi quyền cần thiết với 55.000 b�
 
 **Cách xử lý**
 
-Rủi ro này sẽ không mất đi: có người thích những khả năng sáng tạo mà AI tạo sinh mang lại, có người phản đối mọi cách dùng công nghệ này. Bạn không thể làm hài lòng tất cả, nhưng làm hài lòng phần lớn thì có thể.
+Rủi ro này sẽ không mất đi: có người thích những khả năng sáng tạo mà AI tạo sinh mang lại, có người phản đối bất kỳ cách dùng nào của công nghệ này. Bạn không thể làm hài lòng tất cả, nhưng làm hài lòng phần lớn thì có thể.
 
 Epidemic Sound dùng AI để hỗ trợ, thúc đẩy và trả công cho sự sáng tạo của con người, không phải để thay thế. Nghệ sĩ thật luôn được đặt lên hàng đầu.
 
@@ -130,7 +130,7 @@ Cũng như rủi ro về truyền thông, chuyện credit khó tránh. Nhưng th
 
 Vì vậy, các thương hiệu như Levi's, Warner Bros. Discovery, The Telegraph và Miami Dolphins đều dùng Epidemic Sound. [Giấy phép của Epidemic Sound](https://www.epidemicsound.com/blog/why-epidemic-sounds-music-licensing-model-is-your-best-bet/) được thiết kế cho doanh nghiệp, an toàn về pháp lý và dùng được lâu dài.
 
-[Mô hình cấp phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) và cách Epidemic Sound làm việc với nghệ sĩ giúp cung cấp nhạc chất lượng cao mà giấy phép vẫn đơn giản. Không phải trả thêm phí cho tổ chức quản lý tập thể. Không cần cue sheet hay báo cáo nào khác. Epidemic Sound sở hữu mọi quyền cần thiết với hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh trong kho.
+[Mô hình cấp phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) và cách Epidemic Sound làm việc với nghệ sĩ giúp cung cấp nhạc chất lượng cao mà giấy phép vẫn đơn giản. Không phải trả thêm phí cho tổ chức quản lý tập thể. Không cần cue sheet hay báo cáo nào khác. Epidemic Sound sở hữu toàn bộ quyền cần thiết với hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh trong kho.
 
 Bạn có thể dùng các công cụ AI như Adapt cùng với bài nhạc gốc của các nghệ sĩ từng được đề cử và đoạt giải Grammy, cũng như nghệ sĩ mới nổi. Giấy phép dùng được cả online lẫn offline, cho kênh của thương hiệu và của khách hàng. Nội dung bạn tạo khi gói đăng ký còn hiệu lực **được cấp phép vĩnh viễn**, kể cả khi bạn ngừng dùng Epidemic Sound.
 

@@ -8,7 +8,7 @@ topic: doanh-nghiep
 cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1200/2024/11/music-licensing-myths-header.webp"
 ---
 
-Các vụ kiện bản quyền nhạc không hiếm, và không thể xem nhẹ. Từ thương hiệu quen thuộc, startup đến mọi doanh nghiệp khác đều có thể vi phạm luật bản quyền.
+Các vụ kiện bản quyền nhạc không hiếm, và không thể xem nhẹ. Từ thương hiệu quen thuộc, startup đến các doanh nghiệp khác đều có thể vi phạm luật bản quyền.
 
 Nhiều công ty từng vướng những vụ kiện lên tới hàng triệu USD, chỉ vì cấp phép nhạc không đúng. Vì vậy, doanh nghiệp cần rà lại các thoả thuận cấp phép nhạc và có đủ quyền cần thiết. Bài này điểm qua 10 hiểu lầm hay gặp và sự thật đằng sau.
 
@@ -39,7 +39,7 @@ Các tổ chức này thay mặt nhạc sĩ, nghệ sĩ và nhà xuất bản â
 
 Royalty-free không có nghĩa là bạn không phải làm việc với các tổ chức này, cũng không có nghĩa là hết lo. Sau này, chủ sở hữu quyền có thể rút quyền khỏi một số nhà cung cấp royalty-free, khiến nội dung đã đăng có dùng nhạc đó gặp rủi ro.
 
-Với mô hình [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) của Epidemic Sound, mọi quyền đều đã được bao gồm. Epidemic Sound là chủ sở hữu quyền duy nhất, nên bạn không phải làm việc với bên thứ ba. Nội dung của bạn được cấp phép để dùng trên toàn cầu, [không chỉ dừng ở mức royalty-free](https://www.epidemicsound.com/blog/take-your-business-beyond-royalty-free/).
+Với mô hình [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) của Epidemic Sound, toàn bộ quyền đều đã được bao gồm. Epidemic Sound là chủ sở hữu quyền duy nhất, nên bạn không phải làm việc với bên thứ ba. Nội dung của bạn được cấp phép để dùng trên toàn cầu, [không chỉ dừng ở mức royalty-free](https://www.epidemicsound.com/blog/take-your-business-beyond-royalty-free/).
 
 ## 2. "Nhạc tạo bằng AI thì không có bản quyền"
 
@@ -87,7 +87,7 @@ Ghi nguồn không giống với có giấy phép. Chỉ ghi tên nghệ sĩ th�
 
 Ngoại lệ là khi bài nhạc được cấp phép theo Creative Commons. Dù vậy, bạn vẫn cần kiểm tra kỹ đó có *đúng* loại giấy phép Creative Commons không. Loại thoáng nhất cho phép bạn phối lại và chia sẻ nhạc, kể cả cho mục đích thương mại, miễn là ghi tên chủ sở hữu quyền.
 
-Hoặc bạn dùng nhạc Epidemic Sound: giấy phép rõ ràng, kho 55.000 bài nhạc gần như đủ mọi thể loại.
+Hoặc bạn dùng nhạc Epidemic Sound: giấy phép rõ ràng, kho 55.000 bài nhạc gần như đủ thể loại.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2026/03/ES_Blog_55k_tracks_006_288KB-2.gif" alt="" width="1536" height="480" loading="lazy" decoding="async" />
 
@@ -95,7 +95,7 @@ Hoặc bạn dùng nhạc Epidemic Sound: giấy phép rõ ràng, kho 55.000 bà
 
 Mua quyền hay giấy phép của bài nhạc không giống mua một món đồ. Nó giống mượn sách thư viện hay thuê xe hơn. Phần lớn giấy phép nhạc có giới hạn sử dụng chặt chẽ mà bạn phải tuân theo. Giấy phép có thể chỉ áp dụng cho một số nền tảng và một khoảng thời gian nhất định. Hết hạn thì bạn phải gia hạn.
 
-Với Epidemic Sound, miễn là bạn đang dùng đúng gói, mọi nội dung có nhạc Epidemic Sound bạn đăng sẽ được cấp phép vĩnh viễn, kể cả khi bạn huỷ gói sau đó.
+Với Epidemic Sound, miễn là bạn đang dùng đúng gói, toàn bộ nội dung có nhạc Epidemic Sound bạn đăng sẽ được cấp phép vĩnh viễn, kể cả khi bạn huỷ gói sau đó.
 
 ## 7. "Chỉnh sửa bài nhạc thì được dùng miễn phí"
 
@@ -127,15 +127,15 @@ Bạn có thể tránh những chuyện đó với bộ sưu tập [Classical Es
 
 Sau chín hiểu lầm ở trên, có lẽ bạn thấy chuyện cấp phép nhạc khá phức tạp. Nó *đúng là* phức tạp, nhưng gói Enterprise của Epidemic Sound có thể giúp việc này đơn giản hơn.
 
-Gói này có mọi thứ một thương hiệu cần để dùng nhạc cho nội dung. Đội ngũ quản lý bản quyền số của Epidemic Sound hỗ trợ để người dùng có giấy phép không gặp rắc rối khi đăng nội dung lên mạng. Nếu bạn nhận claim sai từ bên thứ ba, đội ngũ này cũng sẵn sàng hỗ trợ.
+Gói này có tất cả những gì một thương hiệu cần để dùng nhạc cho nội dung. Đội ngũ quản lý bản quyền số của Epidemic Sound hỗ trợ để người dùng có giấy phép không gặp rắc rối khi đăng nội dung lên mạng. Nếu bạn nhận claim sai từ bên thứ ba, đội ngũ này cũng sẵn sàng hỗ trợ.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/11/editing-footage.webp" alt="Dựng video" width="1921" height="1201" loading="lazy" decoding="async" />
 
-Levi's, Warner Bros. Discovery, The Telegraph, Miami Dolphins và nhiều thương hiệu khác đều dùng nhạc Epidemic Sound cho nội dung của mình. Họ dùng [gói Enterprise](https://www.epidemicsound.com/enterprise/?ref=epidemicsound.com), được thiết kế riêng theo nhu cầu, gồm mọi thứ trong [gói Pro](https://www.epidemicsound.com/our-plans/pro-plan/) và thêm nhiều quyền lợi khác.
+Levi's, Warner Bros. Discovery, The Telegraph, Miami Dolphins và nhiều thương hiệu khác đều dùng nhạc Epidemic Sound cho nội dung của mình. Họ dùng [gói Enterprise](https://www.epidemicsound.com/enterprise/?ref=epidemicsound.com), được thiết kế riêng theo nhu cầu, gồm toàn bộ quyền lợi của [gói Pro](https://www.epidemicsound.com/our-plans/pro-plan/) và thêm nhiều quyền lợi khác.
 
 Cụ thể:
 
-- Mọi quyền cần thiết cho truyền hình, nền tảng streaming và quảng cáo
+- Đủ quyền cần thiết cho truyền hình, nền tảng streaming và quảng cáo
 - Quyền dùng nhạc cho sự kiện offline
 - Quyền dùng nhạc trong trò chơi điện tử
 - Nhiều tài khoản người dùng cho thành viên trong đội và khách hàng

@@ -11,6 +11,8 @@ import Cta from "../components/Cta.astro";
 import Marquee from "../components/Marquee.astro";
 import Mosaic from "../components/Mosaic.astro";
 import { SITE, STATS } from "../data/site";
+
+const trialMail = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Thử nhạc trên video")}`;
 import posterSrc from "../assets/img/hero-video-poster.jpg";
 import businessImg from "../assets/img/clapperboard-orange.jpg";
 import creatorImg from "../assets/img/camera-girl-pink.jpg";
@@ -44,7 +46,7 @@ const ld = {
   <section class="hero tone-cream" data-anim>
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1>Nhạc bản quyền cho <em>mọi</em> video</h1>
+        <h1>Nhạc bản quyền cho <em>video</em> của bạn</h1>
         <p class="lead">
           Giấy phép trực tiếp từ Epidemic Sound. Không trả thêm tiền tác quyền.
         </p>
@@ -89,13 +91,13 @@ const ld = {
     <div class="wrap">
       <h2 class="section-title">Bạn dùng nhạc cho <em>việc gì</em>?</h2>
       <div class="paths">
-        <a class="path path-wide" href="/doanh-nghiep/">
+        <a class="path" href="/doanh-nghiep/">
           <div class="media">
             <Image
               src={businessImg}
               alt="Ảnh cắt ghép: hai bàn tay cầm bảng clapper quay phim trên nền cam"
               widths={[480, 800, 1200]}
-              sizes="(max-width: 760px) 100vw, 680px"
+              sizes="(max-width: 760px) 100vw, 600px"
             />
           </div>
           <h3>Đài truyền hình, agency, thương hiệu</h3>
@@ -107,7 +109,7 @@ const ld = {
               src={creatorImg}
               alt="Ảnh cắt ghép: cô gái cầm máy ảnh trên nền hồng và vàng"
               widths={[400, 700, 1000]}
-              sizes="(max-width: 760px) 100vw, 480px"
+              sizes="(max-width: 760px) 100vw, 600px"
             />
           </div>
           <h3>YouTuber, TikToker, podcaster</h3>
@@ -128,7 +130,7 @@ const ld = {
   <VideoGrid
     id="ai-moi"
     title="Tính năng <em>AI</em> mới"
-    text="Tải video lên là có bản nháp nhạc nền. Đổi tâm trạng, thể loại của bài nhạc chỉ với vài cú bấm."
+    text="Studio làm nhạc nền khớp với video của bạn. Adapt đổi tâm trạng hoặc thể loại của bài nhạc."
     videos={AI_VIDEOS.slice(0, 3)}
     more={[{ href: "/video/", label: "Xem tất cả video" }]}
     tone="dark"
@@ -137,8 +139,8 @@ const ld = {
   <Cta
     tone="pink"
     title="Thử nhạc trên <em>chính</em> video của bạn"
-    text="Gửi link video, nhận lại bản có nhạc Epidemic Sound. Miễn phí."
-    primary={{ href: "/lien-he/#thu-nhac", label: "Gửi video thử nhạc" }}
+    text="Gửi link video qua email, chúng tôi gửi lại bản có nhạc Epidemic Sound. Miễn phí."
+    primary={{ href: trialMail, label: "Gửi email kèm link video" }}
     secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
   >
     <Mosaic slot="media" />
@@ -150,7 +152,7 @@ const ld = {
     position: relative;
     overflow: hidden;
     isolation: isolate;
-    padding-block: 96px 112px;
+    padding-block: 80px 96px;
   }
   .hero-grid {
     position: relative;
@@ -225,12 +227,12 @@ const ld = {
 
   .section-title {
     max-width: 20ch;
-    margin-bottom: 40px;
+    margin-bottom: 28px;
   }
   .paths {
     display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: 40px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
     align-items: start;
   }
   .path {
@@ -238,11 +240,11 @@ const ld = {
     text-decoration: none;
   }
   .path .media {
-    aspect-ratio: 4 / 5;
-    margin-bottom: 22px;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 16px;
   }
-  .path-wide .media {
-    aspect-ratio: 4 / 3;
+  .path h3 {
+    margin-bottom: 4px;
   }
   .path:hover h3 {
     text-decoration: underline;
@@ -280,11 +282,11 @@ const ld = {
     }
     .paths {
       grid-template-columns: minmax(0, 1fr);
-      gap: 56px;
+      gap: 24px;
     }
-    .path .media,
-    .path-wide .media {
-      aspect-ratio: 4 / 3;
+    .path .media {
+      aspect-ratio: 2 / 1;
+      margin-bottom: 12px;
     }
   }
 </style>

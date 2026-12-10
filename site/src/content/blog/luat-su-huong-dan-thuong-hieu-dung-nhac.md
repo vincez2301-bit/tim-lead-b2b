@@ -80,7 +80,7 @@ Vi phạm bản quyền thuộc loại trách nhiệm nghiêm ngặt (strict lia
 
 "Với một thương hiệu hay bất kỳ doanh nghiệp nào, nghĩ rằng mình quá nhỏ để lọt vào mắt ai đó nhìn chung không phải là cách nghĩ an toàn," Robert nói. "Nhiều khách hàng của tôi bất ngờ khi bị kiện, vì họ nói 'Chúng tôi làm gì có tiền'. Nhưng bạn sẽ phải chứng minh điều đó với bên khởi kiện, rồi vẫn phải trả một khoản tiền và thuê luật sư giúp mình qua quá trình đó.
 
-"Giả sử bạn có mặt trên mười nền tảng, và làm đúng mọi thứ về bản quyền trên chín nền tảng. Nhưng trên nền tảng còn lại, bạn có khá nhiều nội dung vi phạm bản quyền của người khác. Như vậy vẫn là không tuân thủ."
+"Giả sử bạn có mặt trên mười nền tảng, và làm đúng toàn bộ về bản quyền trên chín nền tảng. Nhưng trên nền tảng còn lại, bạn có khá nhiều nội dung vi phạm bản quyền của người khác. Như vậy vẫn là không tuân thủ."
 
 Robert chia sẻ từ kinh nghiệm của mình: "Gần như lúc nào làm thủ tục xin quyền từ trước cũng đỡ tốn kém hơn là xử lý sau khi sự đã rồi, với một người đang bực bội."
 
@@ -88,13 +88,13 @@ Robert chia sẻ từ kinh nghiệm của mình: "Gần như lúc nào làm th�
 
 ## 6. Tìm nhà cung cấp nhạc "một cửa" lo luôn chuyện cấp phép
 
-Hợp tác với nhà cung cấp nhạc có [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) bao gồm mọi quyền sẽ giúp bạn tiết kiệm thời gian, tiền bạc và đỡ đau đầu. Robert giải thích lợi ích của cách này.
+Hợp tác với nhà cung cấp nhạc có [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) bao gồm đủ quyền sẽ giúp bạn tiết kiệm thời gian, tiền bạc và đỡ đau đầu. Robert giải thích lợi ích của cách này.
 
-"Theo dõi nội dung nào có quyền gì, với điều khoản gì, là việc rất lớn [với một doanh nghiệp]. Nếu bạn bỏ được việc đó nhờ một giấy phép bao trọn, bạn đã giảm chi phí quản lý xuống mức thấp nhất, chưa kể chi phí pháp lý nếu có sự cố. Đó là lợi thế rất lớn. [...] Càng có được một nguồn thống nhất, lo trọn mọi thứ, thì càng tốt."
+"Theo dõi nội dung nào có quyền gì, với điều khoản gì, là việc rất lớn [với một doanh nghiệp]. Nếu bạn bỏ được việc đó nhờ một giấy phép bao trọn, bạn đã giảm chi phí quản lý xuống mức thấp nhất, chưa kể chi phí pháp lý nếu có sự cố. Đó là lợi thế rất lớn. [...] Càng có được một nguồn thống nhất, lo trọn tất cả, thì càng tốt."
 
 ## 7. Giấy phép của Epidemic Sound loại bỏ rủi ro và thủ tục rườm rà
 
-Nhạc của Epidemic Sound không thuộc tổ chức quản lý tập thể quyền tác giả nào. Khi được hỏi về giấy phép của Epidemic Sound, Robert nói: "Tôi đã giới thiệu Epidemic Sound cho một số khách hàng. Các bạn có mô hình cấp phép bao trọn, toàn cầu và vĩnh viễn. Có vẻ mô hình này loại bỏ được mọi rào cản mà khách hàng của tôi thường gặp khi xin giấy phép nhạc."
+Nhạc của Epidemic Sound không thuộc tổ chức quản lý tập thể quyền tác giả nào. Khi được hỏi về giấy phép của Epidemic Sound, Robert nói: "Tôi đã giới thiệu Epidemic Sound cho một số khách hàng. Các bạn có mô hình cấp phép bao trọn, toàn cầu và vĩnh viễn. Có vẻ mô hình này loại bỏ được những rào cản mà khách hàng của tôi thường gặp khi xin giấy phép nhạc."
 
 Dù pháp lý phức tạp, thương hiệu không nên ngừng thử nền tảng và định dạng mới để làm marketing. Điều thương hiệu cần là một giấy phép loại bỏ được rủi ro, để tập trung vào việc sáng tạo.
 
