@@ -39,7 +39,7 @@ Các tổ chức này thay mặt nhạc sĩ, nghệ sĩ và nhà xuất bản â
 
 Royalty-free không có nghĩa là bạn không phải làm việc với các tổ chức này, cũng không có nghĩa là hết lo. Sau này, chủ sở hữu quyền có thể rút quyền khỏi một số nhà cung cấp royalty-free, khiến nội dung đã đăng có dùng nhạc đó gặp rủi ro.
 
-Với mô hình [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) của Epidemic Sound, toàn bộ quyền đều đã được bao gồm. Epidemic Sound là chủ sở hữu quyền duy nhất, nên bạn không phải làm việc với bên thứ ba. Nội dung của bạn được cấp phép để dùng trên toàn cầu, [không chỉ dừng ở mức royalty-free](https://www.epidemicsound.com/blog/take-your-business-beyond-royalty-free/).
+Với mô hình [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) của Epidemic Sound, giấy phép đã gồm đủ các quyền. Epidemic Sound là chủ sở hữu quyền duy nhất, nên bạn không phải làm việc với bên thứ ba. Nội dung của bạn được cấp phép để dùng trên toàn cầu, [không chỉ dừng ở mức royalty-free](https://www.epidemicsound.com/blog/take-your-business-beyond-royalty-free/).
 
 ## 2. "Nhạc tạo bằng AI thì không có bản quyền"
 

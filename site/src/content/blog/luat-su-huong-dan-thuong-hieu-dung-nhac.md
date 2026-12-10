@@ -80,7 +80,7 @@ Vi phạm bản quyền thuộc loại trách nhiệm nghiêm ngặt (strict lia
 
 "Với một thương hiệu hay bất kỳ doanh nghiệp nào, nghĩ rằng mình quá nhỏ để lọt vào mắt ai đó nhìn chung không phải là cách nghĩ an toàn," Robert nói. "Nhiều khách hàng của tôi bất ngờ khi bị kiện, vì họ nói 'Chúng tôi làm gì có tiền'. Nhưng bạn sẽ phải chứng minh điều đó với bên khởi kiện, rồi vẫn phải trả một khoản tiền và thuê luật sư giúp mình qua quá trình đó.
 
-"Giả sử bạn có mặt trên mười nền tảng, và làm đúng toàn bộ về bản quyền trên chín nền tảng. Nhưng trên nền tảng còn lại, bạn có khá nhiều nội dung vi phạm bản quyền của người khác. Như vậy vẫn là không tuân thủ."
+"Giả sử bạn có mặt trên mười nền tảng, và làm đúng hết quy định bản quyền trên chín nền tảng. Nhưng trên nền tảng còn lại, bạn có khá nhiều nội dung vi phạm bản quyền của người khác. Như vậy vẫn là không tuân thủ."
 
 Robert chia sẻ từ kinh nghiệm của mình: "Gần như lúc nào làm thủ tục xin quyền từ trước cũng đỡ tốn kém hơn là xử lý sau khi sự đã rồi, với một người đang bực bội."
 
@@ -90,7 +90,7 @@ Robert chia sẻ từ kinh nghiệm của mình: "Gần như lúc nào làm th�
 
 Hợp tác với nhà cung cấp nhạc có [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) bao gồm đủ quyền sẽ giúp bạn tiết kiệm thời gian, tiền bạc và đỡ đau đầu. Robert giải thích lợi ích của cách này.
 
-"Theo dõi nội dung nào có quyền gì, với điều khoản gì, là việc rất lớn [với một doanh nghiệp]. Nếu bạn bỏ được việc đó nhờ một giấy phép bao trọn, bạn đã giảm chi phí quản lý xuống mức thấp nhất, chưa kể chi phí pháp lý nếu có sự cố. Đó là lợi thế rất lớn. [...] Càng có được một nguồn thống nhất, lo trọn tất cả, thì càng tốt."
+"Theo dõi nội dung nào có quyền gì, với điều khoản gì, là việc rất lớn [với một doanh nghiệp]. Nếu bạn bỏ được việc đó nhờ một giấy phép bao trọn, bạn đã giảm chi phí quản lý xuống mức thấp nhất, chưa kể chi phí pháp lý nếu có sự cố. Đó là lợi thế rất lớn. [...] Càng có được một nguồn thống nhất, lo trọn gói, thì càng tốt."
 
 ## 7. Giấy phép của Epidemic Sound loại bỏ rủi ro và thủ tục rườm rà
 

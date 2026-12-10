@@ -86,7 +86,7 @@ Quy định trên mạng xã hội vốn không dễ nắm. Bà Simonian kết l
 
 ### 1. Kiểm tra giấy phép thật kỹ
 
-Làm chiến dịch mạng xã hội cẩn thận như với truyền thông truyền thống. Kể cả một video trông có vẻ thường ngày nhưng quảng bá thương hiệu cũng có thể kéo theo trách nhiệm thương mại. "Giấy phép phải bao gồm cách dùng dự kiến, tất cả nền tảng và tất cả người tham gia", bà Simonian nói.
+Làm chiến dịch mạng xã hội cẩn thận như với truyền thông truyền thống. Kể cả một video trông có vẻ thường ngày nhưng quảng bá thương hiệu cũng có thể kéo theo trách nhiệm thương mại. "Giấy phép phải bao gồm cách dùng dự kiến, tất cả nền tảng và tất cả những người tham gia", bà Simonian nói.
 
 ### 2. Hiểu điều khoản của nền tảng
 

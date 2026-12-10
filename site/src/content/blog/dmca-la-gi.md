@@ -16,7 +16,7 @@ DMCA là một phần của luật bản quyền Mỹ, được thông qua năm 
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/05/using-a-laptop.webp" alt="Dùng máy tính xách tay" width="1920" height="1234" loading="lazy" decoding="async" />
 
-Nội dung có bản quyền nào cũng thuộc phạm vi của DMCA, trên tất cả website và nền tảng. Đó có thể là [Twitch](https://www.epidemicsound.com/blog/tag/twitch/), [YouTube](https://www.epidemicsound.com/blog/tag/youtube/), [Instagram](https://www.epidemicsound.com/blog/tag/instagram/), website của chính bạn hay bất cứ đâu khác. Đã đưa lên mạng là nằm trong tầm ngắm của DMCA. Nhiều người gắn DMCA với nhạc, vì [đợt gỡ nội dung hàng loạt trên Twitch năm 2020](https://www.epidemicsound.com/blog/twitch-streaming-and-music/), nhưng luật này áp dụng cả cho ảnh, video, văn bản và nhiều loại nội dung khác.
+Nội dung có bản quyền nào cũng thuộc phạm vi của DMCA, trên bất kỳ website hay nền tảng nào. Đó có thể là [Twitch](https://www.epidemicsound.com/blog/tag/twitch/), [YouTube](https://www.epidemicsound.com/blog/tag/youtube/), [Instagram](https://www.epidemicsound.com/blog/tag/instagram/), website của chính bạn hay bất cứ đâu khác. Đã đưa lên mạng là nằm trong tầm ngắm của DMCA. Nhiều người gắn DMCA với nhạc, vì [đợt gỡ nội dung hàng loạt trên Twitch năm 2020](https://www.epidemicsound.com/blog/twitch-streaming-and-music/), nhưng luật này áp dụng cả cho ảnh, video, văn bản và nhiều loại nội dung khác.
 
 ## DMCA chỉ áp dụng ở Mỹ?
 

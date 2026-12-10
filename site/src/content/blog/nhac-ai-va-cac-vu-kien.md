@@ -130,7 +130,7 @@ Nếu không sở hữu hay bảo hộ được bài nhạc doanh nghiệp đang
 
 ### Rủi ro vẫn còn
 
-Công nghệ và khung pháp lý thay đổi rất nhanh và trên diện rộng, khó theo kịp. Chừng nào các nền tảng tạo nhạc AI chưa có thỏa thuận cấp phép và trả tiền công bằng, chặt chẽ với chủ sở hữu quyền ở các bên, doanh nghiệp vẫn có thể gặp rủi ro khi dùng nhạc AI tạo ra mà không có giấy phép.
+Công nghệ và khung pháp lý thay đổi rất nhanh và trên diện rộng, khó theo kịp. Chừng nào các nền tảng tạo nhạc AI chưa có thỏa thuận cấp phép và trả tiền công bằng, chặt chẽ với các chủ sở hữu quyền, doanh nghiệp vẫn có thể gặp rủi ro khi dùng nhạc AI tạo ra mà không có giấy phép.
 
 ### Dùng nhạc trên mạng xã hội vẫn dễ gặp rắc rối
 

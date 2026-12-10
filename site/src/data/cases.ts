@@ -1,7 +1,7 @@
 // Câu chuyện khách hàng công khai trên epidemicsound.com/enterprise/success-stories (khách trên thế giới, không phải khách Việt Nam).
 // Chép đúng số liệu trong bài gốc; sửa số thì đọc lại bài gốc ở `url`. Đối chiếu lần cuối: 12/2026.
 // Ảnh: src/assets/img/cases/<id>.jpg, cắt 16:9 từ ảnh trong bài gốc (ảnh bìa video, hoặc ảnh đầu bài khi bài không có video).
-// Premier League chỉ dùng ảnh: video trong bài là bản nhạc PRESSURE!, website không phát nhạc.
+// Premier League, Rare Beauty: chưa có ảnh (video trong bài là bản nhạc / video dọc), nên không đưa lên khối có ảnh.
 export interface Case {
   id: string;
   name: string;
