@@ -160,8 +160,8 @@
 - Màu: mỗi mục một nền phẳng theo bảng màu đo trên epidemicsound.com (kem, trắng, be, xanh, hồng, vàng, xám đậm); lớp `.tone-*` đổi luôn màu chữ, nút, đường kẻ bên trong. Việt yêu cầu nên bỏ quy tắc "một màu nhấn" của `docs/tham-khao.md` cho phần nền mục; nút và liên kết vẫn đen/trắng.
 - Bỏ mục "Nghệ sĩ sáng tác cho Epidemic Sound" (component, dữ liệu, 6 ảnh).
 - Giảm giật: thanh menu nền đặc (bỏ hiệu ứng làm mờ phía sau, vốn tốn sức vẽ khi video đang chạy); bỏ hiệu ứng hiện dần khi cuộn; dải chữ chạy và ảnh trôi dừng khi ra khỏi màn hình.
-- [x] Long task lúc tải (CPU chậm 4 lần): máy tính 287 → 156 ms, điện thoại 365 → 131 ms (trước: bản trên Vercel; sau: bản build chạy thử trên máy cloud, vì Vercel chưa nhận bản mới).
-- [ ] Vercel chưa cập nhật khi push lên `website-es-vn` (bản trên link vẫn là đợt 10): Việt đặt Branch Tracking = `website-es-vn` rồi Redeploy.
-- [x] Lighthouse điện thoại: trang chủ 93, Doanh nghiệp 94, Nhà sáng tạo 95 (trước 95–96, giảm nhẹ vì font tiêu đề mới); CLS 0; trợ năng, SEO 100.
+- [x] Gộp `website-es-vn` vào `main` (Việt yêu cầu, 09/12/2026) để Vercel deploy bản chính từ `main`; lần gộp chỉ có `site/`, tài liệu, spec, không đụng Supabase hay app Bigfish. Từ nay sửa website: đẩy lên `website-es-vn` rồi gộp vào `main`.
+- [x] Long task lúc tải trên link Vercel (CPU chậm 4 lần): trước 287 ms (máy tính), 365 ms (điện thoại), đo 1 lần; sau, 4 lần đo: máy tính 119–393 ms, điện thoại 135–208 ms.
+- [x] Lighthouse điện thoại trên link Vercel: trang chủ 97, LCP 1,7 s, CLS 0; trợ năng, best practices, SEO 100. (Chạy thử trên máy cloud: trang chủ 93, Doanh nghiệp 94, Nhà sáng tạo 95.)
 - [x] Tương phản chữ trên mọi nền ≥ 6:1 (chuẩn tối thiểu 4,5:1); không tràn ngang ở 375/1280/1600 px trên 9 trang.
 - [ ] Độ mượt khi cuộn: máy cloud không đo được phần vẽ của card đồ hoạ; Việt kiểm tra trên máy thật.
