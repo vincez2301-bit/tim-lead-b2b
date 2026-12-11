@@ -351,7 +351,7 @@ export const SEGMENT_PRIORITY: Record<Segment, number> = { broadcaster: 40, mcn:
 const DEFAULT_CADENCE: CadenceStep[] = [
   { step: 1, day: 0, channel: "email", title: "Email mở lời" },
   { step: 2, day: 3, channel: "email", title: "Email theo dõi 1: nếu video bị claim thì sao" },
-  { step: 3, day: 7, channel: "email", title: "Email theo dõi 2: thử nhạc miễn phí trên video của khách" },
+  { step: 3, day: 7, channel: "email", title: "Email theo dõi 2: gợi ý nhạc theo nội dung" },
 ];
 
 export function getCadence(s: SettingsMap): CadenceStep[] {
@@ -771,7 +771,7 @@ export const PHASE_LABEL: Record<Phase, string> = {
 export const PHASE_HINT: Record<Phase, string> = {
   start: "Lead mới. Việc đầu tiên: gửi email mở lời.",
   outreach: "Đã gửi email mở lời, đang theo chuỗi email cho tới khi khách trả lời.",
-  talking: "Khách đã trả lời: hỏi nhu cầu, gửi minh hoạ nhạc, báo giá, chốt — đều qua email.",
+  talking: "Khách đã trả lời: hỏi nhu cầu, gửi nhạc gợi ý, báo giá, chốt. Tất cả qua email.",
   won: "Khách đã ký: chăm sóc và chốt gia hạn.",
   paused: "Khách từ chối hoặc chưa đúng lúc: liên hệ lại đúng hẹn.",
 };
@@ -785,7 +785,7 @@ export function phaseOf(stage: Stage): Phase {
 
 const STAGE_DEFAULT_ACTION: Partial<Record<Stage, string>> = {
   connected: "Hỏi nhu cầu (3 câu hỏi)",
-  meeting: "Gửi minh hoạ nhạc trên nội dung của khách",
+  meeting: "Gửi danh sách nhạc gợi ý",
   proposal: "Email theo dõi đề xuất",
   commit: "Gửi hợp đồng",
   nurture: "Liên hệ lại",

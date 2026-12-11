@@ -48,6 +48,7 @@ Mục tiêu:
 - [ ] Email bước 18 v9 xem trước được với khách thật; không hứa điều gì ngoài top-up.
 - [x] Email và PDF gửi khách không có chữ JOLT hay thuật ngữ bán hàng; chỉ có "Khuyên dùng", "Khởi đầu", "Mở rộng khi cần".
 - [ ] Trên điện thoại vẫn tạo được báo giá.
+- [x] (11/12/2026, Việt: không gửi lại video có nhạc cho khách) Mẫu v9 bỏ lời mời khách gửi video để ghép thử nhạc: bước 1 (P.S.), bước 3, bước 14 chỉ gửi danh sách bài nhạc gợi ý (link epidemicsound.com). Lịch v7 đổi tên và gợi ý bước 1, 3, 14; việc đang hẹn của deal còn mở đổi theo tên mới. Tiêu đề và nội dung gửi khách không còn gạch ngang dài (bước 15, 16, 18, 19 dùng "Đề xuất hợp tác giữa Epidemic Sound và {cong_ty}"). Bộ đang dùng còn nguyên v8 / lịch còn nguyên v6 thì tự nâng khi deploy, đã sửa thì bấm "Dùng bộ mới" ở Kho nội dung. *(Test SQL: không còn cụm thử nhạc, không gạch ngang dài, lịch v7, tự nâng và đổi tên việc đang hẹn.)*
 
 ## Không làm (lần này)
 - Ba phương án trở lên.

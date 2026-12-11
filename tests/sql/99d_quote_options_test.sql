@@ -78,8 +78,40 @@ select pg_temp.ok((
   select bool_and(a - 'version' = b - 'version')
   from (select t as a, ord from v9, jsonb_array_elements(v9.v) with ordinality x(t, ord)) x
   join (select t as b, ord from jsonb_array_elements(public.default_message_templates_v8()) with ordinality y(t, ord)) y using (ord)
-  where (a->>'step')::int <> 18
-), 'chỉ bước 18 thay đổi');
+  where (a->>'step')::int not in (1, 3, 4, 14, 15, 16, 18, 19)
+), 'chỉ các bước 1, 3, 4, 14, 15, 16, 18, 19 thay đổi');
+select pg_temp.ok((
+  select bool_and(t->>'body' !~* '(đường link một|gửi em đường link|thử nghiệm nhỏ|rút gọn 15|minh hoạ|minh họa|thử nhạc)')
+  from v9, jsonb_array_elements(v9.v) t
+), 'không còn lời mời gửi video để ghép thử nhạc');
+select pg_temp.ok((
+  select bool_and(t->>'subject' !~ '[–—]' and t->>'body' !~ '[–—]') from v9, jsonb_array_elements(v9.v) t
+), 'tiêu đề và nội dung gửi khách không có gạch ngang dài');
+select pg_temp.ok((
+  select bool_and(t->>'body' like '%P.S. Nếu {anh_chi} cho em biết loại nội dung {cong_ty}%nhạc gợi ý%')
+  from v9, jsonb_array_elements(v9.v) t where (t->>'step')::int = 1
+), 'bước 1: P.S. mời khách cho biết loại nội dung');
+select pg_temp.ok((
+  select count(*) = 5 and bool_and(t->>'body' like '%danh sách bài nhạc phù hợp%' and t->>'title' like 'Theo dõi 2: gợi ý nhạc theo nội dung%')
+  from v9, jsonb_array_elements(v9.v) t where (t->>'step')::int = 3
+), 'bước 3: gợi ý danh sách nhạc cho cả 5 nhóm khách');
+select pg_temp.ok((
+  select bool_and(t->>'subject' = 'Re: Đề xuất hợp tác giữa Epidemic Sound và {cong_ty}')
+  from v9, jsonb_array_elements(v9.v) t where (t->>'step')::int in (16, 18)
+), 'bước 16, 18 trả lời đúng tiêu đề bước 15');
+select pg_temp.ok((
+  select not (t->>'body' ~ '(^|[.!?] |\n)\{anh_chi\}') and t->>'body' like 'Kính gửi {xung_ho},%'
+  from v9, jsonb_array_elements(v9.v) t where (t->>'step')::int = 14
+), 'bước 14: không mở câu bằng {anh_chi}');
+
+-- Lịch v7.
+select pg_temp.ok((
+  select bool_and(coalesce(e->>'title', '') || coalesce(e->>'hint', '') !~* '(thử nhạc miễn phí|minh hoạ|gửi link video|1–2)')
+  from jsonb_array_elements(public.default_cadence_v7()) e
+), 'lịch v7 không còn bước thử nhạc');
+select pg_temp.ok((
+  select jsonb_array_length(public.default_cadence_v7()) = jsonb_array_length(public.default_cadence_v6())
+), 'lịch v7 đủ số bước như v6');
 select pg_temp.ok((
   select t->>'body' like '%top-up%' and t->>'body' like '%khuyên dùng%' and t->>'body' like 'Kính gửi {xung_ho},%'
      and t->>'body' like '%Trân trọng,%{chu_ky}' and t->>'body' !~* '(jolt|spiced|giảm rủi ro)'
@@ -95,6 +127,21 @@ select pg_temp.ok((select value = public.default_message_templates_v8() from pub
 update public.settings set value = jsonb_set(public.default_message_templates_v8(), '{0,body}', '"Kính gửi {xung_ho}, nội dung tự viết"')
  where key = 'message_templates';
 select pg_temp.ok(not public.upgrade_templates_v9(), 'không thay khi đã sửa');
+
+-- Tự nâng lịch v6 → v7 (chưa sửa), đổi tên việc đang hẹn của deal còn mở; giữ nguyên nếu đã sửa.
+insert into public.companies (id, name) values ('00000000-0000-0000-0000-00000000f9c1', 'Cty lịch v7');
+insert into public.deals (id, company_id, stage, next_action, next_action_at) values
+  ('00000000-0000-0000-0000-00000000d9c1', '00000000-0000-0000-0000-00000000f9c1', 'outreach',
+   'Email theo dõi 2: thử nhạc miễn phí trên video của khách', current_date);
+update public.settings set value = public.default_cadence_v6() where key = 'cadence';
+select pg_temp.ok(public.upgrade_cadence_v7(), 'nâng lịch khi còn nguyên v6');
+select pg_temp.ok((select value = public.default_cadence_v7() from public.settings where key = 'cadence'), 'đang dùng lịch v7');
+select pg_temp.ok((select value = public.default_cadence_v6() from public.settings where key = 'cadence_backup_v6'), 'sao lưu lịch v6');
+select pg_temp.ok((select next_action = 'Email theo dõi 2: gợi ý nhạc theo nội dung' from public.deals where id = '00000000-0000-0000-0000-00000000d9c1'),
+  'việc đang hẹn đổi theo tên bước mới');
+select pg_temp.ok(not public.upgrade_cadence_v7(), 'không thay khi lịch không còn nguyên v6');
+select pg_temp.ok(not has_function_privilege('authenticated', 'public.upgrade_cadence_v7()', 'execute')
+  and not has_function_privilege('authenticated', 'public.rename_next_actions_v7()', 'execute'), 'người dùng không gọi hàm nâng cấp');
 
 rollback;
 \o

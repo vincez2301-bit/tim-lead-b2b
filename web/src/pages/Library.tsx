@@ -224,8 +224,10 @@ export function EmailLibraryPage() {
           <div>
             <strong>{draft7 ? "Đang xem trước bộ email mẫu mới (v9) — chưa áp dụng" : "Có bộ email mẫu mới (v9)"}</strong>
             <div className="small muted">
-              Như bộ v8, riêng email bước 18 (trả lời băn khoăn) viết lại: nhắc phương án khuyên dùng, phương án khởi đầu và mua
-              thêm (top-up) khi cần mở rộng giữa kỳ. Bộ đang dùng được sao lưu; email đã gửi và lịch hẹn không đổi.
+              Như bộ v8, thêm: bỏ lời mời khách gửi video để ghép thử nhạc (bước 1, 3, 14 chỉ gửi danh sách nhạc gợi ý), bỏ gạch
+              ngang dài trong tiêu đề email, email bước 18 (trả lời băn khoăn) nhắc phương án khuyên dùng, phương án khởi đầu và mua
+              thêm (top-up) khi cần mở rộng giữa kỳ. Bộ đang dùng được sao lưu. Email đã gửi không đổi, việc đang hẹn đổi theo tên
+              bước mới.
             </div>
           </div>
           <div className="row">
@@ -233,7 +235,7 @@ export function EmailLibraryPage() {
               type="button"
               onClick={async () => {
                 if (draft7) return setDraft7(null);
-                const [t, c] = await Promise.all([supabase.rpc("default_message_templates_v9"), supabase.rpc("default_cadence_v6")]);
+                const [t, c] = await Promise.all([supabase.rpc("default_message_templates_v9"), supabase.rpc("default_cadence_v7")]);
                 if (t.error || c.error) setMsg({ kind: "error", text: (t.error ?? c.error)!.message });
                 else setDraft7({ templates: getTemplates({ message_templates: t.data }), cadence: getCadence({ cadence: c.data }) });
               }}
