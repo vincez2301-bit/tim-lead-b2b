@@ -1,5 +1,7 @@
 # 004 — Email mẫu hấp dẫn hơn, đủ thông tin để khách hiểu Epidemic Sound
 
+> **Cập nhật 11/12/2026:** bỏ lời mời khách gửi video để ghép thử nhạc (Việt không kiểm soát được nơi khách đăng video đã có nhạc, có thể bị kỷ luật). Các bước này chỉ gửi danh sách bài nhạc gợi ý (link epidemicsound.com). Xem mẫu email v9 và lịch v7 (spec 007).
+
 - **Trạng thái:** Đã xong (2026-11-10) <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
