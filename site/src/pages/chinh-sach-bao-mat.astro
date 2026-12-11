@@ -1,0 +1,103 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../data/site";
+
+const updated = "11/12/2026";
+---
+
+<Base
+  title="Chính sách bảo mật"
+  description="Website Epidemic Sound Việt Nam thu thập thông tin gì, dùng vào việc gì và quyền của bạn."
+>
+  <section class="section">
+    <div class="wrap prose">
+      <h1>Chính sách bảo mật</h1>
+      <p class="small muted">Cập nhật: {updated}</p>
+
+      <p>
+        Website này giới thiệu sản phẩm của Epidemic Sound tới khách hàng tại Việt Nam. Chính sách dưới đây giải thích thông tin
+        nào được thu thập, dùng vào việc gì và quyền của bạn, theo Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân.
+      </p>
+      <p>
+        Khi bạn đăng ký hoặc dùng dịch vụ trên epidemicsound.com, việc xử lý dữ liệu tuân theo{" "}
+        <a href={SITE.privacyUrl} rel="noopener">Chính sách quyền riêng tư chính thức của Epidemic Sound</a>.
+      </p>
+
+      <h2>1. Thông tin được thu thập</h2>
+      <p>
+        Website không có form, không yêu cầu đăng nhập và không lưu thông tin của bạn. Website không dùng cookie theo dõi, không
+        gắn công cụ quảng cáo hay đo lường hành vi người dùng.
+      </p>
+      <p>
+        Khi bạn chủ động nhắn cho chúng tôi qua email hoặc Zalo, chúng tôi nhận những gì bạn gửi: tên, thông tin liên hệ, đơn vị,
+        nhu cầu.
+      </p>
+
+      <h2>2. Mục đích sử dụng</h2>
+      <ul>
+        <li>Trả lời, tư vấn và gửi thông tin về dịch vụ bạn quan tâm.</li>
+        <li>Chăm sóc khách hàng sau khi bạn trở thành khách hàng của Epidemic Sound.</li>
+        <li>
+          Giữ email đăng ký danh sách chờ nhạc cho cửa hàng để liên hệ bạn khi đủ số lượng đăng ký. Bạn có thể yêu cầu rút tên khỏi
+          danh sách bất cứ lúc nào.
+        </li>
+      </ul>
+      <p>Thông tin của bạn không được bán hay cho bên thứ ba dùng vào mục đích tiếp thị của họ.</p>
+
+      <h2>3. Lưu trữ</h2>
+      <p>
+        Thư và tin nhắn nằm trong hộp thư công việc của đội ngũ Epidemic Sound phụ trách thị trường Việt Nam. Dịch vụ email có thể
+        đặt máy chủ ở ngoài Việt Nam. Thông tin được giữ trong thời gian cần thiết để tư vấn và chăm sóc khách hàng, và được xoá khi
+        bạn yêu cầu hoặc khi không còn cần thiết.
+      </p>
+      <p>
+        Video trên website được phát qua YouTube (Google) ở chế độ hạn chế cookie. Video chỉ tải khi bạn bấm xem. Khi đó, YouTube
+        có thể ghi nhận địa chỉ IP và đặt cookie theo chính sách của Google.
+      </p>
+
+      <h2>4. Quyền của bạn</h2>
+      <p>Bạn có quyền:</p>
+      <ul>
+        <li>được biết, truy cập và yêu cầu chỉnh sửa thông tin của mình;</li>
+        <li>rút lại sự đồng ý, yêu cầu xoá hoặc hạn chế xử lý thông tin;</li>
+        <li>phản đối việc dùng thông tin để gửi thông tin tiếp thị;</li>
+        <li>khiếu nại theo quy định của pháp luật Việt Nam.</li>
+      </ul>
+      <p>
+        Để thực hiện các quyền trên, bạn gửi email tới <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. Chúng tôi
+        phản hồi trong thời hạn pháp luật quy định.
+      </p>
+
+      <h2>5. Thay đổi chính sách</h2>
+      <p>Chính sách có thể được cập nhật khi website thay đổi cách thu thập thông tin. Ngày cập nhật mới nhất ghi ở đầu trang.</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .prose {
+    max-width: 780px;
+  }
+  .prose h1 {
+    margin-bottom: 8px;
+  }
+  .prose h2 {
+    font-size: 1.35rem;
+    margin-top: 40px;
+    margin-bottom: 12px;
+  }
+  .prose ul {
+    padding-left: 22px;
+  }
+  .prose li + li {
+    margin-top: 6px;
+  }
+  .prose a {
+    color: var(--fg);
+    font-weight: 550;
+  }
+  .prose p,
+  .prose li {
+    color: var(--muted);
+  }
+</style>

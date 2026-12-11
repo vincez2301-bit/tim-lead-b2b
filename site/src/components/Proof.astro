@@ -1,0 +1,64 @@
+---
+// Một kết quả khách hàng đặt ngay dưới phần giới thiệu từng nhóm khách. Bấm để mở bài gốc.
+import { getCase } from "../data/cases";
+
+interface Props {
+  id: string;
+  color: "green" | "orange" | "pink" | "yellow" | "blue";
+}
+const { id, color } = Astro.props;
+const c = getCase(id);
+---
+
+<a class:list={["proof", `c-${color}`]} href={c.url} rel="noopener">
+  <span class="metric">{c.metric}</span>
+  <span class="body">
+    <span class="text">{c.text}</span>
+    <span class="who"><strong>{c.name}</strong>, {c.sector}</span>
+  </span>
+</a>
+
+<style>
+  .proof {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 20px;
+    align-items: center;
+    margin-top: 32px;
+    padding: 16px 20px;
+    color: #121212;
+    text-decoration: none;
+  }
+  .metric {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 1.2vw + 1.1rem, 2.4rem);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+  .body {
+    display: grid;
+    gap: 6px;
+    line-height: 1.45;
+  }
+  .who {
+    font-size: 0.9rem;
+  }
+  .who strong::after {
+    content: " ↗";
+  }
+  .proof:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (max-width: 560px) {
+    .proof {
+      gap: 14px;
+      padding: 14px 16px;
+    }
+    .body {
+      font-size: 0.95rem;
+    }
+  }
+</style>

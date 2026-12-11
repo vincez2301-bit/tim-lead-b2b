@@ -1,0 +1,13 @@
+---
+import { getCollection } from "astro:content";
+import BlogList from "../../../components/BlogList.astro";
+import type { Topic } from "../../../data/blog";
+
+export async function getStaticPaths() {
+  const topics = new Set((await getCollection("blog")).map((p) => p.data.topic));
+  return [...topics].map((topic) => ({ params: { topic } }));
+}
+const topic = Astro.params.topic as Topic;
+---
+
+<BlogList topic={topic} />

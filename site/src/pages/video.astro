@@ -1,0 +1,64 @@
+---
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import VideoGrid from "../components/VideoGrid.astro";
+import { AI_VIDEOS, CHANNEL_URL, CREATE_ANYWAY, CREATE_ANYWAY_URL, MADE_IT, MADE_IT_URL } from "../data/videos";
+---
+
+<Base
+  title="Video"
+  description="Video từ kênh YouTube của Epidemic Sound: tính năng AI mới (Studio, Adapt, trợ lý AI, Voices), loạt phim Create it Anyway và chiến dịch I Made It Anyway."
+>
+  <section class="hero tone-cream">
+    <div class="wrap">
+      <h1>Video</h1>
+      <p class="lead">Video từ kênh YouTube của Epidemic Sound: tính năng AI mới, loạt phim Create it Anyway và chiến dịch I Made It Anyway.</p>
+      <p class="note">Video bằng tiếng Anh, phụ đề tự bật và chuyển sang tiếng Việt nếu YouTube hỗ trợ.</p>
+    </div>
+  </section>
+
+  <VideoGrid
+    cols={4}
+    id="tinh-nang-ai"
+    title="Tính năng <em>AI</em> mới"
+    text="Làm nhạc nền khớp với video, đổi cảm xúc bài nhạc, tìm nhạc bằng trợ lý AI và lồng tiếng bằng AI."
+    tone="dark"
+    videos={AI_VIDEOS}
+    more={[{ href: CHANNEL_URL, label: "Kênh YouTube Epidemic Sound" }]}
+  />
+
+  <VideoGrid
+    cols={4}
+    id="create-it-anyway"
+    title="Create it Anyway"
+    text="Loạt phim ngắn về các nhà sáng tạo khắp thế giới: lúc họ muốn bỏ cuộc và lý do họ vẫn tiếp tục."
+    videos={CREATE_ANYWAY}
+    more={[{ href: CREATE_ANYWAY_URL, label: "Xem cả loạt trên YouTube" }]}
+    tone="white"
+  />
+
+  <VideoGrid
+    cols={4}
+    id="i-made-it-anyway"
+    title="I Made It Anyway"
+    text="Chiến dịch 2026: các nhà sáng tạo nhìn lại một năm làm nội dung và những video họ vẫn làm xong dù gặp khó khăn."
+    videos={MADE_IT}
+    more={[{ href: MADE_IT_URL, label: "Xem cả danh sách trên YouTube" }]}
+    tone="tan"
+  />
+
+  <Cta tone="pink" title="Muốn dùng nhạc Epidemic Sound cho <em>video của bạn</em>?" text="Đội ngũ tại Việt Nam sẽ tư vấn gói phù hợp với bạn." />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 16px;
+  }
+  .hero .lead {
+    max-width: 48ch;
+  }
+  .note {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+</style>

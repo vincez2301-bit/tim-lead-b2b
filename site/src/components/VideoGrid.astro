@@ -1,0 +1,82 @@
+---
+import VideoCard from "./VideoCard.astro";
+import type { Video } from "../data/videos";
+
+import type { Tone } from "../data/tone";
+interface Props {
+  id: string;
+  title: string;
+  text?: string;
+  videos: Video[];
+  more?: { href: string; label: string }[];
+  tone?: Tone;
+  /** Số cột trên máy tính: 3 (mặc định) hoặc 4 cho danh sách dài để gọn trong một màn hình. */
+  cols?: 3 | 4;
+}
+const { id, title, text, videos, more, tone, cols = 3 } = Astro.props;
+---
+
+<section class:list={["section", { tight: cols === 4 }, tone && `tone-${tone}`]} aria-labelledby={id}>
+  <div class="wrap">
+    <div class="vhead">
+      <div>
+        <h2 id={id} set:html={title} />
+        {text && <p class="lead">{text}</p>}
+      </div>
+      {more && (
+        <div class="vmore">
+          {more.map((m) => <a class="link" href={m.href} rel={m.href.startsWith("http") ? "noopener" : undefined}>{m.label}</a>)}
+        </div>
+      )}
+    </div>
+    <ul class:list={["vgrid strip", { four: cols === 4 }]}>{videos.map((v) => <VideoCard {...v} />)}</ul>
+  </div>
+</section>
+
+<style>
+  .vhead {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .vhead h2 {
+    margin: 0;
+  }
+  .vmore {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    flex-shrink: 0;
+  }
+  .vhead .lead {
+    margin: 8px 0 0;
+    max-width: 52ch;
+  }
+  .vgrid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 20px;
+  }
+  .vgrid.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 12px;
+  }
+  @media (max-width: 900px) {
+    .vgrid,
+    .vgrid.four {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 760px) {
+    .vhead {
+      flex-direction: column;
+      align-items: start;
+      gap: 10px;
+    }
+  }
+</style>

@@ -1,0 +1,265 @@
+---
+// Nhạc phát tại cửa hàng (in-store music): chưa bán tại Việt Nam, chỉ nhận đăng ký danh sách chờ qua email.
+// Nội dung dịch từ epidemicsound.com/instore/instore-music. Không hứa ngày ra mắt, đối tác lắp đặt hay giá.
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import Marquee from "../components/Marquee.astro";
+import { SITE } from "../data/site";
+import heroImg from "../assets/img/instore-cocktail-orange.jpg";
+
+const body = [
+  "Tên thương hiệu:",
+  "Số cửa hàng:",
+  "Thành phố:",
+  "Loại hình (bán lẻ, nhà hàng, cà phê, khách sạn, phòng tập, spa...):",
+  "Người liên hệ, số điện thoại:",
+  "",
+].join("\n");
+const waitlistMail = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(
+  "Danh sách chờ: nhạc cho cửa hàng",
+)}&body=${encodeURIComponent(body)}`;
+
+const venues = ["Cửa hàng bán lẻ", "Nhà hàng", "Quán cà phê", "Khách sạn", "Văn phòng", "Phòng tập", "Spa"];
+
+const benefits = [
+  {
+    title: "Tiết kiệm chi phí",
+    text: "Nhạc royalty-free đã gồm giấy phép, giúp bạn chủ động ngân sách.",
+  },
+  {
+    title: "Nhạc gốc, chất lượng cao",
+    text: "Tạo không khí riêng cho thương hiệu ở từng không gian.",
+  },
+  {
+    title: "Yên tâm về giấy phép",
+    text: "Giấy phép đã gồm quyền biểu diễn công cộng, không phát sinh phí ẩn.",
+  },
+];
+
+const stats = [
+  { value: "40.000+", label: "doanh nghiệp trên thế giới dùng nhạc nền của Epidemic Sound" },
+  { value: "55.000+", label: "bài nhạc gốc cho nhiều không gian khác nhau" },
+];
+
+const faqs = [
+  {
+    q: "Có thể mở nhạc từ ứng dụng nghe nhạc cá nhân tại cửa hàng không?",
+    a: "Không. Tài khoản nghe nhạc cá nhân chỉ dùng cho mục đích cá nhân, không gồm quyền phát nhạc tại nơi kinh doanh.",
+  },
+  {
+    q: "Vì sao cửa hàng cần giấy phép nhạc riêng?",
+    a: "Phát nhạc ở nơi kinh doanh cần quyền biểu diễn công cộng. Giấy phép của Epidemic Sound đã gồm quyền này.",
+  },
+  {
+    q: "Nhạc của Epidemic Sound đến từ đâu?",
+    a: "Epidemic Sound sở hữu 100% bản quyền các bài nhạc, gồm cả bản ghi âm và phần sáng tác. Vì vậy một giấy phép là đủ.",
+  },
+  {
+    q: "Khi nào tôi được liên hệ?",
+    a: "Khi đủ số lượng đăng ký, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ từng đơn vị để tư vấn. Chi phí tuỳ theo số cửa hàng và nhu cầu của bạn.",
+  },
+];
+---
+
+<Base
+  title="Nhạc cho cửa hàng"
+  description="Nhạc nền có giấy phép cho cửa hàng, nhà hàng, quán cà phê, khách sạn, phòng tập và spa. Đăng ký danh sách chờ, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ khi đủ số lượng."
+>
+  <section class="hero tone-cream">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Danh sách chờ</span>
+        <h1>Nhạc bản quyền cho <em>cửa hàng</em> của bạn</h1>
+        <p class="lead">
+          Nhạc nền cho cửa hàng, nhà hàng, khách sạn, phòng tập. Giấy phép đã gồm quyền biểu diễn công cộng.
+        </p>
+        <p class="muted">Đăng ký danh sách chờ. Khi đủ số lượng, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ bạn.</p>
+        <div class="actions">
+          <a class="btn" href={waitlistMail}>Đăng ký danh sách chờ</a>
+          <a class="link" href="#hoi-dap">Câu hỏi thường gặp</a>
+        </div>
+      </div>
+      <div class="media hero-media">
+        <Image
+          src={heroImg}
+          alt="Ảnh của Epidemic Sound: ly nước chanh trên mặt bàn đá xanh đậm, nền cam"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <Marquee label="Phù hợp cho" tone="yellow" items={venues} />
+
+  <section class="section tone-dark">
+    <div class="wrap why">
+      <div>
+        <h2>Nhạc nền cho <em>không gian</em> kinh doanh</h2>
+        <dl class="stats">
+          {
+            stats.map((s) => (
+              <div>
+                <dt>{s.label}</dt>
+                <dd>{s.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <p class="small muted">Nguồn: epidemicsound.com</p>
+      </div>
+      <ul class="rule-list">
+        {
+          benefits.map((b) => (
+            <li>
+              <h3>{b.title}</h3>
+              <p>{b.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section tone-white" id="hoi-dap">
+    <div class="wrap qa-grid">
+      <h2>Câu hỏi <em>thường gặp</em></h2>
+      <div class="qa">
+        {
+          faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    tone="pink"
+    title="Tham gia <em>danh sách chờ</em>"
+    text="Vui lòng ghi rõ tên thương hiệu, số cửa hàng, thành phố và loại hình kinh doanh."
+    primary={{ href: waitlistMail, label: "Gửi email đăng ký" }}
+    secondary={{ href: "/doanh-nghiep/", label: "Nhạc cho video doanh nghiệp" }}
+  />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 80px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 14ch;
+  }
+  .hero .muted {
+    margin: 0 0 4px;
+    max-width: 52ch;
+  }
+  .hero-media {
+    aspect-ratio: 1 / 1;
+  }
+  .why,
+  .qa-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+    align-items: start;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 32px 0 0;
+  }
+  .stats div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+  }
+  .stats dd {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 2.4vw + 1.1rem, 3.3rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .stats dt {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    max-width: 22ch;
+  }
+  .why .small {
+    margin: 20px 0 0;
+  }
+  .qa details {
+    border-top: 1px solid var(--line);
+  }
+  .qa details:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  .qa summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 56px;
+    padding-block: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  .qa summary::-webkit-details-marker {
+    display: none;
+  }
+  .qa summary::after {
+    content: "+";
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+  .qa details[open] summary::after {
+    content: "−";
+  }
+  .qa details p {
+    margin: 0 0 16px;
+    max-width: 60ch;
+    color: var(--muted);
+  }
+  @media (max-width: 900px) {
+    .hero-grid,
+    .why,
+    .qa-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 32px;
+    }
+    .hero-media {
+      aspect-ratio: 16 / 9;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 28px 32px;
+    }
+    .hero-grid,
+    .why,
+    .qa-grid {
+      gap: 24px;
+    }
+    .stats {
+      margin-top: 20px;
+    }
+  }
+</style>

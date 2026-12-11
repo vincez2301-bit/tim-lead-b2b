@@ -1,0 +1,279 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { SITE } from "../data/site";
+import introImg from "../assets/img/camcorder-blue.jpg";
+import ToolsGraphic from "../components/ToolsGraphic.astro";
+import VideoGrid from "../components/VideoGrid.astro";
+import { AI_VIDEOS } from "../data/videos";
+
+const platforms = ["YouTube", "TikTok", "Facebook", "Instagram"];
+
+const faqs = [
+  {
+    q: "Huỷ gói thì video đã đăng có bị claim không?",
+    a: "Không. Video đăng khi gói còn hiệu lực được dùng nhạc vĩnh viễn.",
+  },
+  { q: "Video kiếm tiền có phải trả thêm không?", a: "Không. Bạn chỉ trả phí gói." },
+  { q: "Dùng nhạc cho quảng cáo được không?", a: "Được, từ gói Pro trở lên." },
+  { q: "Nhạc có phải do AI tạo ra không?", a: "Không. Tất cả đều do nghệ sĩ sáng tác." },
+];
+---
+
+<Base
+  title="Dành cho nhà sáng tạo"
+  description="Nhạc bản quyền cho YouTuber, TikToker, podcaster tại Việt Nam: hơn 55.000 bản nhạc, 250.000 hiệu ứng âm thanh, kết nối kênh để tránh bị claim."
+>
+  <section class="hero tone-cream">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Cho nhà sáng tạo</span>
+        <h1>Làm video hay hơn, không lo <em>bị claim</em></h1>
+        <p class="lead">55.000 bản nhạc, 250.000 hiệu ứng âm thanh. Tải không giới hạn.</p>
+        <div class="actions">
+          <a class="btn" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
+          <a class="link" href="/bang-gia/#ca-nhan">Xem bảng giá</a>
+        </div>
+      </div>
+      <div class="media hero-media">
+        <Image
+          src={introImg}
+          alt="Ảnh cắt ghép: người đàn ông đội mũ cầm máy quay cầm tay, trên nền xanh dương và cam"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight steps-band tone-white" aria-labelledby="ba-buoc">
+    <div class="wrap">
+      <h2 id="ba-buoc" class="visually-hidden">Bắt đầu với 3 bước</h2>
+      <ol class="flow">
+        <li class="step c-yellow">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>Đăng ký dùng thử</h3>
+          <span class="badge">Miễn phí</span>
+        </li>
+        <li class="step c-blue">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>Kết nối kênh</h3>
+          <ul class="chips">{platforms.map((p) => <li>{p}</li>)}</ul>
+        </li>
+        <li class="step c-green">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>Đăng video</h3>
+          <span class="badge"><span class="tick" aria-hidden="true"></span>Không bị claim</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <VideoGrid
+    id="ai-moi"
+    title="Tính năng <em>AI</em> mới"
+    text="Studio tự làm nhạc nền khớp với từng cảnh trong video. Adapt đổi cảm xúc hoặc thể loại của một bài nhạc."
+    videos={AI_VIDEOS.slice(0, 3)}
+    more={[{ href: "/video/", label: "Xem tất cả video" }]}
+    tone="dark"
+  />
+
+  <ToolsGraphic tone="blue" title="Tìm và chỉnh nhạc <em>nhanh hơn</em>" />
+
+  <section class="section tone-tan" id="cau-hoi">
+    <div class="wrap">
+      <h2>Câu hỏi của nhà sáng tạo</h2>
+      <dl class="qa">
+        {
+          faqs.map((f) => (
+            <div>
+              <dt>{f.q}</dt>
+              <dd>{f.a}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <a class="link" href="/cau-hoi-thuong-gap/">Xem tất cả câu hỏi</a>
+    </div>
+  </section>
+
+  <Cta
+    tone="pink"
+    title="Dùng thử <em>miễn phí</em> 30 ngày"
+    text="Công ty hoặc MCN cần nhiều tài khoản? Liên hệ để được tư vấn."
+    primary={{ href: SITE.creatorUrl, label: "Dùng thử miễn phí", external: true }}
+    secondary={{ href: "/lien-he/", label: "Nhận tư vấn" }}
+  />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 72px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 17ch;
+  }
+  .hero-media {
+    aspect-ratio: 1 / 1;
+  }
+  .flow {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+  }
+  .step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 28px 28px 32px;
+    min-height: 220px;
+  }
+  .step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -24px;
+    width: 20px;
+    height: 20px;
+    border-top: 3px solid var(--fg);
+    border-right: 3px solid var(--fg);
+    transform: translateY(-50%) rotate(45deg);
+    z-index: 1;
+  }
+  .num {
+    font-size: 4rem;
+    font-weight: 600;
+    line-height: 0.9;
+    letter-spacing: -0.06em;
+  }
+  .step h3 {
+    margin: auto 0 0;
+    font-size: 1.35rem;
+    letter-spacing: -0.02em;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background: var(--fg);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: var(--ui-radius);
+  }
+  .tick {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--c-green);
+    position: relative;
+  }
+  .tick::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid var(--fg);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  .chips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .chips li {
+    padding: 4px 10px;
+    background: #fff;
+    color: var(--fg);
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: var(--ui-radius);
+  }
+  .qa {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 56px;
+    margin: 36px 0 28px;
+  }
+  .qa dt {
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  .qa dd {
+    margin: 0;
+    color: var(--muted);
+    max-width: 52ch;
+  }
+  @media (max-width: 900px) {
+    .hero-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+    .hero-media {
+      aspect-ratio: 4 / 3;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 32px 56px;
+    }
+    .flow,
+    .qa {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    /* Điện thoại: mỗi bước một hàng ngang (số bên trái), cả ba bước gọn trong một màn hình. */
+    .step {
+      min-height: 0;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      grid-template-rows: auto auto;
+      column-gap: 18px;
+      row-gap: 8px;
+      align-items: center;
+      padding: 18px 20px;
+    }
+    .num {
+      grid-row: span 2;
+      font-size: 3rem;
+    }
+    .step h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+    .step > :not(.num) {
+      grid-column: 2;
+    }
+    .flow {
+      gap: 24px;
+    }
+    .step:not(:last-child)::after {
+      top: auto;
+      bottom: -22px;
+      right: 50%;
+      transform: translateX(50%) rotate(135deg);
+    }
+  }
+</style>

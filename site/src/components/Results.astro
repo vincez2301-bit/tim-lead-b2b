@@ -1,0 +1,102 @@
+---
+// Kết quả khách hàng doanh nghiệp: mỗi ô có ảnh hoặc video thật trong bài gốc, số liệu và tên khách.
+// Máy tính: một hàng 4 ô. Điện thoại: vuốt ngang.
+import CaseMedia from "./CaseMedia.astro";
+import { getCase } from "../data/cases";
+import type { Tone } from "../data/tone";
+
+interface Props {
+  ids?: string[];
+  tone?: Tone;
+}
+const { ids = ["img-singapore", "attn", "eternal-group", "fabfitfun"], tone } = Astro.props;
+const items = ids.map(getCase);
+---
+
+<section class:list={["section", tone && `tone-${tone}`]} aria-labelledby="ket-qua">
+  <div class="wrap">
+    <div class="results-head">
+      <h2 id="ket-qua">Kết quả <em>thực tế</em> từ khách hàng</h2>
+      <p class="muted">Số liệu do chính khách hàng chia sẻ. Bấm vào tên để đọc bài gốc.</p>
+    </div>
+    <ul class="results strip">
+      {
+        items.map((c) => (
+          <li class="result">
+            <CaseMedia id={c.id} />
+            <p class="metric">{c.metric}</p>
+            <p class="text">{c.text}</p>
+            <p class="who">
+              <a href={c.url} rel="noopener"><strong>{c.name}</strong></a>
+              <span>{c.sector}</span>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .results-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 12px 40px;
+    margin-bottom: 28px;
+  }
+  .results-head h2 {
+    margin: 0;
+  }
+  .results-head p {
+    margin: 0;
+    max-width: 44ch;
+  }
+  .results {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .result {
+    min-width: 0;
+  }
+  .metric {
+    margin: 18px 0 6px;
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 1vw + 1.3rem, 2.4rem);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .text {
+    margin: 0;
+    line-height: 1.45;
+  }
+  .who {
+    margin: 10px 0 0;
+    display: grid;
+    gap: 2px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .who a {
+    color: var(--fg);
+    text-decoration: none;
+  }
+  .who strong::after {
+    content: " ↗";
+  }
+  .who a:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (max-width: 1000px) and (min-width: 761px) {
+    .results {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>

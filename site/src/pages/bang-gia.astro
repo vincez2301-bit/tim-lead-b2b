@@ -1,0 +1,196 @@
+---
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { BUSINESS, CREDITS, PERSONAL, PRICING_SOURCE, PRICING_UPDATED, type Plan } from "../data/pricing";
+
+const groups: { id: string; title: string; lead: string; plans: Plan[] }[] = [
+  { id: "ca-nhan", title: "Cá nhân", lead: "Cho YouTuber, TikToker, podcaster, freelancer.", plans: PERSONAL },
+  { id: "doanh-nghiep", title: "Doanh nghiệp", lead: "Cho thương hiệu, agency, đài truyền hình.", plans: BUSINESS },
+];
+const colors = ["yellow", "blue", "green"] as const;
+---
+
+<Base
+  title="Bảng giá"
+  description="Bảng giá các gói Epidemic Sound: Creator, Pro, Pro Plus cho cá nhân và Business, Business Plus, Enterprise cho doanh nghiệp. Nhạc bản quyền, không bị claim, không bị tắt tiếng."
+>
+  <section class="hero tone-cream">
+    <div class="wrap">
+      <h1>Bảng giá</h1>
+      <p class="lead">Gói nào cũng tải nhạc không giới hạn. Video dùng nhạc Epidemic Sound không bị claim hay tắt tiếng.</p>
+      <nav class="jump" aria-label="Chọn nhóm gói">
+        {groups.map((g) => <a class="chip" href={`#${g.id}`}>{g.title}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  {
+    groups.map((g, gi) => (
+      <section class:list={["section tight", gi === 1 ? "tone-tan" : "tone-white"]} id={g.id}>
+        <div class="wrap">
+          <div class="group-head">
+            <h2>{g.title}</h2>
+            <p class="muted">{g.lead}</p>
+          </div>
+          <ul class="plans strip">
+            {g.plans.map((p, i) => (
+              <li class="plan">
+                <div class:list={["plan-head", `c-${colors[i]}`]}>
+                  <h3>{p.name}</h3>
+                  <p class="price">{p.price}</p>
+                  <p class="billed">{p.billed}</p>
+                </div>
+                <div class="plan-body">
+                  <p>{p.for}</p>
+                  {p.intro && <p class="intro">{p.intro}</p>}
+                  <ul class="checks">
+                    {p.features.map((f) => (
+                      <li>{f}</li>
+                    ))}
+                  </ul>
+                  {p.cta === "trial" ? (
+                    <a class="btn" href={PRICING_SOURCE} rel="noopener">
+                      Dùng thử 30 ngày
+                    </a>
+                  ) : (
+                    <a class="btn" href="/lien-he/">
+                      Nhận tư vấn
+                    </a>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="section tight">
+    <div class="wrap notes">
+      <p>{CREDITS}</p>
+      <p class="small muted">
+        Giá tham khảo theo <a href={PRICING_SOURCE} rel="noopener">epidemicsound.com/pricing</a>, cập nhật ngày {PRICING_UPDATED}. Thanh toán theo năm rẻ hơn tới 60% so với theo tháng.
+        Giá thực tế có thể khác tuỳ khu vực và sẽ hiện khi bạn đăng ký.
+      </p>
+    </div>
+  </section>
+
+  <Cta tone="pink" title="Chưa biết <em>chọn gói nào</em>?" text="Đội ngũ tại Việt Nam sẽ giúp bạn chọn gói phù hợp." />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 40px;
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+  }
+  .chip {
+    border: 1px solid var(--fg);
+    border-radius: 999px;
+    padding: 10px 18px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    color: var(--fg);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .chip:hover {
+    background: var(--fg);
+    color: var(--on-fg);
+  }
+  .group-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 20px;
+  }
+  .group-head h2,
+  .group-head p {
+    margin: 0;
+  }
+  .plans {
+    --strip-w: 86%;
+    list-style: none;
+    margin: 20px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .plan {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--ui-radius);
+    overflow: hidden;
+  }
+  .plan-head {
+    padding: 18px 20px;
+  }
+  .plan-head h3 {
+    margin: 0 0 6px;
+  }
+  .price {
+    font-size: clamp(1.6rem, 1vw + 1.1rem, 2.1rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  .billed {
+    margin: 4px 0 0;
+    font-size: 0.92rem;
+  }
+  .plan-body {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    font-size: 0.95rem;
+  }
+  .plan-body p {
+    margin: 0;
+  }
+  .intro {
+    font-weight: 600;
+  }
+  .plan-body .checks {
+    margin: 0 0 6px;
+  }
+  .plan-body .checks :global(li) {
+    margin-bottom: 4px;
+  }
+  .plan-body .btn {
+    margin-top: auto;
+    align-self: flex-start;
+  }
+  .notes {
+    max-width: 760px;
+  }
+  .notes p + p {
+    margin-top: 12px;
+  }
+  @media (max-width: 900px) and (min-width: 761px) {
+    .plans {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 760px) {
+    .plan-head {
+      padding: 14px 16px;
+    }
+    .plan-body {
+      padding: 14px 16px 16px;
+      gap: 8px;
+      font-size: 0.92rem;
+    }
+  }
+</style>

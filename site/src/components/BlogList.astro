@@ -1,0 +1,114 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Cta from "./Cta.astro";
+import PostCard from "./PostCard.astro";
+import TopicNav from "./TopicNav.astro";
+import { PER_PAGE, TOPICS, type Topic } from "../data/blog";
+
+interface Props {
+  topic?: Topic;
+  page?: number;
+}
+const { topic, page = 1 } = Astro.props;
+const all = (await getCollection("blog")).sort(
+  (a, b) => +(b.data.updated ?? b.data.date) - +(a.data.updated ?? a.data.date),
+);
+const counts: Partial<Record<Topic, number>> = {};
+for (const p of all) counts[p.data.topic] = (counts[p.data.topic] ?? 0) + 1;
+const posts = topic ? all.filter((p) => p.data.topic === topic) : all;
+const pages = Math.max(1, Math.ceil(posts.length / PER_PAGE));
+const shown = posts.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const base = topic ? `/blog/chu-de/${topic}/` : "/blog/";
+const href = (n: number) => (n === 1 ? base : `${base}trang/${n}/`);
+const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang ${page})` : "");
+---
+
+<Base
+  title={title}
+  description="Bài viết về nhạc bản quyền, cấp phép, YouTube và làm nội dung, dịch từ blog Epidemic Sound."
+>
+  <section class="hero tone-cream">
+    <div class="wrap">
+      <h1>{topic ? TOPICS[topic] : "Blog"}</h1>
+      <p class="lead">Kiến thức về nhạc bản quyền, cấp phép, YouTube và làm nội dung, dịch từ blog của Epidemic Sound.</p>
+      <TopicNav counts={counts} current={topic} />
+    </div>
+  </section>
+
+  <section class="section tight tone-white">
+    <div class="wrap">
+      {shown.length ? <ul class="grid">{shown.map((p) => <PostCard post={p} />)}</ul> : <p class="muted">Chưa có bài.</p>}
+      {
+        pages > 1 && (
+          <nav class="pager" aria-label="Phân trang">
+            {page > 1 ? <a class="step" href={href(page - 1)} rel="prev">Trước</a> : <span class="step" />}
+            <ol>
+              {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
+                <li>{n === page ? <span aria-current="page">{n}</span> : <a href={href(n)}>{n}</a>}</li>
+              ))}
+            </ol>
+            {page < pages ? <a class="step" href={href(page + 1)} rel="next">Sau</a> : <span class="step" />}
+          </nav>
+        )
+      }
+    </div>
+  </section>
+
+  <Cta tone="pink" title="Cần nhạc bản quyền cho <em>video</em>?" text="Nhắn cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp." />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 24px;
+  }
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 24px;
+  }
+  .pager {
+    margin-top: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+  .pager ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 4px;
+  }
+  .pager a,
+  .pager span[aria-current] {
+    display: inline-grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 8px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .pager span[aria-current] {
+    background: var(--fg);
+    color: var(--on-fg);
+  }
+  .pager .step {
+    min-width: 64px;
+  }
+  @media (max-width: 900px) {
+    .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 600px) {
+    .grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

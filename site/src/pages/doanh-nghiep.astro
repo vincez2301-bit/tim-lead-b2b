@@ -1,0 +1,196 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import Marquee from "../components/Marquee.astro";
+import Showreel from "../components/Showreel.astro";
+import Proof from "../components/Proof.astro";
+import CaseMedia from "../components/CaseMedia.astro";
+import { SITE } from "../data/site";
+import introImg from "../assets/img/tv-rainbow-sky.jpg";
+
+// Ba nhóm khách, mỗi nhóm một mục: ảnh hoặc video thật của khách hàng + quyền lợi + số liệu từ bài gốc.
+const segments = [
+  {
+    id: "dai-truyen-hinh",
+    tone: "blue" as const,
+    title: "Đài truyền hình và OTT",
+    intro: "Giấy phép đã gồm quyền phát sóng, không cần báo cáo từng bài.",
+    points: [
+      "Sở hữu 100% bản quyền, phát sóng toàn cầu",
+      "Không cần làm cue sheet",
+      "Nhạc cho tin tức, thể thao, gameshow, trailer",
+      "Plugin cho Premiere Pro, Audition, DaVinci Resolve",
+    ],
+    proof: "img-singapore",
+    color: "green" as const,
+  },
+  {
+    id: "agency",
+    tone: "white" as const,
+    title: "Agency và đơn vị sản xuất",
+    intro: "Một giấy phép dùng cho dự án của nhiều khách hàng.",
+    points: ["Dùng một bài cho nhiều chiến dịch", "Tìm nhạc tương tự bài tham khảo", "Chỉnh độ dài, tách stems"],
+    proof: "attn",
+    color: "yellow" as const,
+  },
+  {
+    id: "thuong-hieu",
+    tone: "tan" as const,
+    title: "Thương hiệu",
+    intro: "Giữ âm thanh thương hiệu đồng nhất, kể cả trong video của KOL.",
+    points: ["Dùng được cho chiến dịch với KOL, KOC", "Soundproof kiểm tra nhạc có nguy cơ vi phạm bản quyền", "Một đầu mối lo toàn bộ giấy phép nhạc"],
+    proof: "eternal-group",
+    color: "pink" as const,
+  },
+];
+
+const support = [
+  { title: "Người phụ trách tài khoản riêng" },
+  { title: "Chọn nhạc theo từng chiến dịch" },
+  { title: "Kiểm tra nội dung cũ bằng Soundproof" },
+];
+---
+
+<Base
+  title="Cho doanh nghiệp"
+  description="Giấy phép nhạc Epidemic Sound cho đài truyền hình, OTT, agency và thương hiệu tại Việt Nam. Một giấy phép dùng cho tất cả các kênh, phát hành toàn cầu."
+>
+  <section class="hero tone-cream">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Cho doanh nghiệp</span>
+        <h1>Một giấy phép cho <em>tất cả</em> các kênh</h1>
+        <p class="lead">Từ mạng xã hội, quảng cáo đến truyền hình, OTT và sự kiện.</p>
+        <div class="actions">
+          <a class="btn" href="/lien-he/">Nhận tư vấn</a>
+          <a class="link" href="/bang-gia/#doanh-nghiep">Xem bảng giá</a>
+        </div>
+      </div>
+      <div class="media hero-media">
+        <Image
+          src={introImg}
+          alt="Ảnh cắt ghép: chiếc tivi phát ra dải màu cầu vồng dưới bầu trời có mây và chim"
+          widths={[480, 760, 1100]}
+          sizes="(max-width: 900px) 100vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <Marquee
+    label="Nơi phát hành"
+    tone="yellow"
+    items={["Mạng xã hội", "Quảng cáo", "Phát sóng", "OTT", "Sự kiện", "Nội dung KOL", "Podcast"]}
+  />
+
+  <Showreel frames="business" tone="dark" title="Showreel 2026" text="Nhạc Epidemic Sound trong quảng cáo, thể thao và nội dung thương hiệu trên toàn cầu." />
+
+  {
+    segments.map((g, i) => (
+      <section class:list={["section", `tone-${g.tone}`]} id={g.id}>
+        <div class:list={["wrap seg", { flip: i % 2 === 1 }]}>
+          <CaseMedia id={g.proof} sizes="(max-width: 900px) 100vw, 560px" />
+          <div>
+            <h2>{g.title}</h2>
+            <p class="lead">{g.intro}</p>
+            <ul class="checks">{g.points.map((p) => <li>{p}</li>)}</ul>
+            <Proof id={g.proof} color={g.color} />
+          </div>
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="section tone-pink">
+    <div class="wrap support">
+      <h2>Sau khi <em>ký hợp đồng</em></h2>
+      <ul class="rule-list">
+        {
+          support.map((s) => (
+            <li>
+              <h3>{s.title}</h3>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <Cta
+    tone="dark"
+    title="Cho chúng tôi biết <em>nhu cầu</em> của bạn"
+    text="Chi phí tuỳ theo lượng nội dung bạn sản xuất. Gửi email cho đội ngũ tại Việt Nam để được tư vấn gói phù hợp."
+  />
+</Base>
+
+<style>
+  .hero {
+    padding-block: 56px 80px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 14ch;
+  }
+  .hero-media {
+    aspect-ratio: 1 / 1;
+  }
+  .seg {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: center;
+  }
+  .seg.flip > :global(.case-media) {
+    order: 2;
+  }
+  .seg h2 {
+    margin-bottom: 8px;
+  }
+  .seg .lead {
+    margin: 0 0 16px;
+  }
+  .seg .checks {
+    margin-bottom: 0;
+  }
+  .seg :global(.proof) {
+    margin-top: 24px;
+  }
+  .note {
+    margin-top: 20px;
+  }
+  .support {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+  }
+  @media (max-width: 900px) {
+    .hero-grid,
+    .seg,
+    .support {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+    .hero-media {
+      aspect-ratio: 4 / 3;
+    }
+    .seg {
+      gap: 20px;
+    }
+    .seg.flip > :global(.case-media) {
+      order: 0;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      padding-block: 32px 56px;
+    }
+  }
+</style>

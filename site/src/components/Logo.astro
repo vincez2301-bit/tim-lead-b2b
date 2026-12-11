@@ -1,0 +1,27 @@
+---
+// Logo Epidemic Sound (vector hoá từ file Việt gửi). variant: horizontal | stacked | mark. Màu theo `color` của chữ.
+import horizontal from "../assets/logo-horizontal.svg?raw";
+import stacked from "../assets/logo-stacked.svg?raw";
+import mark from "../assets/mark.svg?raw";
+
+interface Props {
+  variant?: "horizontal" | "stacked" | "mark";
+  class?: string;
+  label?: string;
+}
+const { variant = "horizontal", class: cls = "", label = "Epidemic Sound" } = Astro.props;
+const svg = { horizontal, stacked, mark }[variant].replace("<svg ", '<svg aria-hidden="true" focusable="false" ');
+---
+
+<span class:list={["logo", `logo-${variant}`, cls]} role="img" aria-label={label} set:html={svg} />
+
+<style>
+  .logo {
+    display: inline-block;
+    line-height: 0;
+  }
+  .logo :global(svg) {
+    height: 100%;
+    width: auto;
+  }
+</style>

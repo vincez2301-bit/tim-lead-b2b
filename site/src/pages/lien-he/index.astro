@@ -1,0 +1,68 @@
+---
+// Liên hệ: khách gửi email thẳng cho đội ngũ Việt Nam (hoặc Zalo khi có số). Không form, không mẫu soạn sẵn.
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../data/site";
+
+const mail = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent("Liên hệ Epidemic Sound")}`;
+---
+
+<Base
+  title="Liên hệ tư vấn"
+  description="Gửi email cho đội ngũ Epidemic Sound tại Việt Nam để được tư vấn gói nhạc bản quyền cho doanh nghiệp."
+>
+  <section class="section contact">
+    <div class="wrap">
+      <h1>Liên hệ</h1>
+      <p class="lead">Gửi email cho đội ngũ Epidemic Sound tại Việt Nam.</p>
+      <p class="email"><a href={mail}>{SITE.contactEmail}</a></p>
+      <p class="tips">Vui lòng ghi rõ tên đơn vị, kênh phát hành và số video mỗi tháng để được tư vấn gói phù hợp.</p>
+      <div class="actions">
+        <a class="btn" href={mail}>Gửi email</a>
+        {SITE.zaloUrl && <a class="link" href={SITE.zaloUrl} rel="noopener">Nhắn Zalo</a>}
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight tone-white">
+    <div class="wrap creator">
+      <h2>Bạn là nhà sáng tạo cá nhân?</h2>
+      <p class="muted">Bạn có thể đăng ký và dùng thử ngay trên epidemicsound.com.</p>
+      <a class="link" href={SITE.creatorUrl} rel="noopener">Dùng thử miễn phí</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .contact h1 {
+    margin-bottom: 12px;
+  }
+  .email {
+    margin: 28px 0 20px;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.4vw + 0.9rem, 2.6rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+  .email a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+  }
+  .tips {
+    margin: 0 0 28px;
+    max-width: 60ch;
+    color: var(--muted);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+  }
+  .creator h2 {
+    font-size: 1.35rem;
+    margin: 0 0 8px;
+  }
+  .creator p {
+    margin: 0 0 16px;
+  }
+</style>

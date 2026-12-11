@@ -1,0 +1,15 @@
+---
+import { getCollection } from "astro:content";
+import BlogList from "../../../../../components/BlogList.astro";
+import { PER_PAGE, type Topic } from "../../../../../data/blog";
+
+export async function getStaticPaths() {
+  const counts = new Map<string, number>();
+  for (const p of await getCollection("blog")) counts.set(p.data.topic, (counts.get(p.data.topic) ?? 0) + 1);
+  return [...counts].flatMap(([topic, c]) =>
+    Array.from({ length: Math.max(0, Math.ceil(c / PER_PAGE) - 1) }, (_, i) => ({ params: { topic, page: String(i + 2) } })),
+  );
+}
+---
+
+<BlogList topic={Astro.params.topic as Topic} page={Number(Astro.params.page)} />

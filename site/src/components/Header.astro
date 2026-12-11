@@ -1,0 +1,156 @@
+---
+import Logo from "./Logo.astro";
+import { NAV } from "../data/site";
+const path = Astro.url.pathname.replace(/\/?$/, "/");
+---
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="/" class="brand" aria-label="Epidemic Sound Việt Nam, về trang chủ">
+      <Logo class="brand-logo" />
+      <span class="brand-tag" aria-hidden="true">Việt Nam</span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      {NAV.map((n) => <a href={n.href} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
+      <a href="/lien-he/" class="btn nav-cta" aria-current={path === "/lien-he/" ? "page" : undefined}>Nhận tư vấn</a>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Mở menu"><span></span><span></span></summary>
+      <div class="menu-panel">
+        {NAV.map((n) => <a href={n.href} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
+        <a href="/lien-he/" class="btn">Nhận tư vấn</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 68px;
+  }
+  .brand {
+    display: flex;
+    gap: 12px;
+    min-height: 44px;
+    align-items: center;
+    text-decoration: none;
+  }
+  .brand :global(.brand-logo) {
+    height: 21px;
+  }
+  .brand-tag {
+    padding-left: 12px;
+    border-left: 1px solid var(--line);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav a:not(.btn) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
+    text-decoration: none;
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 0.97rem;
+    color: var(--muted);
+    transition: color 0.18s ease;
+  }
+  .nav a:not(.btn):hover,
+  .nav a:not(.btn)[aria-current="page"] {
+    color: var(--fg);
+  }
+  .nav a:not(.btn)[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+  }
+  .nav-cta {
+    min-height: 44px;
+    margin-left: 12px;
+    padding: 0 18px;
+    font-size: 0.95rem;
+  }
+  .menu {
+    display: none;
+  }
+  .menu summary {
+    list-style: none;
+    cursor: pointer;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-content: center;
+    gap: 6px;
+  }
+  .menu summary::-webkit-details-marker {
+    display: none;
+  }
+  .menu summary span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--fg);
+    transition: transform 0.18s ease;
+  }
+  .menu[open] summary span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+  .menu[open] summary span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+  .menu-panel {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    padding: 8px var(--gutter) 24px;
+    display: grid;
+  }
+  .menu-panel a:not(.btn) {
+    display: flex;
+    align-items: center;
+    min-height: 52px;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  .menu-panel .btn {
+    margin-top: 20px;
+  }
+  /* 7 mục menu: dưới 1200px chuyển sang nút menu để không xuống dòng. */
+  @media (max-width: 1200px) {
+    .nav {
+      display: none;
+    }
+    .menu {
+      display: block;
+    }
+  }
+  @media (max-width: 380px) {
+    .brand :global(.brand-logo) {
+      height: 18px;
+    }
+  }
+</style>

@@ -1,0 +1,241 @@
+---
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { SITE } from "../data/site";
+
+// Tóm tắt từ thông tin công khai trên epidemicsound.com (trang Pricing, Business, YouTube).
+// Kiểm tra lại khi Epidemic Sound đổi gói hoặc điều khoản.
+type Qa = { q: string; a: string };
+const groups: { id: string; title: string; items: Qa[] }[] = [
+  {
+    id: "ban-quyen",
+    title: "Bản quyền và tiền tác quyền",
+    items: [
+      {
+        q: "Ngoài phí gói, có phải trả thêm tiền tác quyền khi dùng nhạc không?",
+        a: `<p>Không. Epidemic Sound sở hữu 100% bản quyền kho nhạc và từ năm 2009 không làm việc qua tổ chức quản lý tập thể quyền tác giả nào. Giấy phép được cấp trực tiếp, đã gồm các quyền cần thiết, nên bạn chỉ trả phí gói. Đăng hay kiếm tiền từ nội dung không phát sinh thêm chi phí.</p>
+<p>Với đài truyền hình và doanh nghiệp lớn, phạm vi sử dụng được ghi rõ trong hợp đồng.</p>`,
+      },
+      {
+        q: "Nhạc có phải do AI tạo ra không?",
+        a: `<p>Không. Nhạc do nghệ sĩ sáng tác và thu âm. Epidemic Sound làm việc trực tiếp với nghệ sĩ ở nhiều nước, trong đó có những người từng đoạt giải Grammy. Công cụ AI chỉ dùng để tìm và chỉnh nhạc có sẵn trong kho, như cắt độ dài hay tách lớp nhạc.</p>`,
+      },
+      {
+        q: "Dùng nhạc cho quảng cáo được không?",
+        a: `<p>Được, với gói Pro, Pro Plus hoặc gói doanh nghiệp. Xem <a href="/bang-gia/">bảng giá</a>.</p>`,
+      },
+    ],
+  },
+  {
+    id: "kenh-va-claim",
+    title: "Kênh và claim bản quyền",
+    items: [
+      {
+        q: "Làm sao để video không bị claim trên YouTube, Facebook, TikTok?",
+        a: `<p>Sau khi đăng ký, bạn kết nối kênh với tài khoản Epidemic Sound (bước này gọi là safelist). Video dùng nhạc Epidemic Sound trên kênh đã kết nối được cấp phép đầy đủ. Nếu vẫn bị claim, bạn có thể gỡ claim trong tài khoản hoặc liên hệ đội hỗ trợ.</p>`,
+      },
+      {
+        q: "Hết hạn hoặc huỷ gói thì nội dung đã đăng có bị ảnh hưởng không?",
+        a: `<p>Không. Video đăng khi gói còn hiệu lực được dùng nhạc vĩnh viễn. Hết hạn thì bạn không dùng nhạc cho video mới được nữa, trừ khi đăng ký lại.</p>`,
+      },
+    ],
+  },
+  {
+    id: "tu-van",
+    title: "Tư vấn",
+    items: [
+      {
+        q: "Chi phí cho doanh nghiệp tính thế nào?",
+        a: `<p>Gói Business có giá công khai. Gói Business Plus và Enterprise được báo giá theo lượng nội dung bạn sản xuất và phát hành. Xem <a href="/bang-gia/#doanh-nghiep">bảng giá</a> hoặc <a href="/lien-he/">nhắn cho chúng tôi</a> để được tư vấn.</p>`,
+      },
+      {
+        q: "Doanh nghiệp, cơ quan, trường học muốn dùng thì làm thế nào?",
+        a: `<p><a href="/lien-he/">Gửi email</a> cho đội ngũ Epidemic Sound tại Việt Nam để được tư vấn gói phù hợp.</p>`,
+      },
+      {
+        q: "Nhà sáng tạo đăng ký ở đâu?",
+        a: `<p>Đăng ký trên <a href="${SITE.creatorUrl}" rel="noopener">epidemicsound.com</a>, có 30 ngày dùng thử miễn phí.</p>`,
+      },
+    ],
+  },
+  {
+    id: "dieu-khoan",
+    title: "Điều khoản",
+    items: [
+      {
+        q: "Đọc điều khoản sử dụng đầy đủ ở đâu?",
+        a: `<p>Điều khoản chính thức có tại <a href="${SITE.legalUrl}" rel="noopener">epidemicsound.com/policy/v2/legal</a>. Trang này chỉ tóm tắt bằng tiếng Việt cho dễ hiểu. Nếu có khác biệt, điều khoản chính thức và hợp đồng đã ký là căn cứ.</p>`,
+      },
+    ],
+  },
+];
+
+const strip = (html: string) =>
+  html
+    .replace(/<li>/g, "• ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .replace(/ ([,.;:])/g, "$1")
+    .trim();
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: groups.flatMap((g) =>
+    g.items.map((it) => ({
+      "@type": "Question",
+      name: it.q,
+      acceptedAnswer: { "@type": "Answer", text: strip(it.a) },
+    })),
+  ),
+};
+---
+
+<Base
+  title="Câu hỏi thường gặp"
+  description="Giải đáp về bản quyền, tiền tác quyền và claim YouTube khi dùng nhạc Epidemic Sound tại Việt Nam."
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+
+  <section class="intro">
+    <div class="wrap">
+      <h1>Câu hỏi thường gặp</h1>
+      <p class="lead">Những điều khách hàng tại Việt Nam hay hỏi trước khi dùng Epidemic Sound.</p>
+      <nav class="jump" aria-label="Chủ đề">
+        {groups.map((g) => <a href={`#${g.id}`}>{g.title}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  {
+    groups.map((g, i) => (
+      <section class:list={["section", "tight", { surface: i % 2 === 1 }]} id={g.id}>
+        <div class="wrap group">
+          <h2>{g.title}</h2>
+          <div class="qa">
+            {g.items.map((it) => (
+              <details>
+                <summary>
+                  <h3>{it.q}</h3>
+                </summary>
+                <div class="answer" set:html={it.a} />
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    ))
+  }
+
+  <div class="wrap">
+    <p class="small muted note">
+      Thông tin tóm tắt từ website Epidemic Sound, cập nhật tháng 12/2026.
+    </p>
+  </div>
+
+  <Cta tone="pink" />
+</Base>
+
+<style>
+  .intro {
+    padding-block: 56px 48px;
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 28px;
+    margin-top: 28px;
+  }
+  .jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 550;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-decoration-thickness: 2px;
+  }
+  .jump a:hover {
+    text-decoration-color: currentColor;
+  }
+  .group {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .group h2 {
+    position: sticky;
+    top: 110px;
+    font-size: clamp(1.6rem, 1.2vw + 1rem, 2.1rem);
+  }
+  /* Câu hỏi thu gọn, bấm để mở câu trả lời: mỗi nhóm gọn trong một màn hình. */
+  .qa details {
+    border-top: 1px solid var(--line);
+  }
+  .qa details:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  .qa summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 56px;
+    padding-block: 12px;
+    cursor: pointer;
+    list-style: none;
+  }
+  .qa summary::-webkit-details-marker {
+    display: none;
+  }
+  .qa summary::after {
+    content: "+";
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+  .qa details[open] summary::after {
+    content: "−";
+  }
+  .qa summary:focus-visible {
+    outline: 2px solid var(--fg);
+    outline-offset: 2px;
+  }
+  .qa h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+  .qa summary:hover h3 {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .answer {
+    padding-bottom: 20px;
+    color: var(--muted);
+  }
+  .answer :global(p:last-child),
+  .answer :global(ul:last-child) {
+    margin-bottom: 0;
+  }
+  .answer :global(a) {
+    color: var(--fg);
+    font-weight: 550;
+  }
+  .answer :global(strong) {
+    color: var(--fg);
+    font-weight: 600;
+  }
+  .note {
+    margin: 40px 0 0;
+  }
+  @media (max-width: 900px) {
+    .group {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+    }
+    .group h2 {
+      position: static;
+    }
+  }
+</style>
