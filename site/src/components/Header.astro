@@ -68,6 +68,7 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
     min-height: 44px;
     padding: 0 12px;
     text-decoration: none;
+    white-space: nowrap;
     font-weight: 500;
     font-size: 0.97rem;
     color: var(--muted);
@@ -138,7 +139,8 @@ const path = Astro.url.pathname.replace(/\/?$/, "/");
   .menu-panel .btn {
     margin-top: 20px;
   }
-  @media (max-width: 900px) {
+  /* 7 mục menu: dưới 1200px chuyển sang nút menu để không xuống dòng. */
+  @media (max-width: 1200px) {
     .nav {
       display: none;
     }

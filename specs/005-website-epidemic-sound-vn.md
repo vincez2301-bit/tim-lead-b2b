@@ -184,3 +184,12 @@
 - [x] Bản build không còn "thử nhạc", "link video", "gửi lại"; không còn "–" hay "—" ở các trang (kể cả blog).
 - [x] Mỗi mục trang chủ và Liên hệ vẫn gọn một màn hình ở 1280×800 và 390×844; không tràn ngang.
 
+
+## Đợt 15: nhạc cho cửa hàng (danh sách chờ)
+Người dùng muốn giới thiệu nhạc phát tại cửa hàng (in-store music) và cho khách đăng ký danh sách chờ trước, đủ số lượng mới liên hệ.
+- [x] Trang `/nhac-cho-cua-hang/`: nội dung dịch từ trang in-store của epidemicsound.com, ảnh của Epidemic Sound (không ảnh stock).
+- [x] Đăng ký bằng email (mailto) với tiêu đề cố định "Danh sách chờ: nhạc cho cửa hàng" để dễ lọc trong hộp thư. Không có form, không lưu dữ liệu trên website.
+- [x] Không hứa ngày ra mắt, giá, đối tác lắp đặt tại Việt Nam. Không nêu tên ứng dụng nghe nhạc hay tổ chức quản lý quyền.
+- [x] Menu thêm mục "Cửa hàng" (dưới 1200px chuyển sang nút menu), trang chủ có dòng dẫn tới trang.
+- [x] Chính sách bảo mật thêm mục đích giữ email danh sách chờ, `/llms.txt` thêm trang.
+- [x] Mỗi mục gọn trong một màn hình (1280×800, 1366×768, 390×844), không tràn ngang.

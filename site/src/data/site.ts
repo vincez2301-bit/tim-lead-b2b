@@ -20,6 +20,7 @@ export const SITE = {
 export const NAV = [
   { href: "/doanh-nghiep/", label: "Doanh nghiệp" },
   { href: "/nha-sang-tao/", label: "Nhà sáng tạo" },
+  { href: "/nhac-cho-cua-hang/", label: "Cửa hàng" },
   { href: "/bang-gia/", label: "Bảng giá" },
   { href: "/blog/", label: "Blog" },
   { href: "/video/", label: "Video" },
