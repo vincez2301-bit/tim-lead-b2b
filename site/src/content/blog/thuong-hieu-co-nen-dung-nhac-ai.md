@@ -128,7 +128,7 @@ Nhiều mô hình AI tạo sinh tính phí theo credit hoặc token, vì tạo n
 
 Cũng như rủi ro về truyền thông, chuyện credit khó tránh. Nhưng thương hiệu đã dùng nhạc theo cách truyền thống hàng chục năm nay mà không cần AI tạo sinh hay credit, chỉ là cách đó luôn phức tạp. Bảng kê nhạc sử dụng (cue sheet), nhiều chủ sở hữu quyền khác nhau và cách tính giá rối rắm khiến cấp phép nhạc truyền thống kém hấp dẫn, khi doanh nghiệp phải làm rất nhiều nội dung trên nhiều nền tảng và định dạng.
 
-Vì vậy, các thương hiệu như Levi's, Warner Bros. Discovery, The Telegraph và Miami Dolphins đều dùng Epidemic Sound. [Giấy phép của Epidemic Sound](https://www.epidemicsound.com/blog/why-epidemic-sounds-music-licensing-model-is-your-best-bet/) được thiết kế cho doanh nghiệp, an toàn về pháp lý và dùng được lâu dài.
+Vì vậy, các thương hiệu như Levi's, Warner Bros. Discovery, The Telegraph và Miami Dolphins đều dùng Epidemic Sound. [Giấy phép của Epidemic Sound](/blog/mo-hinh-cap-phep-nhac-cua-epidemic-sound/) được thiết kế cho doanh nghiệp, an toàn về pháp lý và dùng được lâu dài.
 
 [Mô hình cấp phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) và cách Epidemic Sound làm việc với nghệ sĩ giúp cung cấp nhạc chất lượng cao mà giấy phép vẫn đơn giản. Không phải trả thêm phí cho tổ chức quản lý tập thể. Không cần cue sheet hay báo cáo nào khác. Epidemic Sound sở hữu toàn bộ quyền cần thiết với hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh trong kho.
 

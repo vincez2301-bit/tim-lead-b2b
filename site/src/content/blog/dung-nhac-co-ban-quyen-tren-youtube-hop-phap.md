@@ -50,7 +50,7 @@ Khi có khiếu nại bản quyền (claim) qua Content ID, chủ sở hữu quy
 
 - **Chặn video:** video bị tắt tiếng hoặc không xem được ở một số nước, có khi ở tất cả các nước.
 - **Theo dõi video:** xem số liệu lượt xem của video.
-- **Kiếm tiền từ video:** [chạy quảng cáo](https://www.epidemicsound.com/blog/how-to-use-youtube-advertising/) trên video của bạn và nhận doanh thu.
+- **Kiếm tiền từ video:** [chạy quảng cáo](/blog/quang-cao-youtube/) trên video của bạn và nhận doanh thu.
 
 Nếu muốn mạnh tay hơn, chủ sở hữu quyền có thể gửi yêu cầu gỡ video vì vi phạm bản quyền. Nếu yêu cầu hợp lệ, video bị gỡ và kênh bị một gậy bản quyền (copyright strike). Ba gậy trong 90 ngày thì kênh có thể bị xoá.
 

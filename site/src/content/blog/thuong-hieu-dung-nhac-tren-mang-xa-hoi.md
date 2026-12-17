@@ -228,7 +228,7 @@ Giấy phép dùng được cho nội dung trên TikTok, Instagram, YouTube, Lin
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2025/08/perosn-taking-a-photo-on-a-black-sandy-hill.webp" alt="Một người đứng chụp ảnh trên đồi cát đen" width="1920" height="1280" loading="lazy" decoding="async" />
 
-Dù nền tảng và hình thức truyền thông thay đổi thế nào trong tương lai, nội dung của bạn vẫn an toàn. **Nội dung bạn đăng trong thời gian gói còn hiệu lực được cấp phép vĩnh viễn**, kể cả khi bạn ngừng dùng Epidemic Sound. Xem thêm [vì sao mô hình cấp phép của Epidemic Sound phù hợp với doanh nghiệp](https://www.epidemicsound.com/blog/why-epidemic-sounds-music-licensing-model-is-your-best-bet/).
+Dù nền tảng và hình thức truyền thông thay đổi thế nào trong tương lai, nội dung của bạn vẫn an toàn. **Nội dung bạn đăng trong thời gian gói còn hiệu lực được cấp phép vĩnh viễn**, kể cả khi bạn ngừng dùng Epidemic Sound. Xem thêm [vì sao mô hình cấp phép của Epidemic Sound phù hợp với doanh nghiệp](/blog/mo-hinh-cap-phep-nhac-cua-epidemic-sound/).
 
 Gói Enterprise có những gì một thương hiệu cần để dùng nhạc trên mạng xã hội. Đội ngũ quản lý quyền kỹ thuật số của Epidemic Sound làm việc để người dùng có giấy phép không gặp rắc rối khi đăng nội dung. Epidemic Sound hướng dẫn bạn qua quy trình cấp phép và cung cấp công cụ để cả nhóm dùng nhạc an toàn.
 

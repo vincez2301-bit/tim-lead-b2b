@@ -22,7 +22,7 @@ Giấy phép trực tiếp bao gồm đủ quyền. Cách cấp phép này chỉ
 
 Các công ty nhạc royalty-free không phải lúc nào cũng cấp giấy phép trực tiếp. Thoả thuận của họ hiếm khi gồm đủ các quyền cần thiết, nên người làm nội dung có thể phải tự trả cho phần còn lại.
 
-Giấy phép trực tiếp gom toàn bộ quyền bạn cần để đăng nội dung có nhạc vào một chỗ. Giấy phép đã gồm quyền đồng bộ (sync), quyền sao chép (mechanical) và quyền biểu diễn công cộng. Bạn không phải trả thêm phí hay tiền tác quyền. Đây là điều Epidemic Sound mang lại cho người dùng. Kho nhạc có hơn 50.000 bài nhạc và 200.000 hiệu ứng âm thanh cùng các biến thể.
+Giấy phép trực tiếp gom toàn bộ quyền bạn cần để đăng nội dung có nhạc vào một chỗ. Giấy phép đã gồm quyền đồng bộ (sync), quyền sao chép (mechanical) và quyền biểu diễn công cộng. Bạn không phải trả thêm phí hay tiền tác quyền. Đây là điều Epidemic Sound mang lại cho người dùng. Kho nhạc có hơn 50.000 bài nhạc và 250.000 hiệu ứng âm thanh cùng các biến thể.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/06/ES_Blog_50k_tracks.gif" alt="" width="1536" height="480" loading="lazy" decoding="async" />
 

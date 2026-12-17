@@ -62,7 +62,7 @@ Bạn nên cân nhắc kỹ trước khi gửi thông báo phản đối, vì đ
 
 Khi tìm thêm video, hình ảnh hay nhạc cho dự án, có thể bạn đã gặp các dịch vụ đăng ký hoặc gói nội dung quảng cáo là "DMCA-free" hay "DMCA-safe". Tên gọi này không thật chính xác, nhưng ý thì rõ: dùng các nội dung đó đúng phạm vi cho phép sẽ không vi phạm bản quyền của ai.
 
-Các dịch vụ này thường làm được vậy vì họ cấp phép theo kiểu [royalty-free](/blog/nhac-royalty-free-la-gi/). Riêng Epidemic Sound cấp [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) cho kho hơn 50.000 bài nhạc và 200.000 hiệu ứng âm thanh cùng các biến thể.
+Các dịch vụ này thường làm được vậy vì họ cấp phép theo kiểu [royalty-free](/blog/nhac-royalty-free-la-gi/). Riêng Epidemic Sound cấp [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) cho kho hơn 50.000 bài nhạc và 250.000 hiệu ứng âm thanh cùng các biến thể.
 
 Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép.
 

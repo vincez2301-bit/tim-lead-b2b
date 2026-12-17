@@ -14,7 +14,7 @@ RPM trên YouTube giúp bạn nắm rõ chuyện kiếm tiền và biết video 
 
 RPM, viết tắt của **revenue per mille**, là con số cho biết bạn kiếm được bao nhiêu tiền trên mỗi 1.000 lượt xem có tương tác (engaged views) trên [YouTube](https://www.epidemicsound.com/youtube/). RPM tính toàn bộ doanh thu của bạn sau khi YouTube đã lấy phần của mình, và dựa trên nhiều nguồn, gồm:
 
-- [Doanh thu quảng cáo](https://www.epidemicsound.com/blog/how-to-use-youtube-advertising/)
+- [Doanh thu quảng cáo](/blog/quang-cao-youtube/)
 - Lượt xem có tương tác trên [YouTube Shorts](https://www.epidemicsound.com/blog/everything-you-need-to-know-about-youtube-shorts/)
 - Lượt xem từ người dùng YouTube Premium
 - Hội viên của kênh

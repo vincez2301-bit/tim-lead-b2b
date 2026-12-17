@@ -67,3 +67,10 @@
 - Số liệu thống nhất với bài đã đăng: kho hơn 55.000 bài, nghệ sĩ được trả 2.000-8.000 USD mỗi bài (quý 1/2026).
 - Giữ nguyên các tên riêng và số liệu nghiên cứu của bài gốc (ví dụ "Twitter" trong bài KPI viết năm 2021).
 - Còn: Việt đọc kiểm tra ngẫu nhiên.
+
+## Đợt 3 đã đăng (17/12/2026)
+- 12 bài: cấp phép nhạc cho nội dung KOL/KOC (Influencer Workflows), mô hình cấp phép của Epidemic Sound, chọn nhạc cho video marketing B2B, cấp phép nhạc cho game, nhạc cho podcast, cam kết của Epidemic Sound về AI, quảng cáo Facebook, Instagram, YouTube, TikTok, dùng cả bài nhạc trên TikTok, giọng đọc AI. Tổng 38 bài.
+- Link trang bán hàng của Epidemic Sound toàn cầu được đổi về /doanh-nghiep/, /bang-gia/ hoặc /lien-he/. Giữ link case study khách hàng (Starwave, Slate).
+- Số liệu thống nhất: kho hơn 55.000 bài, 250.000 hiệu ứng âm thanh (sửa cả 2 bài đợt 1), tiền trả nghệ sĩ theo số quý 1/2026.
+- Chưa chắc, cần Việt xác nhận: Influencer Workflows và giọng đọc AI (Voices) có bán qua đội Việt Nam không.
+- Còn: Việt đọc kiểm tra ngẫu nhiên.
