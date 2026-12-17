@@ -15,6 +15,20 @@ const PERIODS = [7, 30, 90] as const;
 const BUCKETS = ["Sau 1 điểm chạm", "Sau 2–3 điểm chạm", "Sau 4–6 điểm chạm", "Sau 7–12 điểm chạm", "Sau hơn 12 điểm chạm"];
 const isReply = (a: Act) => a.outcome === "replied" || a.outcome === "positive";
 const pct = (a: number, b: number) => (b ? `${Math.round((100 * a) / b)}%` : "—");
+const PAGE = 1000; // Supabase trả tối đa 1000 dòng mỗi lần (max_rows), nên phải tải theo trang.
+
+/** Tải đủ mọi dòng của một bảng, theo thứ tự ổn định. */
+async function fetchAll<T>(table: string, columns: string, order: string[]): Promise<T[]> {
+  const out: T[] = [];
+  for (let from = 0; ; from += PAGE) {
+    let q = supabase.from(table).select(columns);
+    for (const o of order) q = q.order(o);
+    const { data, error } = await q.range(from, from + PAGE - 1);
+    if (error) throw new Error(error.message);
+    out.push(...((data ?? []) as T[]));
+    if (!data || data.length < PAGE) return out;
+  }
+}
 const vnDay = (iso: string) => new Date(new Date(iso).getTime() + 7 * 3_600_000).toISOString().slice(0, 10);
 
 /** Thứ Hai đầu tuần của một ngày (YYYY-MM-DD). */
@@ -37,13 +51,17 @@ export function ResultsPage() {
 
   useEffect(() => {
     void (async () => {
-      const [a, d] = await Promise.all([
-        supabase.from("activities").select("deal_id, channel, outcome, step, happened_at").order("happened_at").limit(20000),
-        supabase.from("deal_board").select("*").limit(5000),
-      ]);
-      if (a.error || d.error) setError((a.error ?? d.error)!.message);
-      setActs((a.data ?? []) as Act[]);
-      setDeals((d.data ?? []) as DealRow[]);
+      try {
+        const [a, d] = await Promise.all([
+          fetchAll<Act>("activities", "deal_id, channel, outcome, step, happened_at", ["happened_at", "id"]),
+          fetchAll<DealRow>("deal_board", "*", ["id"]),
+        ]);
+        setActs(a);
+        setDeals(d);
+      } catch (e) {
+        setError((e as Error).message);
+        setActs([]);
+      }
     })();
   }, []);
 
@@ -244,7 +262,7 @@ export function ResultsPage() {
               </TableWrap>
             )}
             <p className="small muted">
-              “Trả lời 2/14”: 14 khách đã nhận email này, 2 khách trả lời ngay sau nó. Dưới {MIN_SENT} khách thì chưa nên đọc tỷ lệ. Từ chối không cộng vào tỷ lệ trả lời.
+              “Trả lời 2/14”: 14 khách đã nhận email này, 2 khách trả lời ngay sau nó. Dưới {MIN_SENT} khách thì chưa nên đọc tỷ lệ. Quan tâm: khách trả lời và có lúc được ghi “Quan tâm”. Từ chối: khách từ chối ngay, chưa trả lời trước đó, không cộng vào tỷ lệ trả lời.
             </p>
           </div>
 

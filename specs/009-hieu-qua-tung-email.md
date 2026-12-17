@@ -23,7 +23,7 @@ Mục tiêu: nhìn một bảng là biết email nào khách hay trả lời, em
 - **Trả lời:** trong số khách đó, khách có lần trả lời đầu tiên rơi vào sau email bước N. Lần trả lời được tính cho **email tiếp cận gần nhất gửi trước nó**.
 - Ví dụ (dữ liệu giả): khách A nhận email 1, 2, 3 rồi trả lời. Lần trả lời đó tính cho email 3, không tính cho email 4.
 - Không dùng số bước đang lưu trên dòng "Khách trả lời", vì số đó là email *sắp* gửi chứ không phải email khách đã đọc.
-- **Quan tâm:** lần trả lời có kết quả "Quan tâm". **Từ chối:** lần từ chối đầu tiên, tính theo cùng cách.
+- **Quan tâm:** trong số khách trả lời, khách có lúc được ghi "Quan tâm". **Từ chối:** khách từ chối ngay mà chưa trả lời trước đó, tính theo cùng cách. Khách đã trả lời, báo giá rồi mới từ chối thì không tính cho email tiếp cận.
 - Mỗi khách chỉ tính một lần trả lời (lần đầu). Chỉ tính 6 email tiếp cận. Các bước sau khi khách đã trả lời (báo giá, hợp đồng) không nằm trong bảng này.
 - Dòng nào có dưới 5 khách đã nhận thì hiện "chưa đủ dữ liệu" thay cho tỉ lệ. Luôn hiện số thật dạng `2/14` bên cạnh tỉ lệ.
 
@@ -59,4 +59,4 @@ Mục tiêu: nhìn một bảng là biết email nào khách hay trả lời, em
 
 - **Tệp sửa:** `web/src/lib/stepStats.ts` (mới, hàm tính thuần), `web/src/pages/Results.tsx` (phần "Theo từng email"), `web/src/pages/Library.tsx` (mở đúng bước và nhóm khách từ đường link `?step=&segment=`), `web/src/styles.css`.
 - **Thứ tự làm:** hàm tính và kiểm tra bằng dữ liệu giả, rồi giao diện, rồi đường link sang Kho nội dung.
-- **Kiểm tra:** 15 ca dữ liệu giả cho hàm tính (ví dụ 1, 2, 3 rồi trả lời; trả lời sau Chia tay; từ chối không có số bước; trả lời hai lần; khoảng thời gian theo giờ Việt Nam; lọc nhóm khách) đều đúng. Build đạt. Chạy app với Supabase giả: máy tính và điện thoại 390px không tràn ngang, bấm tên email mở đúng bước trong Kho nội dung.
+- **Kiểm tra:** 15 ca dữ liệu giả cho hàm tính (ví dụ 1, 2, 3 rồi trả lời; trả lời sau Chia tay; từ chối không có số bước; trả lời hai lần; khoảng thời gian theo giờ Việt Nam; lọc nhóm khách) đều đúng, thêm 2 ca từ chối (từ chối sau khi đã trả lời thì không tính). Trang tải đủ dữ liệu theo từng trang 1000 dòng (giới hạn của Supabase), thử với 1.400 dòng giả. Build đạt. Chạy app với Supabase giả: máy tính và điện thoại 390px không tràn ngang, bấm tên email mở đúng bước trong Kho nội dung.

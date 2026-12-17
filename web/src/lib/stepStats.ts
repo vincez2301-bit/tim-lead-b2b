@@ -13,7 +13,7 @@ export interface StepRow {
   sent: number; // số khách đã nhận email bước này trong khoảng
   replied: number; // số khách trả lời lần đầu ngay sau email này
   positive: number; // trong số trả lời, khách có lúc được ghi "Quan tâm"
-  negative: number; // khách từ chối lần đầu ngay sau email này
+  negative: number; // khách từ chối ngay sau email này, chưa từng trả lời trước đó
 }
 
 /** Ngày bắt đầu dùng bộ email mẫu v9 (gộp vào main 13/12/2026). */
@@ -79,8 +79,9 @@ export function stepStats(
         if (list.some((a) => a.outcome === "positive")) rows.get(s)!.positive++;
       }
     }
+    // Từ chối chỉ tính khi đó là phản hồi đầu tiên. Từ chối sau khi đã trả lời, báo giá... không do email tiếp cận.
     const firstNeg = list.find((a) => a.outcome === "negative");
-    if (firstNeg) {
+    if (firstNeg && !(firstReply && Date.parse(firstReply.happened_at) <= Date.parse(firstNeg.happened_at))) {
       const s = creditFor(firstNeg.happened_at);
       if (s != null) rows.get(s)!.negative++;
     }
