@@ -91,7 +91,12 @@ export function EmailLibraryPage() {
   const cadence = draft7?.cadence ?? getCadence(settings);
   const sender = getSender(settings);
   const canEdit = isAdmin && !draft7;
-  const [segment, setSegment] = useState<Segment | "">("");
+  const [params] = useSearchParams();
+  const linkStep = Number(params.get("step")) || null;
+  const [segment, setSegment] = useState<Segment | "">(() => {
+    const s = params.get("segment");
+    return s && (SEGMENTS as readonly string[]).includes(s) ? (s as Segment) : "";
+  });
   const [channel, setChannel] = useState<Channel | "">("");
   const [preview, setPreview] = useState(true);
   const [expanded, setExpanded] = useState<Set<number>>(new Set());
@@ -181,6 +186,12 @@ export function EmailLibraryPage() {
         : { ...templates[i] },
     );
   }
+
+  // Mở từ trang Kết quả tiếp cận: cuộn tới đúng email.
+  useEffect(() => {
+    if (loading || !linkStep) return;
+    document.getElementById(`buoc-${linkStep}`)?.scrollIntoView({ block: "start" });
+  }, [loading, linkStep]);
 
   if (loading) return <Spinner />;
 
@@ -316,7 +327,7 @@ export function EmailLibraryPage() {
       ) : (
         <ol className="tpl-steps">
           {groups.map(({ step, cad, items }) => (
-            <li key={step} className="tpl-step">
+            <li key={step} id={`buoc-${step}`} className={step === linkStep ? "tpl-step tpl-step-linked" : "tpl-step"}>
               <div className="tpl-step-head">
                 <span className="step-no">{step === NURTURE_STEP ? "↺" : step}</span>
                 <div>

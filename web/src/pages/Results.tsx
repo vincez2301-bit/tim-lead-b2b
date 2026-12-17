@@ -1,10 +1,16 @@
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router";
 import { supabase } from "../lib/supabase";
+import { useSettings } from "../lib/settings";
+import type { Segment } from "../lib/api-types";
 import { SEGMENTS, SEGMENT_LABEL } from "../lib/format";
-import { CHANNEL_LABEL, addDays, phaseOf, todayIso, type Activity, type Channel, type DealRow } from "../lib/pipeline";
+import { CHANNEL_LABEL, addDays, getCadence, phaseOf, todayIso, type Activity, type Channel, type DealRow } from "../lib/pipeline";
+import { MIN_SENT, TEMPLATE_V9_DAY, stepStats } from "../lib/stepStats";
 import { EmptyState, Notice, PageHeader, Spinner, TableWrap } from "../components/ui";
 
-type Act = Pick<Activity, "deal_id" | "channel" | "outcome" | "happened_at">;
+type Act = Pick<Activity, "deal_id" | "channel" | "outcome" | "step" | "happened_at">;
+type SendPeriod = "range" | "old" | "new";
+const V9_LABEL = `${TEMPLATE_V9_DAY.slice(8, 10)}/${TEMPLATE_V9_DAY.slice(5, 7)}`;
 const PERIODS = [7, 30, 90] as const;
 const BUCKETS = ["Sau 1 điểm chạm", "Sau 2–3 điểm chạm", "Sau 4–6 điểm chạm", "Sau 7–12 điểm chạm", "Sau hơn 12 điểm chạm"];
 const isReply = (a: Act) => a.outcome === "replied" || a.outcome === "positive";
@@ -24,11 +30,15 @@ export function ResultsPage() {
   const [acts, setActs] = useState<Act[] | null>(null);
   const [deals, setDeals] = useState<DealRow[]>([]);
   const [error, setError] = useState<string | null>(null);
+  const { settings } = useSettings();
+  const cadence = useMemo(() => getCadence(settings), [settings]);
+  const [stepSegment, setStepSegment] = useState<Segment | "">("");
+  const [sendPeriod, setSendPeriod] = useState<SendPeriod>("range");
 
   useEffect(() => {
     void (async () => {
       const [a, d] = await Promise.all([
-        supabase.from("activities").select("deal_id, channel, outcome, happened_at").order("happened_at").limit(20000),
+        supabase.from("activities").select("deal_id, channel, outcome, step, happened_at").order("happened_at").limit(20000),
         supabase.from("deal_board").select("*").limit(5000),
       ]);
       if (a.error || d.error) setError((a.error ?? d.error)!.message);
@@ -97,6 +107,25 @@ export function ResultsPage() {
     return { touches: inPeriod.length, started: started.length, contacted: contacted.size, replied: replied.size, won, talking, afterTouches, bySegment, byChannel, weeks };
   }, [acts, deals, days]);
 
+  // Theo từng email tiếp cận (spec 009): trả lời đầu tiên tính cho email gửi gần nhất trước nó.
+  const outreach = useMemo(() => cadence.filter((c) => c.step < 13 && c.channel === "email"), [cadence]);
+  const stepRows = useMemo(() => {
+    if (!acts) return [];
+    const segOf = new Map(deals.map((d) => [d.id, d.segment]));
+    const window =
+      sendPeriod === "old"
+        ? { from: null, to: addDays(TEMPLATE_V9_DAY, -1) }
+        : sendPeriod === "new"
+          ? { from: TEMPLATE_V9_DAY, to: null }
+          : { from: addDays(todayIso(), -days + 1), to: null };
+    const rows = stepStats(
+      acts,
+      outreach.map((c) => c.step),
+      { ...window, keep: stepSegment ? (id) => segOf.get(id) === stepSegment : undefined },
+    );
+    return rows.map((x) => ({ ...x, cad: outreach.find((c) => c.step === x.step)! }));
+  }, [acts, deals, outreach, stepSegment, sendPeriod, days]);
+
   return (
     <section>
       <PageHeader
@@ -153,6 +182,71 @@ export function ResultsPage() {
             Khách trả lời chỉ được tính khi bạn bấm “Khách đã trả lời” (hoặc ghi điểm chạm với kết quả “Đã phản hồi”). Nhớ bấm mỗi khi khách hồi
             âm để số liệu đúng.
           </p>
+
+          <div className="card">
+            <h2>Theo từng email</h2>
+            <p className="small muted">
+              Khách trả lời sau email nào. Lần trả lời đầu tiên được tính cho email gửi gần nhất trước đó. Bấm tên email để sửa mẫu.
+            </p>
+            <div className="step-filters">
+              <label>
+                Nhóm khách
+                <select value={stepSegment} onChange={(e) => setStepSegment(e.target.value as Segment | "")}>
+                  <option value="">Tất cả</option>
+                  {SEGMENTS.map((sg) => (
+                    <option key={sg} value={sg}>
+                      {SEGMENT_LABEL[sg]}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Email gửi
+                <select value={sendPeriod} onChange={(e) => setSendPeriod(e.target.value as SendPeriod)}>
+                  <option value="range">Trong {days} ngày qua</option>
+                  <option value="old">Trước {V9_LABEL} (bộ mẫu cũ)</option>
+                  <option value="new">Từ {V9_LABEL} (bộ mẫu mới)</option>
+                </select>
+              </label>
+            </div>
+            {stepRows.every((x) => x.sent === 0) ? (
+              <EmptyState title="Chưa có email tiếp cận nào được gửi trong khoảng này." />
+            ) : (
+              <TableWrap>
+                <table className="step-table">
+                  <thead>
+                    <tr>
+                      <th>Email</th>
+                      <th className="num">Trả lời</th>
+                      <th className="num">Tỷ lệ</th>
+                      <th className="num">Quan tâm</th>
+                      <th className="num">Từ chối</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {stepRows.map((x) => (
+                      <tr key={x.step}>
+                        <td>
+                          <Link to={`/library/emails?step=${x.step}${stepSegment ? `&segment=${stepSegment}` : ""}`}>{x.cad.title}</Link>
+                        </td>
+                        <td className="num">
+                          {x.replied}/{x.sent}
+                        </td>
+                        <td className="num">
+                          {x.sent === 0 ? "—" : x.sent < MIN_SENT ? <span className="small muted">chưa đủ dữ liệu</span> : <strong>{pct(x.replied, x.sent)}</strong>}
+                        </td>
+                        <td className="num">{x.positive}</td>
+                        <td className="num">{x.negative}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </TableWrap>
+            )}
+            <p className="small muted">
+              “Trả lời 2/14”: 14 khách đã nhận email này, 2 khách trả lời ngay sau nó. Dưới {MIN_SENT} khách thì chưa nên đọc tỷ lệ. Từ chối không cộng vào tỷ lệ trả lời.
+            </p>
+          </div>
 
           <div className="grid two">
             <div className="card">

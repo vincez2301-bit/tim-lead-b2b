@@ -1,6 +1,6 @@
 # 009 — Hiệu quả từng email tiếp cận
 
-- **Trạng thái:** Nháp <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
+- **Trạng thái:** Đã xong phần code (17/12/2026), còn xem trên app thật <!-- Nháp → Đã duyệt (ngày) → Đã xong (commit) -->
 - **Người duyệt:** Việt
 
 ## Vấn đề / mục tiêu
@@ -29,12 +29,13 @@ Mục tiêu: nhìn một bảng là biết email nào khách hay trả lời, em
 
 ## Tiêu chí nghiệm thu
 
-- [ ] Trang Kết quả tiếp cận có thêm phần "Theo từng email", 6 dòng, đúng tên các email trong lịch đang dùng.
-- [ ] Ví dụ giả ở trên (email 1, 2, 3 rồi trả lời) cho ra: email 3 được 1 trả lời, email 4 không có.
-- [ ] Khách trả lời sau email cuối (Chia tay) vẫn được tính cho email Chia tay.
-- [ ] Ô lọc nhóm khách đổi số liệu đúng. Dòng dưới 5 khách hiện "chưa đủ dữ liệu".
-- [ ] Bấm tên email mở đúng mẫu trong Kho nội dung.
-- [ ] Trên điện thoại vẫn dùng được: bảng 6 dòng, không tràn ngang.
+- [x] Trang Kết quả tiếp cận có thêm phần "Theo từng email", 6 dòng, đúng tên các email trong lịch đang dùng.
+- [x] Ví dụ giả ở trên (email 1, 2, 3 rồi trả lời) cho ra: email 3 được 1 trả lời, email 4 không có.
+- [x] Khách trả lời sau email cuối (Chia tay) vẫn được tính cho email Chia tay.
+- [x] Ô lọc nhóm khách đổi số liệu đúng. Dòng dưới 5 khách hiện "chưa đủ dữ liệu".
+- [x] Bấm tên email mở đúng mẫu trong Kho nội dung.
+- [x] Trên điện thoại vẫn dùng được: bảng 6 dòng, không tràn ngang.
+- [ ] Xem trên app thật với dữ liệu thật (Việt).
 
 ## Không làm (lần này)
 
@@ -50,12 +51,12 @@ Mục tiêu: nhìn một bảng là biết email nào khách hay trả lời, em
 
 ## Câu hỏi còn mở
 
-1. **Từ chối có tính là phản hồi không?** Đề xuất: hiện thành cột riêng "Từ chối", không cộng vào tỉ lệ trả lời. Như vậy biết email nào làm khách từ chối nhiều.
-2. **Muốn so sánh bộ mẫu cũ và mới không?** Đề xuất lần này chỉ thêm một lựa chọn "Trước 13/12 / Từ 13/12" (ngày đổi sang bộ v9), không cần sửa cơ sở dữ liệu. Nếu sau này cần so từng phiên bản, ta mới lưu số phiên bản lên từng email đã gửi (phải có migration).
-3. **Ngưỡng "chưa đủ dữ liệu" là 5 khách có hợp không?** Số càng nhỏ thì tỉ lệ càng dễ nhảy.
+1. Từ chối: cột riêng, không cộng vào tỉ lệ trả lời (Việt chốt 17/12/2026).
+2. So bộ mẫu cũ và mới: ô "Email gửi" có thêm "Trước 13/12 (bộ mẫu cũ)" và "Từ 13/12 (bộ mẫu mới)", không sửa cơ sở dữ liệu.
+3. Ngưỡng "chưa đủ dữ liệu": 5 khách (Việt chốt 17/12/2026).
 
 ## Kế hoạch (Claude điền sau khi duyệt)
 
-- **Tệp sửa:**
-- **Thứ tự làm:**
-- **Kiểm tra:**
+- **Tệp sửa:** `web/src/lib/stepStats.ts` (mới, hàm tính thuần), `web/src/pages/Results.tsx` (phần "Theo từng email"), `web/src/pages/Library.tsx` (mở đúng bước và nhóm khách từ đường link `?step=&segment=`), `web/src/styles.css`.
+- **Thứ tự làm:** hàm tính và kiểm tra bằng dữ liệu giả, rồi giao diện, rồi đường link sang Kho nội dung.
+- **Kiểm tra:** 15 ca dữ liệu giả cho hàm tính (ví dụ 1, 2, 3 rồi trả lời; trả lời sau Chia tay; từ chối không có số bước; trả lời hai lần; khoảng thời gian theo giờ Việt Nam; lọc nhóm khách) đều đúng. Build đạt. Chạy app với Supabase giả: máy tính và điện thoại 390px không tràn ngang, bấm tên email mở đúng bước trong Kho nội dung.

@@ -398,6 +398,37 @@ code {
 .card.filters .form-grid {
   margin-bottom: 0;
 }
+.step-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0.25rem 0 0.75rem;
+}
+.step-table td:first-child {
+  min-width: 9rem;
+}
+@media (max-width: 600px) {
+  .step-table th,
+  .step-table td {
+    padding-left: 0.3rem;
+    padding-right: 0.3rem;
+    font-size: 0.82rem;
+  }
+  .step-table th {
+    white-space: normal;
+  }
+  .step-table td:first-child {
+    min-width: 6.5rem;
+  }
+}
+.tpl-step {
+  scroll-margin-top: 84px;
+}
+.tpl-step-linked {
+  outline: 2px solid var(--accent, #2563eb);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
 .filters-card {
   display: grid;
   gap: 0.7rem;
