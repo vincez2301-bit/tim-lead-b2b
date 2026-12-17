@@ -12,7 +12,7 @@ Nhận diện âm thanh giúp khách hàng nhận ra thương hiệu, và trong 
 
 ## Nhận diện âm thanh là gì?
 
-[Nhận diện âm thanh](https://www.epidemicsound.com/business/sonic-branding/) là quá trình giúp [thương hiệu](/blog/luat-su-huong-dan-thuong-hieu-dung-nhac/) của bạn khác biệt với đối thủ. Giống nhận diện hình ảnh, nhận diện âm thanh dùng những mô típ và khuôn mẫu riêng để thể hiện bản sắc và giọng điệu của thương hiệu. Khi nghe một bộ nhận diện âm thanh tốt, khách hàng sẽ biết ngay đó là thương hiệu nào.
+Nhận diện âm thanh là quá trình giúp [thương hiệu](/blog/luat-su-huong-dan-thuong-hieu-dung-nhac/) của bạn khác biệt với đối thủ. Giống nhận diện hình ảnh, nhận diện âm thanh dùng những mô típ và khuôn mẫu riêng để thể hiện bản sắc và giọng điệu của thương hiệu. Khi nghe một bộ nhận diện âm thanh tốt, khách hàng sẽ biết ngay đó là thương hiệu nào.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/05/hands.webp" alt="Đôi bàn tay" width="1920" height="1200" loading="lazy" decoding="async" />
 

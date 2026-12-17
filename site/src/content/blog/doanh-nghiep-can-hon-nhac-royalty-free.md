@@ -46,7 +46,7 @@ Nếu sau này nhu cầu đăng nội dung thay đổi thì sao? Không sao cả
 
 *DJ DENZ The Rooster, nghệ sĩ của Epidemic Sound*
 
-[Gói Enterprise](https://www.epidemicsound.com/enterprise/) được thiết kế riêng cho từng doanh nghiệp, gồm toàn bộ quyền lợi của [gói Pro](https://www.epidemicsound.com/our-plans/pro-plan/) và thêm nhiều quyền lợi khác:
+[Gói Enterprise](/doanh-nghiep/) được thiết kế riêng cho từng doanh nghiệp, gồm toàn bộ quyền lợi của [gói Pro](/bang-gia/) và thêm nhiều quyền lợi khác:
 
 - Đủ quyền cần thiết cho truyền hình, nền tảng streaming và quảng cáo
 - Quyền dùng nhạc cho sự kiện offline
@@ -60,7 +60,7 @@ Với gói Enterprise, bạn không chỉ có nhạc royalty-free mà có giấy
 
 [Xem video trên YouTube](https://www.youtube.com/watch?v=jNlVuHYT8Rs)
 
-Bạn có thể [tìm hiểu thêm về gói Enterprise](https://www.epidemicsound.com/enterprise/) trên trang của Epidemic Sound.
+Bạn có thể [nhận tư vấn về gói Enterprise](/lien-he/) từ đội ngũ Epidemic Sound Việt Nam.
 
 ## Epidemic Sound làm gì để bạn yên tâm?
 

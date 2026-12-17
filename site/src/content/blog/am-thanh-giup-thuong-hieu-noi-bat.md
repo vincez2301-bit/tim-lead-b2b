@@ -92,7 +92,7 @@ Dưới đây là năm lý do vì sao nhạc và âm thanh nên có mặt trong 
 4. **Âm thanh dùng được ở hầu hết điểm chạm.** Từ video ngắn trên [mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/) tới podcast, cửa hàng và quảng cáo số, âm thanh nhất quán giúp khách hàng thấy quen thuộc và tin tưởng. Âm thanh thật sự dùng được trên tất cả các kênh.
 5. **Bỏ qua âm thanh là bỏ lỡ cơ hội.** Khi ai cũng tranh nhau sự chú ý, âm thanh thường quyết định nội dung được xem hay bị lướt qua.
 
-Nếu bạn cần hỗ trợ về [nhận diện âm thanh](https://www.epidemicsound.com/business/sonic-branding/), [cấp phép nhạc](https://www.epidemicsound.com/business/) hay chọn nhạc cho nội dung, giấy phép Epidemic Sound có thể đáp ứng. Gói Enterprise có những gì thương hiệu cần để dùng nhạc cho nội dung, kèm giấy phép cho cả KOL/KOC và bên thứ ba hợp tác với bạn.
+Nếu bạn cần hỗ trợ về [nhận diện âm thanh](/blog/sonic-branding-la-gi/), [cấp phép nhạc](/doanh-nghiep/) hay chọn nhạc cho nội dung, giấy phép Epidemic Sound có thể đáp ứng. Gói Enterprise có những gì thương hiệu cần để dùng nhạc cho nội dung, kèm giấy phép cho cả KOL/KOC và bên thứ ba hợp tác với bạn.
 
 Đội ngũ quản lý quyền kỹ thuật số của Epidemic Sound làm việc để người dùng có giấy phép không gặp rắc rối khi đăng nội dung. Epidemic Sound hướng dẫn bạn qua quy trình cấp phép và cung cấp công cụ để cả nhóm dùng nhạc an toàn.
 
