@@ -46,7 +46,7 @@ Robert thừa nhận việc thiếu minh bạch về cái gọi là nhạc royal
 
 "Lẽ ra bạn không cần phải là luật sư sở hữu trí tuệ mới hiểu được mình nhận những quyền gì khi trả tiền cho một dịch vụ được cho là để giúp mình," Robert nói. "Bạn thật sự cần xem cụ thể mình được cấp những quyền nào, trước khi có thể dùng nhạc theo cách mình muốn mà không gặp rủi ro."
 
-Nhạc của Epidemic Sound [không chỉ là royalty-free](https://www.epidemicsound.com/blog/take-your-business-beyond-royalty-free/), vì có giấy phép trực tiếp.
+Nhạc của Epidemic Sound [không chỉ là royalty-free](/blog/doanh-nghiep-can-hon-nhac-royalty-free/), vì có giấy phép trực tiếp.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/06/ES_Blog_50k_tracks.gif" alt="" width="1536" height="480" loading="lazy" decoding="async" />
 

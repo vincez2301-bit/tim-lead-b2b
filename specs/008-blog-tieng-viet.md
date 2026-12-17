@@ -59,3 +59,11 @@
 - Link giữa các bài đã dịch trỏ về bản tiếng Việt.
 - Còn: Việt đọc kiểm tra ngẫu nhiên.
 
+
+## Đợt 2 đã đăng (17/12/2026)
+- 12 bài: doanh nghiệp cần hơn nhạc royalty-free, cẩm nang dùng nhạc cho doanh nghiệp lớn, chọn đối tác âm nhạc, nhạc trong nội dung thể thao, âm thanh giúp thương hiệu nổi bật, sonic branding là gì, kể chuyện bằng âm thanh, thương hiệu học gì từ nhà sáng tạo, KPI đo hiệu quả nội dung, thêm nhạc vào video YouTube, kiếm tiền từ YouTube Shorts, RPM trên YouTube. Tổng 26 bài.
+- Bỏ bài luật bản quyền EU 2019 vì đã cũ.
+- Link tải cẩm nang của Epidemic Sound toàn cầu được đổi thành lời mời liên hệ đội ngũ Việt Nam.
+- Số liệu thống nhất với bài đã đăng: kho hơn 55.000 bài, nghệ sĩ được trả 2.000-8.000 USD mỗi bài (quý 1/2026).
+- Giữ nguyên các tên riêng và số liệu nghiên cứu của bài gốc (ví dụ "Twitter" trong bài KPI viết năm 2021).
+- Còn: Việt đọc kiểm tra ngẫu nhiên.

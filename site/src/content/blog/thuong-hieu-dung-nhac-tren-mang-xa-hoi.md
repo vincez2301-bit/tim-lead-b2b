@@ -150,7 +150,7 @@ Nhạc không phải việc để làm sau cùng. Dồn việc chọn bài, đ�
 
 Để tránh chuyện này, đưa nhạc vào dự án ngay từ giai đoạn tiền kỳ. Nếu đã có ý tưởng rõ, bạn có thể ghi luôn vào bản nháp đầu tiên của [kịch bản](https://www.epidemicsound.com/blog/how-to-write-a-video-script-for-youtube/), [storyboard](https://www.epidemicsound.com/blog/what-is-a-storyboard/) hay [danh sách cảnh quay](https://www.epidemicsound.com/blog/what-is-a-shot-list/). Cách này giảm nguy cơ dùng phải bài nhạc lạc tông hoặc không dùng được.
 
-Lên kế hoạch chọn nhạc sớm giúp bạn tránh những quyết định vội vàng vào phút chót. Một [đối tác âm nhạc chuyên trách](https://www.epidemicsound.com/blog/find-the-the-right-music-partner/) như Epidemic Sound có thể giúp thương hiệu xây dựng [chiến lược âm thanh](https://www.epidemicsound.com/blog/what-is-sonic-branding/) rõ ràng, hướng dẫn bạn chọn nhạc, và nhiều việc khác.
+Lên kế hoạch chọn nhạc sớm giúp bạn tránh những quyết định vội vàng vào phút chót. Một [đối tác âm nhạc chuyên trách](/blog/chon-doi-tac-am-nhac-cho-thuong-hieu/) như Epidemic Sound có thể giúp thương hiệu xây dựng [chiến lược âm thanh](/blog/sonic-branding-la-gi/) rõ ràng, hướng dẫn bạn chọn nhạc, và nhiều việc khác.
 
 [→ Xây dựng nhận diện âm thanh (sonic branding)](https://www.epidemicsound.com/business/sonic-branding/)
 
@@ -234,6 +234,6 @@ Gói Enterprise có những gì một thương hiệu cần để dùng nhạc t
 
 Từ Levi’s, Warner Bros. Discovery, The Telegraph đến Miami Dolphins đều chọn Epidemic Sound làm nền tảng nhạc cho nội dung của mình.
 
-Nếu cần mở rộng nội dung ở quy mô doanh nghiệp lớn, bạn có thể đọc [Playbook for Enterprise Soundtracking](https://www.epidemicsound.com/blog/the-playbook-for-enterprise-soundtracking/) của Epidemic Sound. Tài liệu có các mẹo áp dụng được ngay, khung chấm điểm nhà cung cấp và ví dụ thực tế, giúp cả nhóm tự tin ra quyết định.
+Nếu cần mở rộng nội dung ở quy mô doanh nghiệp lớn, bạn có thể đọc [Playbook for Enterprise Soundtracking](/blog/cam-nang-dung-nhac-cho-doanh-nghiep-lon/) của Epidemic Sound. Tài liệu có các mẹo áp dụng được ngay, khung chấm điểm nhà cung cấp và ví dụ thực tế, giúp cả nhóm tự tin ra quyết định.
 
 Doanh nghiệp vừa và nhỏ có thể không cần gói Enterprise riêng, bạn có thể dùng gói Business. Xem [bảng giá](/bang-gia/) để so sánh các gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần giấy phép cho cả đội ngũ, KOL/KOC và chiến dịch trên nhiều nền tảng.

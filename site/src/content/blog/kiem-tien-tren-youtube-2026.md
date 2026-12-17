@@ -143,7 +143,7 @@ Nếu số dư tháng trước chưa đạt ngưỡng, khoản này được c�
 
 YouTube không công bố mức cố định cho 1.000 lượt xem. Con số đáng quan tâm là RPM (revenue per mille), cho biết bạn kiếm được bao nhiêu trên mỗi 1.000 [lượt xem có tương tác](https://www.epidemicsound.com/blog/what-counts-as-a-youtube-view/#what-are-engaged-youtube-views).
 
-[RPM trên YouTube](https://www.epidemicsound.com/blog/what-is-youtube-rpm/) tính cả quảng cáo, hội viên của kênh, doanh thu YouTube Premium, Super Chat và Super Stickers. RPM còn phụ thuộc vào chủ đề kênh, khán giả và các yếu tố bên ngoài khác.
+[RPM trên YouTube](/blog/youtube-rpm-la-gi/) tính cả quảng cáo, hội viên của kênh, doanh thu YouTube Premium, Super Chat và Super Stickers. RPM còn phụ thuộc vào chủ đề kênh, khán giả và các yếu tố bên ngoài khác.
 
 Theo một số báo cáo, RPM dao động từ 1 USD đến 40 USD cho mỗi 1.000 lượt xem video dài, tuỳ các yếu tố trên. YouTube chưa xác nhận công khai các con số này.
 

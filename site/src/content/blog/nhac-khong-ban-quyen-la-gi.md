@@ -68,7 +68,7 @@ Ví dụ, quyền biểu diễn công cộng, tức quyền bạn cần để ph
 
 ## Không chỉ là royalty-free: giấy phép trực tiếp của Epidemic Sound
 
-Epidemic Sound [không chỉ cung cấp nhạc royalty-free](https://www.epidemicsound.com/blog/take-your-business-beyond-royalty-free/) mà còn cấp [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license). Giấy phép do chính Epidemic Sound cấp, vì Epidemic Sound sở hữu quyền với toàn bộ nhạc trong kho.
+Epidemic Sound [không chỉ cung cấp nhạc royalty-free](/blog/doanh-nghiep-can-hon-nhac-royalty-free/) mà còn cấp [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license). Giấy phép do chính Epidemic Sound cấp, vì Epidemic Sound sở hữu quyền với toàn bộ nhạc trong kho.
 
 Bạn có thể đăng nội dung có nhạc ở bất kỳ đâu trên mạng, trong phạm vi thoả thuận, mà không lo bản quyền hay tiền tác quyền. Nội dung đăng trong thời gian bạn còn gói đăng ký được cấp phép vĩnh viễn.
 

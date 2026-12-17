@@ -112,6 +112,6 @@ Quản lý rủi ro khi cấp phép nhạc không chỉ là tuân thủ pháp lu
 
 Gói Enterprise của Epidemic Sound có đủ những gì thương hiệu cần để dùng nhạc trên mạng xã hội. Đội quản lý quyền kỹ thuật số của Epidemic Sound giúp người dùng có giấy phép tránh gặp sự cố khi đăng nội dung, và hướng dẫn bạn cùng đội ngũ qua quy trình cấp phép. Levi's, Warner Bros. Discovery, The Telegraph và Miami Dolphins đều đang dùng nhạc của Epidemic Sound.
 
-Nếu cần mở rộng sản xuất nội dung ở quy mô doanh nghiệp lớn, bạn có thể đọc [cẩm nang dùng nhạc cho doanh nghiệp lớn](https://www.epidemicsound.com/blog/the-playbook-for-enterprise-soundtracking/) của Epidemic Sound, gồm mẹo thực tế, khung chấm điểm nhà cung cấp và ví dụ cụ thể.
+Nếu cần mở rộng sản xuất nội dung ở quy mô doanh nghiệp lớn, bạn có thể đọc [cẩm nang dùng nhạc cho doanh nghiệp lớn](/blog/cam-nang-dung-nhac-cho-doanh-nghiep-lon/) của Epidemic Sound, gồm mẹo thực tế, khung chấm điểm nhà cung cấp và ví dụ cụ thể.
 
 Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu cần rà soát giấy phép nhạc cho các chiến dịch của thương hiệu, bạn có thể [nhận tư vấn](/lien-he/).
