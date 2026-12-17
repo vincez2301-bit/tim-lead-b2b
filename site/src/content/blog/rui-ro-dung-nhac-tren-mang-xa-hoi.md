@@ -94,7 +94,7 @@ Làm chiến dịch mạng xã hội cẩn thận như với truyền thông tru
 
 ### 3. Thống nhất trách nhiệm ngay từ đầu chuỗi sản xuất
 
-Phân định trách nhiệm với từng bên thứ ba, dù là KOL, agency, [công ty sản xuất](https://www.epidemicsound.com/business/production-companies/) hay bên nào khác. "Ai tham gia cũng cần hiểu vai trò của mình, trách nhiệm pháp lý có thể phát sinh và cách tự bảo vệ", bà Simonian giải thích.
+Phân định trách nhiệm với từng bên thứ ba, dù là KOL, agency, công ty sản xuất hay bên nào khác. "Ai tham gia cũng cần hiểu vai trò của mình, trách nhiệm pháp lý có thể phát sinh và cách tự bảo vệ", bà Simonian giải thích.
 
 ### 4. Đừng nghĩ chuyện này không xảy ra với thương hiệu của mình
 

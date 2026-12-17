@@ -28,7 +28,7 @@ Bài viết gồm các phần:
 
 ## Kiếm tiền trên YouTube là gì?
 
-Kiếm tiền trên [YouTube](https://www.epidemicsound.com/youtube/) là cách nhà sáng tạo và [thương hiệu](https://www.epidemicsound.com/business/brands/) có thu nhập từ YouTube. Nền tảng này được xem là công cụ tìm kiếm lớn thứ hai thế giới, và có nhiều cách kiếm tiền tương xứng.
+Kiếm tiền trên [YouTube](https://www.epidemicsound.com/youtube/) là cách nhà sáng tạo và [thương hiệu](/doanh-nghiep/) có thu nhập từ YouTube. Nền tảng này được xem là công cụ tìm kiếm lớn thứ hai thế giới, và có nhiều cách kiếm tiền tương xứng.
 
 Quảng cáo là nguồn thu chính của nhà sáng tạo đã bật kiếm tiền, với doanh thu được chia qua Chương trình Đối tác YouTube. YPP cũng bao gồm các nguồn thu như YouTube Premium, YouTube Shopping, hội viên của kênh và một số nguồn khác.
 

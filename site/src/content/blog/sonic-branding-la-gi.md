@@ -76,23 +76,10 @@ Biểu tượng chữ M vàng thì quá nổi tiếng, nhưng nhận diện âm 
 
 Xây dựng nhận diện âm thanh không dễ. Thương hiệu bỏ rất nhiều công sức cho nhận diện hình ảnh, và nhận diện âm thanh cũng quan trọng không kém. Cũng như bạn không trông chờ một logo, một quảng cáo hay một câu khẩu hiệu làm hết phần việc, một bài nhạc cũng không đủ để thể hiện thương hiệu. Bạn cần *nhiều hơn*: một kho nhạc làm nền, dùng được trên tất cả các kênh.
 
-Dịch vụ tuyển chọn nhạc của Epidemic Sound, The Epidemic Sound System, giúp bạn tìm được âm thanh phù hợp cho từng dự án. Epidemic Sound đồng hành cùng bạn từ ý tưởng tới khi bàn giao. [Giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license) giúp bạn không phải lo các vướng mắc pháp lý, và được dùng nhạc trên toàn cầu, trên tất cả các nền tảng.
-
-Đội ngũ Music Curation (tuyển chọn nhạc) của Epidemic Sound cung cấp các dịch vụ sau:
-
-- **Quick Picks:** Gợi ý nhạc nhanh dựa trên brief ngắn. Phù hợp với khách hàng có hạn chót gấp nhưng không muốn hy sinh chất lượng.
-- **Curated Selects:** Playlist tuyển chọn riêng dựa trên brief chi tiết của khách hàng. Phù hợp khi bạn làm nội dung đều đặn, không phải lúc gấp rút phút chót.
-- **Sound Supervision:** Epidemic Sound chịu trách nhiệm toàn bộ chiến lược nhạc và âm thanh cho ý tưởng nội dung của bạn.
-- **Sonic Branding Playbook:** Xây dựng chiến lược âm nhạc toàn diện, gồm hồ sơ âm thanh của thương hiệu, bộ hướng dẫn sử dụng, playlist và kế hoạch dài hạn. Dịch vụ này biến nhạc từ một lựa chọn mang tính chiến thuật thành tài sản chiến lược.
-- **Bespoke Creations:** Nhạc và bộ nhận diện âm thanh được sáng tác riêng theo đặt hàng, giúp củng cố bản sắc thương hiệu.
-- **Sound Workshops:** Các buổi workshop tương tác giúp thương hiệu có thêm cảm hứng và cách tiếp cận mới với nhạc và âm thanh, kèm mẹo từ đội ngũ Music Curation.
+Kho nhạc Epidemic Sound đi kèm [giấy phép trực tiếp](/blog/giay-phep-truc-tiep-la-gi/) (direct license), nên bạn không phải lo các vướng mắc pháp lý và được dùng nhạc trên toàn cầu, trên các nền tảng. Bạn có thể chọn một nhóm bài làm nền cho thương hiệu rồi dùng nhất quán ở từng kênh, từ quảng cáo, mạng xã hội tới video nội bộ.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/05/rainbow-coming-from-tv.webp" alt="Cầu vồng toả ra từ chiếc TV" width="1920" height="1200" loading="lazy" decoding="async" />
 
-Đội ngũ Music Curation không chỉ cung cấp dịch vụ. Họ xác định và định hình bản sắc âm thanh của thương hiệu, xem thương hiệu đứng ở đâu trong ngành và làm sao để đi trước đối thủ.
+Âm thanh thương hiệu cần linh hoạt ở từng điểm chạm và nền tảng để tiếp cận đúng người theo những cách khác nhau. Một bộ nhạc thống nhất giúp khách hàng nhận ra bạn dù họ gặp thương hiệu ở đâu.
 
-Thương hiệu của bạn không thể làm vừa lòng tất cả, và Epidemic Sound hiểu điều đó. Âm thanh thương hiệu cần linh hoạt ở từng điểm chạm và nền tảng, tiếp cận đúng người theo những cách khác nhau. Đội ngũ dùng phân tích dữ liệu, theo dõi xu hướng và nghiên cứu mạng xã hội để đưa thương hiệu tới những vùng âm thanh mà khán giả dễ đồng cảm nhất.
-
-Tất cả những điều trên, cùng nhiều hạng mục khác, được gắn kết bằng một logo âm thanh làm riêng cho thương hiệu. Đây là dịch vụ may đo được nhiều khách hàng doanh nghiệp của Epidemic Sound tin dùng, trong đó có nhiều thương hiệu quen thuộc.
-
-Doanh nghiệp vừa và nhỏ có thể bắt đầu với gói Business. Nếu thương hiệu của bạn cần xây dựng nhận diện âm thanh bài bản hoặc cần nhạc cho nhiều kênh cùng lúc, [nhận tư vấn](/lien-he/) để chọn gói và dịch vụ phù hợp.
+Doanh nghiệp vừa và nhỏ có thể bắt đầu với gói Business. Nếu thương hiệu của bạn cần nhạc có giấy phép cho nhiều kênh cùng lúc, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

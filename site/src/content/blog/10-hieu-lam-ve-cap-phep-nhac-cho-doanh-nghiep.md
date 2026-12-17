@@ -131,7 +131,7 @@ Gói này có tất cả những gì một thương hiệu cần để dùng nh�
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/11/editing-footage.webp" alt="Dựng video" width="1921" height="1201" loading="lazy" decoding="async" />
 
-Levi's, Warner Bros. Discovery, The Telegraph, Miami Dolphins và nhiều thương hiệu khác đều dùng nhạc Epidemic Sound cho nội dung của mình. Họ dùng [gói Enterprise](https://www.epidemicsound.com/enterprise/?ref=epidemicsound.com), được thiết kế riêng theo nhu cầu, gồm toàn bộ quyền lợi của [gói Pro](https://www.epidemicsound.com/our-plans/pro-plan/) và thêm nhiều quyền lợi khác.
+Levi's, Warner Bros. Discovery, The Telegraph, Miami Dolphins và nhiều thương hiệu khác đều dùng nhạc Epidemic Sound cho nội dung của mình. Họ dùng [gói Enterprise](/doanh-nghiep/), được thiết kế riêng theo nhu cầu, gồm toàn bộ quyền lợi của [gói Pro](/bang-gia/) và thêm nhiều quyền lợi khác.
 
 Cụ thể:
 

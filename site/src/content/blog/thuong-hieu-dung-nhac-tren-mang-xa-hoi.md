@@ -152,7 +152,7 @@ Nhạc không phải việc để làm sau cùng. Dồn việc chọn bài, đ�
 
 Lên kế hoạch chọn nhạc sớm giúp bạn tránh những quyết định vội vàng vào phút chót. Một [đối tác âm nhạc chuyên trách](/blog/chon-doi-tac-am-nhac-cho-thuong-hieu/) như Epidemic Sound có thể giúp thương hiệu xây dựng [chiến lược âm thanh](/blog/sonic-branding-la-gi/) rõ ràng, hướng dẫn bạn chọn nhạc, và nhiều việc khác.
 
-[→ Xây dựng nhận diện âm thanh (sonic branding)](https://www.epidemicsound.com/business/sonic-branding/)
+[→ Xây dựng nhận diện âm thanh (sonic branding)](/blog/sonic-branding-la-gi/)
 
 ### Lên kế hoạch cho nhiều nền tảng
 

@@ -10,7 +10,7 @@ cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/co
 
 > **Tóm tắt:** Phần lớn các vụ kiện về nhạc AI xoay quanh cáo buộc rằng công ty AI đã lấy tác phẩm âm nhạc để huấn luyện mô hình mà không xin giấy phép hay quyền cần thiết. Doanh nghiệp có thể tránh rủi ro bằng cách dùng nhạc từ một đối tác như Epidemic Sound, đơn vị sở hữu toàn bộ quyền cần thiết với nhạc trong kho.
 
-Ngành sáng tạo đang thay đổi rất nhanh, có khi nhanh quá. [AI](https://www.epidemicsound.com/blog/tag/ai/) tạo sinh đã thay đổi cách tạo, chỉnh và dùng nhạc trong video, giúp làm nhanh hơn và thử nghiệm nhiều hơn. Với [thương hiệu](https://www.epidemicsound.com/business/brands/), [đài truyền hình](https://www.epidemicsound.com/business/broadcasters/) và [đơn vị xuất bản nội dung số](https://www.epidemicsound.com/business/digital-publishers/), AI có thể là công cụ rất mạnh.
+Ngành sáng tạo đang thay đổi rất nhanh, có khi nhanh quá. [AI](https://www.epidemicsound.com/blog/tag/ai/) tạo sinh đã thay đổi cách tạo, chỉnh và dùng nhạc trong video, giúp làm nhanh hơn và thử nghiệm nhiều hơn. Với [thương hiệu, đài truyền hình và đơn vị xuất bản nội dung số](/doanh-nghiep/), AI có thể là công cụ rất mạnh.
 
 Nhưng AI cũng kéo theo nhiều vấn đề pháp lý phức tạp.
 

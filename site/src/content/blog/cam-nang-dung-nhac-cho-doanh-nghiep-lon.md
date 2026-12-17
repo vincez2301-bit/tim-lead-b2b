@@ -14,7 +14,7 @@ Quảng cáo dùng âm thanh nhận diện thương hiệu có khả năng lọt
 
 Cẩm nang là cách Epidemic Sound giúp doanh nghiệp lấp khoảng trống đó. Tài liệu giúp đội marketing và nội dung ở doanh nghiệp lớn có chiến lược cấp phép nhạc bài bản, tạo ra kết quả kinh doanh đo được, và có lợi thế cạnh tranh trên thị trường toàn cầu.
 
-Muốn nhận bản đầy đủ của cẩm nang, bạn có thể [liên hệ đội ngũ Epidemic Sound Việt Nam](/lien-he/).
+Nếu muốn áp dụng các nguyên tắc trong cẩm nang cho doanh nghiệp của mình, bạn có thể [nhận tư vấn](/lien-he/) từ đội ngũ Epidemic Sound Việt Nam.
 
 ## Cẩm nang dùng nhạc cho doanh nghiệp lớn là gì?
 

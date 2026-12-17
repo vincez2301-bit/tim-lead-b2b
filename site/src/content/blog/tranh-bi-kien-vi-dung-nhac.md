@@ -30,7 +30,7 @@ Trước khi đi vào chi tiết, bạn nên nắm vài điều cơ bản về [
 
 Cấp phép nhạc là thủ tục pháp lý, trong đó chủ sở hữu quyền cho phép người khác dùng một bản nhạc. Điều khoản mỗi thoả thuận một khác: có thoả thuận đắt hơn, phức tạp hơn và hạn chế hơn những thoả thuận khác.
 
-Giấy phép giúp bảo vệ tài sản trí tuệ của nghệ sĩ, người viết nhạc và các chủ sở hữu quyền khác. Đổi lại, âm nhạc góp phần tạo nên [nhận diện thương hiệu bằng âm thanh](https://www.epidemicsound.com/business/sonic-branding/) (sonic branding), biến nội dung hay thành những khoảnh khắc văn hoá đáng nhớ.
+Giấy phép giúp bảo vệ tài sản trí tuệ của nghệ sĩ, người viết nhạc và các chủ sở hữu quyền khác. Đổi lại, âm nhạc góp phần tạo nên [nhận diện thương hiệu bằng âm thanh](/blog/sonic-branding-la-gi/) (sonic branding), biến nội dung hay thành những khoảnh khắc văn hoá đáng nhớ.
 
 Phần lớn bài nhạc có nhiều chủ sở hữu quyền, nên việc cấp phép và các thoả thuận đi kèm có thể khá rối. Thường thì doanh nghiệp phải xin phép cả quyền đối với phần sáng tác lẫn quyền đối với bản ghi âm. Đây là hai quyền khác nhau, và có thể thuộc về nhiều chủ sở hữu khác nhau. Sai sót thường xảy ra chính vì sự phức tạp này.
 
