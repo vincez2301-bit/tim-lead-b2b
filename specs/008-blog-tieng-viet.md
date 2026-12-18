@@ -79,3 +79,10 @@
 - Chọn từ trang onboarding của Epidemic Sound (bài được đọc nhiều, đã dịch sang 6 thứ tiếng, chưa có tiếng Việt).
 - 6 bài: kiếm tiền trên Facebook, TikTok LIVE, stems trong âm nhạc, viết kịch bản video YouTube, thử nghiệm A/B thumbnail YouTube, CapCut. Tổng 44 bài.
 - Bỏ qua: bài xếp hạng (nền tảng trả tiền nhiều nhất, kênh YouTube nhiều người xem nhất), bài ghi năm 2024, Twitch, X, bài chỉ hợp người làm nội dung cá nhân (lên xu hướng, 1.000 người theo dõi Instagram, 8D audio).
+- Việt chốt: giữ như hiện tại, không dịch nhóm bài cho người làm nội dung cá nhân.
+
+## Đợt 5 đã đăng (18/12/2026)
+- 10 bài cho doanh nghiệp: Đạo luật AI của EU, cấp phép nhạc để kiếm tiền an toàn, chọn nhạc cho video cảm nhận khách hàng, 4 mẹo sonic branding, spec ad, TikTok Shop, thêm nhạc vào TikTok, thêm nhạc vào Instagram, tìm nhạc bằng công cụ AI, chọn nhạc cho video. Tổng 54 bài.
+- Bỏ qua: bài quá ngắn (EU Copyright Directive), bài khách mời của trang khác, bài trùng chủ đề đã có (nhạc cho video thể thao), bài năm 2019 cho công ty sản xuất video.
+- Bài TikTok Shop ghi rõ danh sách 8 thị trường là số liệu năm 2023.
+- Thanh phân trang blog cho phép xuống dòng trên điện thoại (5 trang trở lên bị tràn ngang).

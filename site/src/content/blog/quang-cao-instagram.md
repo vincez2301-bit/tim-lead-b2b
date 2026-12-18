@@ -68,7 +68,7 @@ Sau các định dạng cơ bản, bạn cũng nên tìm hiểu các định d�
 
 ### Quảng cáo Stories
 
-Quảng cáo này hiện khi người dùng [xem mục Stories](https://www.epidemicsound.com/blog/how-to-add-music-to-instagram-stories-posts-and-reels/). Quảng cáo có thể là video hoặc ảnh, và bạn có thể thêm emoji, sticker, bộ lọc, GIF cùng nhiều thứ khác. Mỗi ngày có hơn 500 triệu người xem Stories, nên đây là định dạng tốt để tăng độ phủ.
+Quảng cáo này hiện khi người dùng [xem mục Stories](/blog/cach-them-nhac-vao-instagram/). Quảng cáo có thể là video hoặc ảnh, và bạn có thể thêm emoji, sticker, bộ lọc, GIF cùng nhiều thứ khác. Mỗi ngày có hơn 500 triệu người xem Stories, nên đây là định dạng tốt để tăng độ phủ.
 
 ### Quảng cáo Explore
 

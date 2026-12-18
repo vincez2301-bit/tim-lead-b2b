@@ -53,7 +53,7 @@ Có. Kho nhạc này không phải lớn nhất hay đầy đủ nhất, nhưng 
 
 ## Có dùng nhạc có bản quyền trong Instagram Stories được không?
 
-Có, bạn dùng được nhạc trong [Instagram Stories](https://www.epidemicsound.com/blog/how-to-add-music-to-instagram-stories-posts-and-reels/). Stories cho phép dùng cả nhạc thu âm lẫn nhạc biểu diễn trực tiếp, trừ ở những quốc gia hiện đang hạn chế dùng nhạc. Nội dung của bạn cần có phần hình, và bạn có thể dùng kho nhạc của Instagram.
+Có, bạn dùng được nhạc trong [Instagram Stories](/blog/cach-them-nhac-vao-instagram/). Stories cho phép dùng cả nhạc thu âm lẫn nhạc biểu diễn trực tiếp, trừ ở những quốc gia hiện đang hạn chế dùng nhạc. Nội dung của bạn cần có phần hình, và bạn có thể dùng kho nhạc của Instagram.
 
 Nếu muốn chủ động hơn khi đăng nhạc lên Instagram, bạn có thể dùng kho nhạc Epidemic Sound với hơn 55.000 bài nhạc và 250.000 hiệu ứng âm thanh cùng các biến thể.
 

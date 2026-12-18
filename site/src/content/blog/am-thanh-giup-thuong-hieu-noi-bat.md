@@ -46,7 +46,7 @@ Công nghệ và thị hiếu thay đổi thì cách khách hàng nhận ra và 
 
 Đáng chú ý nhất, Jennifer Aaker của Đại học Stanford cho rằng [câu chuyện dễ nhớ hơn số liệu đơn thuần tới 22 lần](https://www.youtube.com/watch?v=oB7FfKPMZvw). Hơi trớ trêu khi bài này dựa nhiều vào số liệu, nhưng những phát hiện trên cho thấy nhận diện âm thanh không chỉ giúp khách hàng nhận ra thương hiệu. Nó còn tạo lòng trung thành và sự gắn bó.
 
-Xem thêm: [mẹo xây dựng nhận diện âm thanh cho thương hiệu](https://www.epidemicsound.com/blog/sonic-branding-for-brands/)
+Xem thêm: [mẹo xây dựng nhận diện âm thanh cho thương hiệu](/blog/meo-lam-sonic-branding/)
 
 ## Âm thanh có thật sự cần thiết? Nghiên cứu nói là có
 

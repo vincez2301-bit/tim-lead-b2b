@@ -20,7 +20,7 @@ Loạt **bốn bài** dưới đây giúp bạn chọn nhạc nền cho bốn lo
 
 - [**Video giải thích (explainer)**](https://www.epidemicsound.com/blog/part-one-a-guide-to-picking-the-best-music-for-explainer-videos/)
 - [**Video quảng bá (promo)**](https://www.epidemicsound.com/blog/part-two-how-to-choose-the-best-music-for-promos/)
-- [**Video cảm nhận khách hàng**](https://www.epidemicsound.com/blog/the-art-of-choosing-great-music-for-customer-testimonials/)
+- [**Video cảm nhận khách hàng**](/blog/chon-nhac-cho-video-cam-nhan-khach-hang/)
 - [**Video văn hoá doanh nghiệp**](https://www.epidemicsound.com/blog/best-audio-for-company-culture-videos/)
 
 ### Từ nhạc sến đến nhạc điện ảnh: nhạc nền video B2B đã thay đổi ra sao
@@ -65,6 +65,6 @@ Cách Radiohead kết hợp nhạc cụ với âm thanh điện tử tạo ra c�
 
 Muốn có âm thanh như vậy? Bạn có thể nghe album [Showreel](https://www.epidemicsound.com/albums/album/1551/) trong kho nhạc Epidemic Sound.
 
-Muốn tìm hiểu thêm cách chọn nhạc cho video marketing B2B? Bạn có thể đọc cả bốn bài trong loạt bài: [video giải thích](https://www.epidemicsound.com/blog/part-one-a-guide-to-picking-the-best-music-for-explainer-videos/), [video quảng bá](https://www.epidemicsound.com/blog/part-two-how-to-choose-the-best-music-for-promos/), [video cảm nhận khách hàng](https://www.epidemicsound.com/blog/the-art-of-choosing-great-music-for-customer-testimonials/) và [video văn hoá doanh nghiệp](https://www.epidemicsound.com/blog/best-audio-for-company-culture-videos/).
+Muốn tìm hiểu thêm cách chọn nhạc cho video marketing B2B? Bạn có thể đọc cả bốn bài trong loạt bài: [video giải thích](https://www.epidemicsound.com/blog/part-one-a-guide-to-picking-the-best-music-for-explainer-videos/), [video quảng bá](https://www.epidemicsound.com/blog/part-two-how-to-choose-the-best-music-for-promos/), [video cảm nhận khách hàng](/blog/chon-nhac-cho-video-cam-nhan-khach-hang/) và [video văn hoá doanh nghiệp](https://www.epidemicsound.com/blog/best-audio-for-company-culture-videos/).
 
 Epidemic Sound có hơn 55.000 bài nhạc cùng kho hiệu ứng âm thanh để doanh nghiệp dùng trong video marketing mà không lo bản quyền. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp với đội ngũ của bạn.
