@@ -45,28 +45,59 @@ const stats = [
 
 const faqs = [
   {
+    q: "Nhạc in-store là gì?",
+    a: "Là nhạc nền phát tại cửa hàng, nhà hàng, khách sạn và các không gian kinh doanh khác. Nhạc được chọn theo từng không gian để tạo không khí và giúp khách thấy dễ chịu hơn.",
+  },
+  {
+    q: "Vì sao cửa hàng nên mở nhạc nền?",
+    a: "Nhạc nền tạo không khí cho cửa hàng, thể hiện phong cách thương hiệu và che bớt tiếng ồn. Khách thấy thoải mái thì cũng dễ ở lại lâu hơn.",
+  },
+  {
+    q: "Dịch vụ phù hợp với những ai?",
+    a: "Từ một cửa hàng đến chuỗi hàng trăm điểm bán: bán lẻ, nhà hàng, quán cà phê, khách sạn, phòng tập, spa và văn phòng.",
+  },
+  {
     q: "Có thể mở nhạc từ ứng dụng nghe nhạc cá nhân tại cửa hàng không?",
     a: "Không. Tài khoản nghe nhạc cá nhân chỉ dùng cho mục đích cá nhân, không gồm quyền phát nhạc tại nơi kinh doanh.",
   },
   {
     q: "Vì sao cửa hàng cần giấy phép nhạc riêng?",
-    a: "Phát nhạc ở nơi kinh doanh cần quyền biểu diễn công cộng. Giấy phép của Epidemic Sound đã gồm quyền này.",
+    a: "Phát nhạc ở nơi kinh doanh cần quyền biểu diễn công cộng. Mở nhạc mà không có giấy phép phù hợp là vi phạm bản quyền và có thể bị xử phạt. Giấy phép của Epidemic Sound đã gồm quyền này.",
   },
   {
     q: "Nhạc của Epidemic Sound đến từ đâu?",
-    a: "Epidemic Sound sở hữu 100% bản quyền các bài nhạc, gồm cả bản ghi âm và phần sáng tác. Vì vậy một giấy phép là đủ.",
+    a: "Từ các nghệ sĩ và nhà sản xuất ở nhiều nước, trong đó có những người từng đoạt giải Grammy. Kho nhạc được bổ sung bài mới thường xuyên.",
+  },
+  {
+    q: "Giấy phép của Epidemic Sound khác gì?",
+    a: "Epidemic Sound sở hữu 100% quyền của từng bài: bản ghi âm, quyền của người biểu diễn và phần sáng tác. Vì vậy với nhạc của Epidemic Sound, bạn chỉ cần một giấy phép.",
+  },
+  {
+    q: "Làm sao để đăng ký?",
+    a: "Bấm Đăng ký danh sách chờ để gửi email. Bạn ghi tên thương hiệu, số cửa hàng, thành phố và loại hình kinh doanh để được tư vấn sát nhu cầu hơn.",
   },
   {
     q: "Khi nào tôi được liên hệ?",
     a: "Khi đủ số lượng đăng ký, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ từng đơn vị để tư vấn. Chi phí tuỳ theo số cửa hàng và nhu cầu của bạn.",
   },
 ];
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 ---
 
 <Base
   title="Nhạc cho cửa hàng"
   description="Nhạc nền có giấy phép cho cửa hàng, nhà hàng, quán cà phê, khách sạn, phòng tập và spa. Đăng ký danh sách chờ, đội ngũ Epidemic Sound tại Việt Nam sẽ liên hệ khi đủ số lượng."
 >
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
   <section class="hero tone-cream">
     <div class="wrap hero-grid">
       <div>
