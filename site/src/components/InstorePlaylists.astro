@@ -1,7 +1,7 @@
 ---
 // Nhạc gợi ý cho từng loại không gian (theo các trang epidemicsound.com/instore/).
-// Chỉ minh hoạ: không phát nhạc, không dẫn tới trang bài nhạc. Nhạc cho cửa hàng dùng giấy phép riêng,
-// khác gói đăng ký cho video, nên lời kêu gọi duy nhất là đăng ký danh sách chờ.
+// Web này không phát nhạc: mỗi bài dẫn tới trang nghe chính thức trên epidemicsound.com (mở tab mới).
+// Nhạc cho cửa hàng dùng giấy phép riêng, khác gói đăng ký cho video, nên ghi chú điều này ngay dưới danh sách.
 import { INSTORE_VENUES } from "../data/instore";
 import type { Tone } from "../data/tone";
 interface Props {
@@ -10,6 +10,7 @@ interface Props {
 }
 const { waitlistHref, tone = "tan" } = Astro.props;
 const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=webp&quality=80`;
+const listen = (title: string) => `Nghe ${title} trên Epidemic Sound (mở tab mới)`;
 ---
 
 <section class:list={["section", "tight", "ipl", `tone-${tone}`]} aria-labelledby="ipl-title">
@@ -45,11 +46,18 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
             tabindex="0"
             hidden={i !== 0}
           >
-            <p class="note">{v.note}</p>
+            <div class="head">
+              <p class="note">{v.note}</p>
+              <a class="more" href={v.page} target="_blank" rel="noopener">
+                Nghe cả playlist trên Epidemic Sound
+              </a>
+            </div>
             <h3 class="label"><span class="desk">Được nghe nhiều</span><span class="mob">Bài gợi ý</span></h3>
             <ul class="cards strip">
               {[...v.popular.map((t) => ({ t, extra: false })), ...v.more.map((t) => ({ t, extra: true }))].map(({ t, extra }) => (
                 <li class:list={["card", { extra }]}>
+                  <a href={t.href} target="_blank" rel="noopener" aria-label={listen(t.title)}>
+                  <span class="cover">
                   <img
                     src={img(t.cover, 208)}
                     srcset={`${img(t.cover, 208)} 208w, ${img(t.cover, 416)} 416w`}
@@ -60,8 +68,13 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
                     loading="lazy"
                     decoding="async"
                   />
+                  <span class="play" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+                  </span>
+                  </span>
                   <span class="title">{t.title}</span>
                   <span class="artist">{t.artist}</span>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -69,6 +82,8 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
             <ul class="rows desk">
               {v.more.map((t) => (
                 <li class="row">
+                  <a href={t.href} target="_blank" rel="noopener" aria-label={listen(t.title)}>
+                  <span class="thumb">
                   <img
                     src={img(t.cover, 96)}
                     width="48"
@@ -77,11 +92,16 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
                     loading="lazy"
                     decoding="async"
                   />
+                  <span class="play" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+                  </span>
+                  </span>
                   <span class="meta">
                     <span class="title">{t.title}</span>
                     <span class="artist">{t.artist}</span>
                   </span>
                   <span class="genre">{t.genre}</span>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -93,7 +113,7 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
     <div class="foot">
       <a class="btn" href={waitlistHref}>Đăng ký danh sách chờ</a>
       <p class="small muted">
-        Nhạc trên đây chỉ để minh hoạ. Nhạc phát tại cửa hàng dùng giấy phép riêng, khác gói đăng ký dùng cho video.
+        Bấm vào bài để nghe trên trang Epidemic Sound. Nhạc phát tại cửa hàng dùng giấy phép riêng, khác gói đăng ký dùng cho video.
       </p>
     </div>
   </div>
@@ -176,11 +196,86 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
     outline-offset: 3px;
   }
   .panel {
-    padding-top: 16px;
+    padding-top: 10px;
+  }
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 24px;
+    margin-bottom: 4px;
   }
   .note {
-    margin: 0 0 12px;
+    margin: 0;
     max-width: 60ch;
+  }
+  .more {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--fg);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .more::after {
+    content: "↗";
+    margin-left: 6px;
+  }
+  .card a,
+  .row a {
+    color: var(--fg);
+    text-decoration: none;
+  }
+  .card a {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .cover,
+  .thumb {
+    position: relative;
+    display: block;
+  }
+  .play {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: #121212;
+    color: #ffffff;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+  }
+  .cover .play {
+    right: 8px;
+    bottom: 8px;
+    width: 40px;
+    height: 40px;
+  }
+  .thumb .play {
+    inset: 10px;
+    width: 28px;
+    height: 28px;
+    opacity: 0;
+  }
+  .card a:hover .play,
+  .row a:hover .play {
+    background: var(--c-yellow);
+    color: #121212;
+    transform: scale(1.06);
+    opacity: 1;
+  }
+  .card a:hover .title,
+  .row a:hover .title {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .card a:focus-visible,
+  .row a:focus-visible,
+  .more:focus-visible {
+    outline: 2px solid var(--c-yellow);
+    outline-offset: 3px;
   }
   .label {
     margin: 0 0 10px;
@@ -248,13 +343,16 @@ const img = (url: string, w: number) => `${url}?width=${w}&height=${w}&format=we
     display: none;
   }
   .row {
+    min-width: 0;
+    border-top: 1px solid var(--line);
+  }
+  .row a {
     display: grid;
     grid-template-columns: 48px minmax(0, 1fr) auto;
     align-items: center;
     gap: 12px;
     min-width: 0;
     padding: 6px 0;
-    border-top: 1px solid var(--line);
   }
   .row img {
     display: block;
