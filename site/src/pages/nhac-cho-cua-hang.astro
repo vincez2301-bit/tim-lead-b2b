@@ -5,6 +5,7 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Cta from "../components/Cta.astro";
 import Marquee from "../components/Marquee.astro";
+import InstorePlaylists from "../components/InstorePlaylists.astro";
 import { SITE } from "../data/site";
 import heroImg from "../assets/img/instore-cocktail-orange.jpg";
 
@@ -123,6 +124,8 @@ const faqs = [
       </ul>
     </div>
   </section>
+
+  <InstorePlaylists waitlistHref={waitlistMail} />
 
   <section class="section tone-white" id="hoi-dap">
     <div class="wrap qa-grid">
