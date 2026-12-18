@@ -125,7 +125,7 @@ Video dài cho nhà sáng tạo thêm cơ hội để quảng cáo phát huy hi�
 
 ### 5. Quên RPM đi, tập trung làm nội dung tốt nhất có thể
 
-Không phải quên **hẳn** RPM. RPM quan trọng, nhưng chỉ phát huy khi nội dung đã vững. Vì vậy, bạn nên chăm chút [ảnh thumbnail](https://www.epidemicsound.com/blog/a-b-test-youtube-thumbnails/), cải thiện [SEO](https://www.epidemicsound.com/blog/seo-for-youtube/), và làm nội dung khiến người xem muốn tương tác.
+Không phải quên **hẳn** RPM. RPM quan trọng, nhưng chỉ phát huy khi nội dung đã vững. Vì vậy, bạn nên chăm chút [ảnh thumbnail](/blog/thu-nghiem-thumbnail-youtube/), cải thiện [SEO](https://www.epidemicsound.com/blog/seo-for-youtube/), và làm nội dung khiến người xem muốn tương tác.
 
 Những việc này giúp thuật toán YouTube đánh giá tốt kênh của bạn và đề xuất nội dung tới những người xem phù hợp khác. Nếu họ xem và tương tác, RPM của bạn cũng sẽ tốt lên.
 

@@ -20,7 +20,7 @@ Miễn là video nằm trong giới hạn 10 phút của TikTok, bạn có thể
 
 ## Làm sao dùng nhạc dài hơn một phút cho video TikTok?
 
-Để dùng trọn một bài nhạc, hoặc nhiều bài có tổng thời lượng hơn 60 giây, bạn cần [dựng video](https://www.epidemicsound.com/blog/tag/video-editing/) bên ngoài ứng dụng TikTok. Bạn có thể dùng ứng dụng đi kèm TikTok như [CapCut](https://www.epidemicsound.com/blog/what-is-capcut/), hoặc phần mềm dựng video khác tuỳ ý.
+Để dùng trọn một bài nhạc, hoặc nhiều bài có tổng thời lượng hơn 60 giây, bạn cần [dựng video](https://www.epidemicsound.com/blog/tag/video-editing/) bên ngoài ứng dụng TikTok. Bạn có thể dùng ứng dụng đi kèm TikTok như [CapCut](/blog/capcut-la-gi/), hoặc phần mềm dựng video khác tuỳ ý.
 
 Miễn là bạn [đang dùng gói Epidemic Sound phù hợp](/bang-gia/), bạn chỉ cần chọn, chỉnh và tải về bài nhạc muốn dùng. Thêm nhạc vào timeline của dự án, xuất tệp, rồi đăng lên TikTok.
 

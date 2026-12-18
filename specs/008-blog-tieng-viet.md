@@ -72,5 +72,10 @@
 - 12 bài: cấp phép nhạc cho nội dung KOL/KOC (Influencer Workflows), mô hình cấp phép của Epidemic Sound, chọn nhạc cho video marketing B2B, cấp phép nhạc cho game, nhạc cho podcast, cam kết của Epidemic Sound về AI, quảng cáo Facebook, Instagram, YouTube, TikTok, dùng cả bài nhạc trên TikTok, giọng đọc AI. Tổng 38 bài.
 - Link trang bán hàng của Epidemic Sound toàn cầu được đổi về /doanh-nghiep/, /bang-gia/ hoặc /lien-he/. Giữ link case study khách hàng (Starwave, Slate).
 - Số liệu thống nhất: kho hơn 55.000 bài, 250.000 hiệu ứng âm thanh (sửa cả 2 bài đợt 1), tiền trả nghệ sĩ theo số quý 1/2026.
-- Chưa chắc, cần Việt xác nhận: Influencer Workflows và giọng đọc AI (Voices) có bán qua đội Việt Nam không.
+- Đã xác nhận: giọng đọc AI có sẵn trong nền tảng. Influencer Workflows đi kèm gói Enterprise (thương hiệu thêm KOL/KOC vào tài khoản, kênh của họ được safelist).
 - Còn: Việt đọc kiểm tra ngẫu nhiên.
+
+## Đợt 4 đã đăng (18/12/2026)
+- Chọn từ trang onboarding của Epidemic Sound (bài được đọc nhiều, đã dịch sang 6 thứ tiếng, chưa có tiếng Việt).
+- 6 bài: kiếm tiền trên Facebook, TikTok LIVE, stems trong âm nhạc, viết kịch bản video YouTube, thử nghiệm A/B thumbnail YouTube, CapCut. Tổng 44 bài.
+- Bỏ qua: bài xếp hạng (nền tảng trả tiền nhiều nhất, kênh YouTube nhiều người xem nhất), bài ghi năm 2024, Twitch, X, bài chỉ hợp người làm nội dung cá nhân (lên xu hướng, 1.000 người theo dõi Instagram, 8D audio).

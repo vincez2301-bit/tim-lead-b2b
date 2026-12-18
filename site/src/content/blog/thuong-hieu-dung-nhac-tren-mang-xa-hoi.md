@@ -148,7 +148,7 @@ Cấp phép nhạc vốn đã khó. Cộng thêm việc mạng xã hội thay đ
 
 Nhạc không phải việc để làm sau cùng. Dồn việc chọn bài, đặt nhạc vào đâu và các vấn đề pháp lý tới phút chót có thể gây rắc rối. Nếu bài bạn cần không dùng được trên nền tảng hoặc ở khu vực bạn chọn thì sao?
 
-Để tránh chuyện này, đưa nhạc vào dự án ngay từ giai đoạn tiền kỳ. Nếu đã có ý tưởng rõ, bạn có thể ghi luôn vào bản nháp đầu tiên của [kịch bản](https://www.epidemicsound.com/blog/how-to-write-a-video-script-for-youtube/), [storyboard](https://www.epidemicsound.com/blog/what-is-a-storyboard/) hay [danh sách cảnh quay](https://www.epidemicsound.com/blog/what-is-a-shot-list/). Cách này giảm nguy cơ dùng phải bài nhạc lạc tông hoặc không dùng được.
+Để tránh chuyện này, đưa nhạc vào dự án ngay từ giai đoạn tiền kỳ. Nếu đã có ý tưởng rõ, bạn có thể ghi luôn vào bản nháp đầu tiên của [kịch bản](/blog/viet-kich-ban-video-youtube/), [storyboard](https://www.epidemicsound.com/blog/what-is-a-storyboard/) hay [danh sách cảnh quay](https://www.epidemicsound.com/blog/what-is-a-shot-list/). Cách này giảm nguy cơ dùng phải bài nhạc lạc tông hoặc không dùng được.
 
 Lên kế hoạch chọn nhạc sớm giúp bạn tránh những quyết định vội vàng vào phút chót. Một [đối tác âm nhạc chuyên trách](/blog/chon-doi-tac-am-nhac-cho-thuong-hieu/) như Epidemic Sound có thể giúp thương hiệu xây dựng [chiến lược âm thanh](/blog/sonic-branding-la-gi/) rõ ràng, hướng dẫn bạn chọn nhạc, và nhiều việc khác.
 

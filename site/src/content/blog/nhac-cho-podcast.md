@@ -129,7 +129,7 @@ Epidemic Sound làm việc với các công ty podcast nổi tiếng như Acast,
 
 Hãng truyền thông số [Slate](https://www.epidemicsound.com/enterprise/slate/) chọn Epidemic Sound vì Slate đặt tiêu chuẩn cao. Slate muốn làm nội dung chất lượng, theo nhu cầu riêng và với tốc độ nhanh, mà không vướng các rào cản bản quyền thường gặp với cách cấp phép truyền thống.
 
-Giờ đây, đội sản xuất podcast của Slate tìm nhạc dễ hơn, biên tập gọn hơn và tự do tuỳ chỉnh bài nhạc bằng [stems](https://www.epidemicsound.com/blog/what-are-stems-in-music-production/) (các lớp nhạc tách riêng). Tất cả nằm trong một mô hình cấp phép tiện lợi và chặt chẽ về pháp lý.
+Giờ đây, đội sản xuất podcast của Slate tìm nhạc dễ hơn, biên tập gọn hơn và tự do tuỳ chỉnh bài nhạc bằng [stems](/blog/stem-nhac-la-gi/) (các lớp nhạc tách riêng). Tất cả nằm trong một mô hình cấp phép tiện lợi và chặt chẽ về pháp lý.
 
 Những khách hàng như Slate và Acast làm việc với Epidemic Sound vì những gì Epidemic Sound cung cấp không dừng ở [nhạc royalty-free](https://www.epidemicsound.com/music/). Epidemic Sound lo phần cấp phép rắc rối, để bạn dành thời gian cho podcast.
 

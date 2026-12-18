@@ -20,7 +20,7 @@ Năm 2021, chỉ hai năm sau khi bắt đầu chạy quảng cáo, TikTok đã 
 
 ## TikTok Ads Manager là gì?
 
-TikTok có công cụ quản lý quảng cáo riêng, với cái tên dễ đoán: [TikTok Ads Manager](https://ads.tiktok.com/i18n/signup/). Công cụ này giống [hệ thống quảng cáo của Facebook](https://www.epidemicsound.com/blog/how-to-monetize-facebook/), nhưng có ít lựa chọn nhắm mục tiêu hơn. Dù vậy, phần lớn thương hiệu vẫn sẵn sàng thử, vì lượng người tiếp cận rất lớn.
+TikTok có công cụ quản lý quảng cáo riêng, với cái tên dễ đoán: [TikTok Ads Manager](https://ads.tiktok.com/i18n/signup/). Công cụ này giống [hệ thống quảng cáo của Facebook](/blog/kiem-tien-tren-facebook/), nhưng có ít lựa chọn nhắm mục tiêu hơn. Dù vậy, phần lớn thương hiệu vẫn sẵn sàng thử, vì lượng người tiếp cận rất lớn.
 
 Bạn cũng có thể dùng TikTok Ads Manager để chạy chiến dịch quảng cáo trên [Lemon8](https://www.epidemicsound.com/blog/what-is-lemon8/).
 
@@ -175,6 +175,6 @@ Trên đây là cách dùng quảng cáo TikTok. Đây là sân chơi cạnh tra
 
 Nếu cần nhạc cho video quảng cáo, nhạc của Epidemic Sound có sẵn trên TikTok, và bạn cũng dùng được kho nhạc trên Twitch, Instagram, YouTube và Facebook. Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải lo chuyện cấp phép. Kho có hơn 55.000 bài thuộc gần như đủ các thể loại, kèm công cụ tìm nhạc nâng cao dùng không giới hạn.
 
-Video dài hơn một phút thì sao? Bạn ghép nhạc bằng ứng dụng bên ngoài như [CapCut](https://www.epidemicsound.com/blog/what-is-capcut/) trước khi đăng, TikTok sẽ không tắt tiếng.
+Video dài hơn một phút thì sao? Bạn ghép nhạc bằng ứng dụng bên ngoài như [CapCut](/blog/capcut-la-gi/) trước khi đăng, TikTok sẽ không tắt tiếng.
 
 Bạn cần nhạc cho quảng cáo TikTok của thương hiệu? Xem [bảng giá](/bang-gia/) để so sánh các gói, hoặc [nhận tư vấn](/lien-he/) để chọn gói hợp với kế hoạch quảng cáo của bạn.

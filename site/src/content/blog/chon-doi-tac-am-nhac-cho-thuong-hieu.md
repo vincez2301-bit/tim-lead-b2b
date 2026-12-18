@@ -63,7 +63,7 @@ Tất nhiên, yêu âm nhạc là một lợi thế khi chọn nhạc cho nội 
 
 *Jordin Sparks, nghệ sĩ của Epidemic Sound*
 
-Một đối tác âm nhạc chuyên trách sẽ đào sâu ở những chỗ khách hàng không tự làm được, từ chọn đúng bài nhạc đến lục tìm trong [stems](https://www.epidemicsound.com/blog/what-are-stems-in-music-production/) (các lớp nhạc tách riêng) để sản phẩm cuối có thêm điểm nhấn. Người phía thương hiệu thường hiểu rõ sở thích và thói quen mua sắm của khách hàng, nhưng hiểu biết đó không phải lúc nào cũng áp dụng được vào âm nhạc.
+Một đối tác âm nhạc chuyên trách sẽ đào sâu ở những chỗ khách hàng không tự làm được, từ chọn đúng bài nhạc đến lục tìm trong [stems](/blog/stem-nhac-la-gi/) (các lớp nhạc tách riêng) để sản phẩm cuối có thêm điểm nhấn. Người phía thương hiệu thường hiểu rõ sở thích và thói quen mua sắm của khách hàng, nhưng hiểu biết đó không phải lúc nào cũng áp dụng được vào âm nhạc.
 
 "Bạn phải thấy thoải mái khi làm việc với đối tác âm nhạc", Josh nói thêm. "Họ cần hiểu âm nhạc thật sâu: về sáng tạo, về chất nhạc, về xu hướng, về nhạc xưa, về các kho nhạc, di sản và văn hoá. Họ nắm hết những điều này để bạn không nhất thiết phải nắm."
 

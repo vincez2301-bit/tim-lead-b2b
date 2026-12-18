@@ -101,7 +101,7 @@ Với Epidemic Sound, miễn là bạn đang dùng đúng gói, toàn bộ nội
 
 Kể cả khi bạn tải bài nhạc về rồi phối lại đến mức không còn nhận ra, bạn vẫn cần được phép. Phần sáng tác gốc thuộc về chủ sở hữu quyền, và quyền với bản "mới" của bạn cũng vậy. Cắt ghép, chỉnh sửa có thể khiến bài nhạc khác hẳn, nhưng nếu không có giấy phép hợp lệ thì vẫn là vi phạm bản quyền.
 
-Bạn không cần dính vào những chuyện đó. Với Epidemic Sound, bạn có thể dựng lại bài nhạc từ [stems](https://www.epidemicsound.com/blog/what-are-stems-in-music-production/) (các lớp nhạc tách riêng). Tính năng [Create Versions](https://www.epidemicsound.com/blog/product-updates-november-2024/) giúp lặp, cắt và kéo dài bài nhạc cho khớp với khung hình gần nhất trên timeline dự án. Tất cả đã nằm trong gói đăng ký, nên bạn không cần xin phép mỗi lần dùng các công cụ này để chỉnh nhạc Epidemic Sound.
+Bạn không cần dính vào những chuyện đó. Với Epidemic Sound, bạn có thể dựng lại bài nhạc từ [stems](/blog/stem-nhac-la-gi/) (các lớp nhạc tách riêng). Tính năng [Create Versions](https://www.epidemicsound.com/blog/product-updates-november-2024/) giúp lặp, cắt và kéo dài bài nhạc cho khớp với khung hình gần nhất trên timeline dự án. Tất cả đã nằm trong gói đăng ký, nên bạn không cần xin phép mỗi lần dùng các công cụ này để chỉnh nhạc Epidemic Sound.
 
 <img src="https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/content/images/size/w1000/2024/11/dancing-to-music.webp" alt="Nhảy theo nhạc" width="1924" height="1203" loading="lazy" decoding="async" />
 
