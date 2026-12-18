@@ -14,6 +14,8 @@ cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/co
 
 Influencer Workflows của Epidemic Sound giúp thương hiệu cấp phép nhạc cho nội dung của nhiều nhà sáng tạo cùng lúc. Bạn không phải duyệt từng bài nhạc, cũng không phải đi rà từng nội dung lẻ. Bạn mời KOL/KOC tham gia qua một link chiến dịch. Khi đó, việc dùng nhạc của họ được bảo đảm về mặt pháp lý giống như của chính thương hiệu bạn.
 
+Nói ngắn gọn: khi dùng gói Enterprise, thương hiệu được thêm KOL/KOC vào tài khoản của mình. KOL/KOC dùng nhạc trong kho Epidemic Sound để làm nội dung cho thương hiệu, và kênh của họ được đưa vào danh sách an toàn (safelist) qua tài khoản đó. Thương hiệu cũng có thể chia sẻ playlist nhạc riêng để nội dung của các KOL/KOC giữ cùng một chất âm thanh. Theo Epidemic Sound, nội dung KOL/KOC làm cho thương hiệu được cấp phép ở nơi đăng tải và cả khi được đăng lại.
+
 ## Hợp tác với KOL/KOC có rủi ro gì cho thương hiệu?
 
 Nội dung KOL/KOC có thể gây rắc rối cho thương hiệu khi việc dùng nhạc vượt khỏi tầm kiểm soát.
@@ -32,7 +34,7 @@ Influencer Workflows giúp bạn xử lý vấn đề bản quyền từ trướ
 
 ### 1. Một thoả thuận cho cả danh sách nhà sáng tạo
 
-Influencer Workflows xử lý quyền dùng nhạc ngay từ đầu, thay vì quản lý theo từng bài đăng. Chỉ cần một thoả thuận Enterprise, mạng lưới nhà sáng tạo của bạn được dùng nhạc đã cấp phép, và kênh của họ được kết nối (safelisting) với Epidemic Sound trước khi nội dung lên sóng.
+Influencer Workflows xử lý quyền dùng nhạc ngay từ đầu, thay vì quản lý theo từng bài đăng. Chỉ cần một thoả thuận Enterprise, mạng lưới nhà sáng tạo của bạn được dùng nhạc đã cấp phép, và kênh của họ được đưa vào danh sách an toàn của Epidemic Sound trước khi nội dung lên sóng.
 
 Bạn không cần một giấy phép riêng cho từng nhà sáng tạo, từng chiến dịch, từng bài đăng. Bạn cũng không phải chạy theo giấy tờ khi thời gian chiến dịch sắp hết.
 
