@@ -19,7 +19,7 @@ const subject = page ? `Liên hệ Epidemic Sound (từ ${page})` : "Liên hệ 
   </div>
   <div class="wrap bottom small muted">
     <span>© {year} Epidemic Sound. Trang dành cho khách hàng tại Việt Nam.</span>
-    {SITE.contactEmail && <a href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent(subject)}`}>{SITE.contactEmail}</a>}
+    {SITE.contactEmail && <a href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent(subject)}`} data-mail={SITE.contactEmail}>{SITE.contactEmail}</a>}
   </div>
 </footer>
 
