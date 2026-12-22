@@ -52,6 +52,8 @@ const ogImage = image ? new URL(image) : new URL("/og.png", Astro.site);
     {!image && <meta property="og:image:width" content="1200" />}
     {!image && <meta property="og:image:height" content="630" />}
     <meta name="twitter:card" content="summary_large_image" />
+    <!-- Vercel Web Analytics: chỉ đếm lượt xem, không cookie. Cần bật Analytics trong project Vercel. -->
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
     <slot name="head" />
   </head>
   <body>
@@ -60,7 +62,7 @@ const ogImage = image ? new URL(image) : new URL("/og.png", Astro.site);
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    <Footer page={title === SITE.name ? "Trang chủ" : title} />
     <script>
       import "../scripts/motion";
     </script>

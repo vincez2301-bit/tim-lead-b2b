@@ -45,6 +45,11 @@ Website nằm ở nhánh riêng `website-es-vn`, không ở `main`.
 
 Vercel → Project → Settings → Domains → thêm tên miền, trỏ DNS theo hướng dẫn. Sau đó đặt `SITE_URL` và Redeploy.
 
+## Đo lường
+
+- Lượt xem: Vercel Web Analytics (gói Hobby, không cookie, 50.000 lượt/tháng, xem lại được 1 tháng). Bật ở project Vercel `epidemic-sound-vn` > Analytics > Enable, rồi Redeploy. Xem số liệu ở tab Analytics.
+- Nguồn khách: email gửi từ trang Liên hệ và chân trang có tiêu đề `Liên hệ Epidemic Sound (từ <tên trang>)`. Tìm "(từ" trong hộp thư để biết trang nào mang lại khách.
+
 ## Sửa nội dung
 
 - Trang: `src/pages/*.astro`. Số liệu, link chính thức: `src/data/site.ts`. Kết quả khách hàng và link showreel: `src/data/cases.ts` (chép đúng số liệu trong bài gốc).
