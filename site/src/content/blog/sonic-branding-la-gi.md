@@ -82,4 +82,4 @@ Kho nhạc Epidemic Sound đi kèm [giấy phép trực tiếp](/blog/giay-phep-
 
 Âm thanh thương hiệu cần linh hoạt ở từng điểm chạm và nền tảng để tiếp cận đúng người theo những cách khác nhau. Một bộ nhạc thống nhất giúp khách hàng nhận ra bạn dù họ gặp thương hiệu ở đâu.
 
-Doanh nghiệp vừa và nhỏ có thể bắt đầu với gói Business. Nếu thương hiệu của bạn cần nhạc có giấy phép cho nhiều kênh cùng lúc, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Doanh nghiệp vừa và nhỏ có thể bắt đầu với gói Business. Nếu thương hiệu của bạn cần [nhạc có giấy phép cho nhiều kênh](/doanh-nghiep/) cùng lúc, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

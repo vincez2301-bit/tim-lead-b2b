@@ -200,4 +200,4 @@ CapCut dễ dùng, nhiều tính năng và đáng để thử. Bạn đã nắm 
 
 Dù bạn cắt những đoạn video 20 giây cho TikTok hay làm cả một kênh [podcast](https://www.epidemicsound.com/podcasts/), Epidemic Sound có nhạc cho video của bạn. Kho nhạc của Epidemic Sound có chất lượng tốt, giá hợp lý và dùng an toàn. Gói đăng ký không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải lo chuyện cấp phép. Giấy phép đi kèm kho hơn 55.000 bài nhạc, gần như đủ các thể loại, cùng công cụ tìm kiếm nâng cao, các công cụ thông minh và tính năng ghép nhạc vào video.
 
-Nếu bạn hoặc đội ngũ của bạn làm video thường xuyên, xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Nếu bạn là [nhà sáng tạo](/nha-sang-tao/) hoặc có đội ngũ làm video thường xuyên, xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

@@ -1,5 +1,6 @@
 ---
 title: "TikTok LIVE là gì? Điều kiện, cách phát trực tiếp và nhận quà LIVE"
+seoTitle: "TikTok LIVE là gì? Điều kiện và cách phát trực tiếp"
 description: "TikTok LIVE cần bao nhiêu người theo dõi, cách phát trực tiếp và nhận quà LIVE, xử lý khi bị cấm LIVE, cùng vài mẹo để buổi phát hiệu quả hơn."
 date: 2023-02-21
 updated: 2026-03-30
@@ -181,4 +182,4 @@ Biết trước mình sẽ nói gì là tốt, nhưng bạn không cần bám s�
 
 ## Bắt đầu với Epidemic Sound
 
-Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp.
+Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp cho [nhà sáng tạo nội dung](/nha-sang-tao/).

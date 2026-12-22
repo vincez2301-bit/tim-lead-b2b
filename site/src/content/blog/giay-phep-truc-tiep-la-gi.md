@@ -48,4 +48,4 @@ Giấy phép trực tiếp thường được chọn vì một trong hai lý do:
 
 **Với tất cả:** ít rủi ro hơn, nhiều thời gian sáng tạo hơn.
 
-Với Epidemic Sound, bạn đăng nội dung có nhạc ở bất cứ đâu trên mạng mà không phải lo về bản quyền. Nếu bạn cần nhạc cho kênh cá nhân hoặc cho nội dung của doanh nghiệp, xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu công ty bạn cần giấy phép riêng.
+Với Epidemic Sound, bạn đăng nội dung có nhạc ở bất cứ đâu trên mạng mà không phải lo về bản quyền. Nếu bạn cần nhạc cho [kênh cá nhân](/nha-sang-tao/) hoặc cho [nội dung của doanh nghiệp](/doanh-nghiep/), xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu công ty bạn cần giấy phép riêng.

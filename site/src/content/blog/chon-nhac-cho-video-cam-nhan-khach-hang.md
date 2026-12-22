@@ -50,4 +50,4 @@ Muốn tìm nhạc nền funky như vậy? Bạn có thể nghe album [Summertim
 
 Bài tiếp theo trong loạt bài: [**Cách chọn âm thanh cho video văn hoá doanh nghiệp**](https://www.epidemicsound.com/blog/best-audio-for-company-culture-videos/).
 
-Epidemic Sound có hơn 55.000 bài nhạc để doanh nghiệp dùng trong video cảm nhận khách hàng và các video marketing khác mà không lo bản quyền. Nếu đội ngũ của bạn làm video B2B thường xuyên, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Epidemic Sound có hơn 55.000 bài [nhạc cho doanh nghiệp](/doanh-nghiep/) dùng trong video cảm nhận khách hàng và các video marketing khác mà không lo bản quyền. Nếu đội ngũ của bạn làm video B2B thường xuyên, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

@@ -12,6 +12,10 @@ const { post } = Astro.props as { post: CollectionEntry<"blog"> };
 const d = post.data;
 const { Content } = await render(post);
 const minutes = readingMinutes(post.body);
+// Thẻ <title>: thêm tên thương hiệu khi còn chỗ (Google thường cắt sau khoảng 60 ký tự).
+const short = d.seoTitle ?? d.title;
+const branded = `${short} | Epidemic Sound`;
+const seoTitle = branded.length <= 60 ? branded : short;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const ld = {
   "@context": "https://schema.org",
@@ -29,7 +33,7 @@ const ld = {
 };
 ---
 
-<Base title={d.title} description={d.description} image={d.cover} ogType="article">
+<Base title={d.title} seoTitle={seoTitle} description={d.description} image={d.cover} ogType="article">
   <script is:inline slot="head" type="application/ld+json" set:html={ldJson(ld)} />
   <article>
     <header class="wrap post-head">

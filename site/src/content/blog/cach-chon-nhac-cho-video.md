@@ -89,4 +89,4 @@ Nhờ vậy, bạn không còn phải loay hoay chọn bộ lọc, nhớ thuật
 
 Kho nhạc của Epidemic Sound có chất lượng tốt, giá hợp lý và dùng an toàn. Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải lo chuyện cấp phép. Giấy phép đi kèm kho hơn 55.000 bài nhạc, gần như đủ các thể loại. Bạn cũng được dùng không giới hạn công cụ tìm kiếm nâng cao, cùng các công cụ AI.
 
-Chọn nhạc nhanh hơn khi bạn kết hợp các cách trên: tìm bằng lời mô tả, lọc kết quả, rồi tách stems để nhạc khớp với video. Xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound phù hợp, hoặc [nhận tư vấn](/lien-he/) nếu đội ngũ của bạn cần dùng nhạc cho nhiều kênh.
+Chọn nhạc nhanh hơn khi bạn kết hợp các cách trên: tìm bằng lời mô tả, lọc kết quả, rồi tách stems để nhạc khớp với video. Xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound phù hợp, hoặc [nhận tư vấn](/lien-he/) nếu đội ngũ của bạn cần [dùng nhạc cho nhiều kênh](/doanh-nghiep/).

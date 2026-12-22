@@ -207,4 +207,4 @@ Nhà cung cấp và bên triển khai phải "áp dụng các biện pháp hỗ 
 
 *Bài viết này chỉ là phần tổng quan nhằm cung cấp thông tin, không phải tư vấn pháp lý. Bạn nên tìm tới chuyên gia pháp lý để được tư vấn theo tình huống cụ thể của mình.*
 
-Nếu bạn dùng các tính năng AI của Epidemic Sound, đầu ra sẽ mang dấu máy đọc được từ ngày 2/12/2026. Việc nội dung của bạn có cần gắn nhãn hay không vẫn do bạn hoặc tổ chức của bạn tự đánh giá. Nếu doanh nghiệp của bạn cần nhạc có giấy phép rõ ràng cho video, bạn có thể [nhận tư vấn](/lien-he/).
+Nếu bạn dùng các tính năng AI của Epidemic Sound, đầu ra sẽ mang dấu máy đọc được từ ngày 2/12/2026. Việc nội dung của bạn có cần gắn nhãn hay không vẫn do bạn hoặc tổ chức của bạn tự đánh giá. Nếu doanh nghiệp của bạn cần [nhạc có giấy phép rõ ràng](/doanh-nghiep/) cho video, bạn có thể [nhận tư vấn](/lien-he/).

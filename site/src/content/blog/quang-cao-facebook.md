@@ -1,5 +1,6 @@
 ---
 title: "Chạy quảng cáo Facebook: định dạng, chi phí và cách tạo chiến dịch"
+seoTitle: "Chạy quảng cáo Facebook: chi phí và cách tạo chiến dịch"
 description: "Các định dạng quảng cáo Facebook, chi phí phụ thuộc vào đâu và cách tạo quảng cáo đầu tiên trong Meta Ads Manager theo từng bước."
 date: 2025-01-01
 updated: 2026-03-30
@@ -183,4 +184,4 @@ Giống các quảng cáo vừa nói ở trên, chi phí boost bài phụ thuộ
 
 Trên đây là cách chạy quảng cáo Facebook. Đây là sân chơi cạnh tranh và thay đổi nhanh, nhưng nếu bạn muốn đưa doanh nghiệp tới đúng người, Meta Ads Manager có thể giúp bạn.
 
-Quảng cáo video trên Facebook thường cần nhạc nền, và nhạc dùng trong quảng cáo cũng cần có giấy phép rõ ràng. Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, được cấp phép trực tiếp. Muốn biết gói nào hợp với các chiến dịch quảng cáo của doanh nghiệp, bạn có thể [nhận tư vấn](/lien-he/).
+Quảng cáo video trên Facebook thường cần nhạc nền, và nhạc dùng trong quảng cáo cũng cần có giấy phép rõ ràng. Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, được cấp phép trực tiếp. Muốn biết gói nào hợp với các [chiến dịch quảng cáo của doanh nghiệp](/doanh-nghiep/), bạn có thể [nhận tư vấn](/lien-he/).

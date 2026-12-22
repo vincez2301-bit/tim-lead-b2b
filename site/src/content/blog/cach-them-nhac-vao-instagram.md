@@ -58,4 +58,4 @@ Nếu không thêm được nhạc vào Reels, lý do thường giống với St
 
 Kho nhạc của Epidemic Sound có chất lượng tốt, giá hợp lý và dùng an toàn. Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải lo chuyện cấp phép. Giấy phép đi kèm kho hơn 55.000 bài nhạc, gần như đủ các thể loại, và bạn được dùng không giới hạn công cụ tìm kiếm nâng cao.
 
-Ghép nhạc có giấy phép vào video trước khi đăng giúp bạn chủ động chọn bài, không phụ thuộc vào kho nhạc có sẵn trong ứng dụng. Nếu bạn đăng Stories và Reels thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound phù hợp, hoặc [nhận tư vấn](/lien-he/) nếu thương hiệu của bạn cần dùng nhạc trên nhiều kênh.
+Ghép nhạc có giấy phép vào video trước khi đăng giúp bạn chủ động chọn bài, không phụ thuộc vào kho nhạc có sẵn trong ứng dụng. Nếu bạn đăng Stories và Reels thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound phù hợp, hoặc [nhận tư vấn](/lien-he/) nếu thương hiệu của bạn cần [dùng nhạc trên nhiều kênh](/doanh-nghiep/).

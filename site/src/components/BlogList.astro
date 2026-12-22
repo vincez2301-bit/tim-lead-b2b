@@ -26,6 +26,7 @@ const title = (topic ? `Blog: ${TOPICS[topic]}` : "Blog") + (page > 1 ? ` (trang
 
 <Base
   title={title}
+  seoTitle={!topic && page === 1 ? "Blog nhạc bản quyền, YouTube và marketing | Epidemic Sound" : undefined}
   description="Bài viết về nhạc bản quyền, cấp phép, YouTube và làm nội dung, dịch từ blog Epidemic Sound."
 >
   <section class="hero tone-cream">

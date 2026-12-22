@@ -8,6 +8,8 @@ const blog = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/blog" }),
   schema: z.object({
     title: z.string().max(120),
+    /** Tiêu đề ngắn cho kết quả tìm kiếm, khi title dài hơn 65 ký tự. */
+    seoTitle: z.string().max(60).optional(),
     description: z.string().max(200),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),

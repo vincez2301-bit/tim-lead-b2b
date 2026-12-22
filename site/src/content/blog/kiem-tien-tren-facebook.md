@@ -1,5 +1,6 @@
 ---
 title: "Cách kiếm tiền trên Facebook: điều kiện, chính sách và các nguồn thu"
+seoTitle: "Cách kiếm tiền trên Facebook: điều kiện và các nguồn thu"
 description: "Cách kiếm tiền trên Facebook với chương trình Kiếm tiền từ nội dung, điều kiện bật Sao, gói đăng ký, Creator Fast Track và các nguồn thu ngoài nền tảng."
 date: 2026-01-01
 updated: 2026-06-05
@@ -207,4 +208,4 @@ Các nền tảng quen thuộc, đáng tin cậy như [Patreon](https://www.epid
 
 Kiếm tiền trên Facebook không dễ. Nhưng nếu bạn có lượng người xem tương tác tốt và đang tăng trên nhiều nền tảng, công sức bỏ ra là xứng đáng.
 
-Nếu video có dùng nhạc, bạn nên chọn nhạc có giấy phép rõ ràng để tránh rắc rối bản quyền ảnh hưởng tới thu nhập. Nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, và kho nhạc có hơn 55.000 bài. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp.
+Nếu video có dùng nhạc, bạn nên chọn [nhạc có giấy phép rõ ràng](/nha-sang-tao/) để tránh rắc rối bản quyền ảnh hưởng tới thu nhập. Nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, và kho nhạc có hơn 55.000 bài. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp.

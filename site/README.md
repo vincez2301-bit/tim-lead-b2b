@@ -52,6 +52,7 @@ Vercel → Project → Settings → Domains → thêm tên miền, trỏ DNS the
 
 ## Sửa nội dung
 
+- Bài blog có `title` dài hơn 65 ký tự thì thêm `seoTitle` (tối đa 60 ký tự) cho Google. Cuối bài nên có link tới `/doanh-nghiep/` hoặc `/nha-sang-tao/`.
 - Trang: `src/pages/*.astro`. Số liệu, link chính thức: `src/data/site.ts`. Kết quả khách hàng và link showreel: `src/data/cases.ts` (chép đúng số liệu trong bài gốc).
 - Chỉ dùng thông tin công khai trên epidemicsound.com; không đưa nội dung hợp đồng/MLA, tên khách hàng, số điện thoại vào repo (repo công khai).
 - Văn phong và thuật ngữ: `docs/van-phong-tieng-viet.md` (áp dụng cho mọi chữ trên trang và bài blog).

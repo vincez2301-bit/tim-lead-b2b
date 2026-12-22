@@ -1,5 +1,6 @@
 ---
 title: "Doanh nghiệp bị kiện vì dùng nhạc: 3 vụ tiêu biểu và cách phòng tránh"
+seoTitle: "Doanh nghiệp bị kiện vì dùng nhạc: 3 vụ và cách tránh"
 description: "Vì sao nhiều thương hiệu lớn bị kiện vì dùng nhạc, 3 vụ kiện đáng chú ý gần đây, và doanh nghiệp cần làm gì để dùng nhạc đúng giấy phép."
 date: 2026-03-26
 updated: 2026-06-02
@@ -141,7 +142,7 @@ Các vụ kiện trên mới chỉ nói chung về "doanh nghiệp vi phạm". V
 - **Đội marketing và quảng cáo:** khi nhạc chưa được cấp phép xuất hiện trong chiến dịch, TVC hay tài liệu quảng bá.
 - **Người tổ chức sự kiện:** khi nhạc chưa được cấp phép được phát ở sự kiện công ty hoặc sự kiện công cộng.
 - **Đội mạng xã hội:** khi nhạc chưa được cấp phép được dùng trong bài đăng của thương hiệu, nội dung hợp tác với KOL/KOC hay nội dung thương mại khác.
-- **Cửa hàng và không gian kinh doanh:** khi nhạc chưa được cấp phép được phát ở quán cà phê, phòng gym hay cửa hàng, kể cả khi đó là playlist cá nhân.
+- **Cửa hàng và không gian kinh doanh:** khi nhạc chưa được cấp phép được [phát ở quán cà phê, phòng gym hay cửa hàng](/nhac-cho-cua-hang/), kể cả khi đó là playlist cá nhân.
 
 Xin quyền dùng nhạc theo cách truyền thống thường rất rườm rà, nhất là khi bạn đăng nội dung trên nhiều nền tảng và nhiều định dạng. Nhưng đó không phải lý do để vi phạm bản quyền.
 
@@ -183,4 +184,4 @@ Epidemic Sound sở hữu toàn bộ quyền với hơn 55.000 bài nhạc trong
 
 Gói Enterprise được thiết kế riêng cho từng doanh nghiệp. Đội ngũ quản lý bản quyền số của Epidemic Sound hỗ trợ để người dùng có giấy phép không gặp rắc rối khi đăng nội dung, và hướng dẫn đội của bạn quy trình cấp phép. Levi's, Warner Bros. Discovery, The Telegraph và Miami Dolphins đều đang dùng nhạc Epidemic Sound.
 
-Nếu doanh nghiệp của bạn đang dùng nhạc trong quảng cáo, nội dung mạng xã hội hay video hợp tác với KOL/KOC, bạn nên rà lại giấy phép ngay từ bây giờ. Để biết gói nào hợp với lượng nội dung và các kênh của doanh nghiệp, bạn có thể [nhận tư vấn](/lien-he/).
+Nếu doanh nghiệp của bạn đang dùng nhạc trong quảng cáo, nội dung mạng xã hội hay video hợp tác với KOL/KOC, bạn nên rà lại giấy phép ngay từ bây giờ. Để biết gói nào hợp với [lượng nội dung và các kênh của doanh nghiệp](/doanh-nghiep/), bạn có thể [nhận tư vấn](/lien-he/).

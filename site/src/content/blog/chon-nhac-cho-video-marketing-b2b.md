@@ -67,4 +67,4 @@ Muốn có âm thanh như vậy? Bạn có thể nghe album [Showreel](https://w
 
 Muốn tìm hiểu thêm cách chọn nhạc cho video marketing B2B? Bạn có thể đọc cả bốn bài trong loạt bài: [video giải thích](https://www.epidemicsound.com/blog/part-one-a-guide-to-picking-the-best-music-for-explainer-videos/), [video quảng bá](https://www.epidemicsound.com/blog/part-two-how-to-choose-the-best-music-for-promos/), [video cảm nhận khách hàng](/blog/chon-nhac-cho-video-cam-nhan-khach-hang/) và [video văn hoá doanh nghiệp](https://www.epidemicsound.com/blog/best-audio-for-company-culture-videos/).
 
-Epidemic Sound có hơn 55.000 bài nhạc cùng kho hiệu ứng âm thanh để doanh nghiệp dùng trong video marketing mà không lo bản quyền. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp với đội ngũ của bạn.
+Epidemic Sound có hơn 55.000 bài nhạc cùng kho hiệu ứng âm thanh để [doanh nghiệp dùng trong video marketing](/doanh-nghiep/) mà không lo bản quyền. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp với đội ngũ của bạn.

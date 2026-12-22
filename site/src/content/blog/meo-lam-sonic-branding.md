@@ -30,7 +30,7 @@ Ngược lại, thương hiệu về sức khoẻ và chăm sóc bản thân s�
 
 Coca-Cola không tô đủ thứ màu lên các ấn phẩm của mình. Hãng biết màu đỏ giờ đã là bản sắc của họ. Âm thanh cũng vậy. Dùng âm thanh nhất quán giúp khách hàng gắn một phong cách, một kiểu âm thanh nhất định với thương hiệu của bạn.
 
-Nhìn chung, bạn nên dùng các phong cách nhạc hoặc chủ đề tương đồng trên tất cả nội dung, dù là bài đăng [mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/), [quảng cáo](https://www.epidemicsound.com/blog/how-to-create-a-video-ad/) trên kênh truyền thông đại chúng hay không gian tại cửa hàng. Sự nhất quán này giúp khách hàng gắn một cảm xúc hay âm thanh cụ thể với thương hiệu của bạn, ngay cả trong tiềm thức. Những ví dụ tốt nhất khiến mối liên hệ giữa âm thanh và thương hiệu trở nên **khách quan** chứ không **chủ quan**. Khi đó, điều quan trọng không còn là nhạc "hay" tới đâu, mà là nhạc hợp với thương hiệu tới đâu.
+Nhìn chung, bạn nên dùng các phong cách nhạc hoặc chủ đề tương đồng trên tất cả nội dung, dù là bài đăng [mạng xã hội](https://www.epidemicsound.com/blog/tag/social-media/), [quảng cáo](https://www.epidemicsound.com/blog/how-to-create-a-video-ad/) trên kênh truyền thông đại chúng hay [không gian tại cửa hàng](/nhac-cho-cua-hang/). Sự nhất quán này giúp khách hàng gắn một cảm xúc hay âm thanh cụ thể với thương hiệu của bạn, ngay cả trong tiềm thức. Những ví dụ tốt nhất khiến mối liên hệ giữa âm thanh và thương hiệu trở nên **khách quan** chứ không **chủ quan**. Khi đó, điều quan trọng không còn là nhạc "hay" tới đâu, mà là nhạc hợp với thương hiệu tới đâu.
 
 Khi đã có nhận diện âm thanh rõ ràng, bạn thậm chí có thể đảo ngược nó, như quảng cáo dưới đây của KFC. Kiểu nhạc này rõ ràng *không* phải phong cách quen thuộc của KFC, và người xem biết điều đó. Dòng nhạc metal cùng phong cách đi kèm được dùng để gây cười, đi ngược hẳn với những gì người xem chờ đợi ở thương hiệu gắn với hình ảnh ông Đại tá suốt hàng chục năm.
 
@@ -56,4 +56,4 @@ Bạn cũng nên nhìn chuyện này về lâu dài. Công ty thương mại đi
 
 [Xem video trên YouTube](https://www.youtube.com/watch?v=1uMcjUBvOHU)
 
-Epidemic Sound có hơn 55.000 bài nhạc với giấy phép trực tiếp, giúp thương hiệu chọn một bộ nhạc riêng và dùng nhất quán trên các kênh. Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu thương hiệu của bạn cần giấy phép nhạc cho nhiều kênh và cả đội ngũ, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Epidemic Sound có hơn 55.000 bài nhạc với giấy phép trực tiếp, giúp thương hiệu chọn một bộ nhạc riêng và dùng nhất quán trên các kênh. Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu thương hiệu của bạn cần [giấy phép nhạc cho nhiều kênh](/doanh-nghiep/) và cả đội ngũ, bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

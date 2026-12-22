@@ -76,4 +76,4 @@ Có vài lỗi khiến bạn bị cắt nguồn thu. Đăng lại nội dung có
 
 Nếu cần nhạc cho Shorts mà không lo bản quyền, bạn có thể dùng Epidemic Sound. Nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép. Gói đăng ký cho bạn dùng kho hơn 55.000 bài nhạc, gần như đủ thể loại, cùng các tính năng tìm kiếm nâng cao, dùng không giới hạn.
 
-Giờ đây phần lớn nhà sáng tạo đã có thể kiếm tiền từ Shorts, miễn là kênh đạt điều kiện và nội dung do chính bạn làm. Nếu dùng nhạc trong video, bạn nên chọn nhạc có giấy phép rõ ràng. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp với kênh của bạn.
+Giờ đây phần lớn nhà sáng tạo đã có thể kiếm tiền từ Shorts, miễn là kênh đạt điều kiện và nội dung do chính bạn làm. Nếu dùng nhạc trong video, bạn nên chọn [nhạc có giấy phép rõ ràng](/nha-sang-tao/). Xem [bảng giá](/bang-gia/) để chọn gói phù hợp với kênh của bạn.

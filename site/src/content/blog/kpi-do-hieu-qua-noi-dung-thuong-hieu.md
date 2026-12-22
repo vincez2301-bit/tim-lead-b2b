@@ -120,4 +120,4 @@ Thời gian bạn giữ được người xem ở lại trang là chỉ số t�
 
 Nếu chưa theo dõi các KPI này, bạn nên bắt đầu ngay. Số liệu sẽ cho bạn biết nên làm thêm loại bài nào, và chẳng bao lâu nội dung sẽ hiệu quả hơn.
 
-Nếu thương hiệu của bạn làm nhiều video và cần nhạc có giấy phép cho cả đội ngũ, Epidemic Sound có gói Enterprise làm theo nhu cầu riêng, và gói Business cho doanh nghiệp vừa và nhỏ. Bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Nếu thương hiệu của bạn làm nhiều video và cần nhạc có giấy phép cho cả đội ngũ, Epidemic Sound có [gói Enterprise làm theo nhu cầu riêng](/doanh-nghiep/), và gói Business cho doanh nghiệp vừa và nhỏ. Bạn có thể [nhận tư vấn](/lien-he/) để chọn gói phù hợp.

@@ -1,5 +1,6 @@
 ---
 title: "Rủi ro pháp lý khi thương hiệu dùng nhạc trên mạng xã hội và cách phòng tránh"
+seoTitle: "Rủi ro pháp lý khi thương hiệu dùng nhạc trên mạng xã hội"
 description: "Luật sư Mona Simonian (Pryor Cashman, Mỹ) giải thích vì sao thương hiệu dễ bị kiện khi dùng nhạc trên mạng xã hội và cách cấp phép nhạc cho đúng."
 date: 2025-10-22
 updated: 2026-06-01
@@ -114,4 +115,4 @@ Gói Enterprise của Epidemic Sound có đủ những gì thương hiệu cần
 
 Nếu cần mở rộng sản xuất nội dung ở quy mô doanh nghiệp lớn, bạn có thể đọc [cẩm nang dùng nhạc cho doanh nghiệp lớn](/blog/cam-nang-dung-nhac-cho-doanh-nghiep-lon/) của Epidemic Sound, gồm mẹo thực tế, khung chấm điểm nhà cung cấp và ví dụ cụ thể.
 
-Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu cần rà soát giấy phép nhạc cho các chiến dịch của thương hiệu, bạn có thể [nhận tư vấn](/lien-he/).
+Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu cần rà soát [giấy phép nhạc cho các chiến dịch của thương hiệu](/doanh-nghiep/), bạn có thể [nhận tư vấn](/lien-he/).

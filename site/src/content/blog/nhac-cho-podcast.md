@@ -135,4 +135,4 @@ Những khách hàng như Slate và Acast làm việc với Epidemic Sound vì n
 
 Bạn được dùng kho hơn 55.000 bài với gần như đủ thể loại, kèm giấy phép rõ ràng và các công cụ tìm kiếm nâng cao không giới hạn.
 
-Dù bạn là mạng lưới podcast lâu năm hay người làm podcast tự do mới bắt đầu, chọn nhạc có giấy phép rõ ràng ngay từ đầu giúp bạn hạn chế rủi ro bị gỡ nội dung và các khoản phí tác quyền phát sinh. Bạn có thể [nhận tư vấn](/lien-he/) nếu làm podcast cho doanh nghiệp, hoặc xem [bảng giá](/bang-gia/) để chọn gói phù hợp.
+Dù bạn là mạng lưới podcast lâu năm hay người làm podcast tự do mới bắt đầu, chọn nhạc có giấy phép rõ ràng ngay từ đầu giúp bạn hạn chế rủi ro bị gỡ nội dung và các khoản phí tác quyền phát sinh. Bạn có thể [nhận tư vấn](/lien-he/) nếu làm [podcast cho doanh nghiệp](/doanh-nghiep/), hoặc xem [bảng giá](/bang-gia/) để chọn gói phù hợp.

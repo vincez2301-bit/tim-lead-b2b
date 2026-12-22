@@ -128,4 +128,4 @@ Viết xong kịch bản, việc tiếp theo là chọn nhạc nền. Kho nhạc
 
 Nếu bạn làm phim, Epidemic Sound có [nhạc nền cho video](https://www.epidemicsound.com/filmmaking/music-for-filmmakers/) dùng cho [iMovie](https://www.epidemicsound.com/filmmaking/music-for-imovie/), [chương trình truyền hình](https://www.epidemicsound.com/filmmaking/music-for-tv-shows/), [sản xuất video](https://www.epidemicsound.com/filmmaking/music-for-video-production/), [quảng cáo](https://www.epidemicsound.com/advertising/royalty-free-music-commercial/) và [dựng video](https://www.epidemicsound.com/filmmaking/music-for-video-editing/).
 
-Ghi chú nhạc ngay trong kịch bản giúp bạn dựng nhanh hơn ở khâu hậu kỳ. Nếu bạn ra video đều đặn, xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound hợp với kênh của mình.
+Ghi chú nhạc ngay trong kịch bản giúp bạn dựng nhanh hơn ở khâu hậu kỳ. Nếu bạn ra video đều đặn, xem [bảng giá](/bang-gia/) để chọn gói [Epidemic Sound cho nhà sáng tạo](/nha-sang-tao/) hợp với kênh của mình.

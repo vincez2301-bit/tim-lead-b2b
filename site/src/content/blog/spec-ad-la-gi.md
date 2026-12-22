@@ -70,4 +70,4 @@ Spec ad là nơi bạn thể hiện con mắt, và cả đôi tai, tinh tế v�
 
 Kho nhạc của Epidemic Sound có chất lượng tốt, giá hợp lý và dùng an toàn. Gói đăng ký không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải lo chuyện cấp phép. Giấy phép đi kèm kho hơn 55.000 bài nhạc, gần như đủ các thể loại, cùng công cụ tìm kiếm nâng cao dùng không giới hạn.
 
-Nếu bạn dựng video hay làm phim, dù mới bắt đầu hay đã lành nghề, bạn có thể xem trang [Epidemic Sound cho làm phim](https://www.epidemicsound.com/filmmaking/) và trang [nhạc cho dựng video](https://www.epidemicsound.com/music-for-video-editing/). Xem [bảng giá](/bang-gia/) để chọn gói phù hợp với công việc của bạn.
+Nếu bạn dựng video hay làm phim, dù mới bắt đầu hay đã lành nghề, bạn có thể xem trang [Epidemic Sound cho làm phim](https://www.epidemicsound.com/filmmaking/) và trang [nhạc cho dựng video](https://www.epidemicsound.com/music-for-video-editing/). Xem [bảng giá](/bang-gia/) để chọn gói [Epidemic Sound cho nhà sáng tạo](/nha-sang-tao/) phù hợp với công việc của bạn.

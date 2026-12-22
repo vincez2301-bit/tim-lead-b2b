@@ -98,4 +98,4 @@ Gói này có đủ những gì thương hiệu cần để dùng nhạc cho s�
 
 Ngoài nhạc, Epidemic Sound còn có [hiệu ứng âm thanh cho game](https://www.epidemicsound.com/sound-effects/categories/games/). Bạn có thể đọc thêm về [thiết kế âm thanh](https://www.epidemicsound.com/blog/what-is-sound-design/) trên blog của Epidemic Sound.
 
-Dù bạn là nhà phát hành game lâu năm hay studio mới thành lập, bạn nên nắm rõ giấy phép nhạc ngay từ đầu để hạn chế rủi ro nội dung của người chơi và streamer bị tắt tiếng hay bị gỡ về sau. Doanh nghiệp nhỏ và vừa có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu dự án game của bạn cần giấy phép riêng, bạn có thể [nhận tư vấn](/lien-he/) về gói Enterprise.
+Dù bạn là nhà phát hành game lâu năm hay studio mới thành lập, bạn nên nắm rõ giấy phép nhạc ngay từ đầu để hạn chế rủi ro nội dung của người chơi và streamer bị tắt tiếng hay bị gỡ về sau. Doanh nghiệp nhỏ và vừa có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu dự án game của bạn cần giấy phép riêng, bạn có thể [nhận tư vấn](/lien-he/) về [gói Enterprise](/doanh-nghiep/).

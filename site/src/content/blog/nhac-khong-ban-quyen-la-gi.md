@@ -72,4 +72,4 @@ Epidemic Sound [không chỉ cung cấp nhạc royalty-free](/blog/doanh-nghiep-
 
 Bạn có thể đăng nội dung có nhạc ở bất kỳ đâu trên mạng, trong phạm vi thoả thuận, mà không lo bản quyền hay tiền tác quyền. Nội dung đăng trong thời gian bạn còn gói đăng ký được cấp phép vĩnh viễn.
 
-Kho nhạc có gần như đủ thể loại, kèm công cụ tìm kiếm nâng cao để bạn tìm bài hợp với nội dung nhanh hơn. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Kho nhạc có gần như đủ thể loại, kèm công cụ tìm kiếm nâng cao để bạn tìm bài hợp với nội dung nhanh hơn. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp cho [nhà sáng tạo](/nha-sang-tao/) hoặc [doanh nghiệp](/doanh-nghiep/).

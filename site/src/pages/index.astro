@@ -40,7 +40,7 @@ const ld = {
 
 ---
 
-<Base title={SITE.name}>
+<Base title={SITE.name} seoTitle={`Nhạc bản quyền cho video | ${SITE.name}`}>
   <script is:inline slot="head" type="application/ld+json" set:html={ldJson(ld)} />
   <link slot="head" rel="preload" as="image" href={poster.src} fetchpriority="high" />
   <section class="hero tone-cream" data-anim>

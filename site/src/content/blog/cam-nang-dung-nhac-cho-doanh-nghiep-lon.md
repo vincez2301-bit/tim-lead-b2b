@@ -91,4 +91,4 @@ Giấy phép đầy đủ chỉ là mức tối thiểu doanh nghiệp của b�
 
 Cẩm nang viết cho lãnh đạo marketing, giám đốc sáng tạo và trưởng bộ phận sản xuất. Nếu bạn làm pháp chế, tuân thủ hoặc mua hàng và đang chuẩn bị đề xuất nội bộ, khung đánh giá nhà cung cấp cho bạn công cụ cần thiết để chọn đúng.
 
-Nếu doanh nghiệp của bạn đang so sánh các nhà cung cấp nhạc, năm nhóm tiêu chí trên là điểm khởi đầu tốt để rà lại giấy phép đang dùng. Muốn biết gói Enterprise của Epidemic Sound đáp ứng các tiêu chí này thế nào với kênh và thị trường của doanh nghiệp, bạn có thể [nhận tư vấn](/lien-he/).
+Nếu doanh nghiệp của bạn đang so sánh các nhà cung cấp nhạc, năm nhóm tiêu chí trên là điểm khởi đầu tốt để rà lại giấy phép đang dùng. Muốn biết [gói Enterprise của Epidemic Sound](/doanh-nghiep/) đáp ứng các tiêu chí này thế nào với kênh và thị trường của doanh nghiệp, bạn có thể [nhận tư vấn](/lien-he/).

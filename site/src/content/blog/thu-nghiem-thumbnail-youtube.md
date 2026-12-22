@@ -107,4 +107,4 @@ Kho nhạc của Epidemic Sound có chất lượng tốt, giá hợp lý và d�
 
 Nếu bạn đang phát triển kênh [YouTube](https://www.epidemicsound.com/youtube/), bạn có thể xem thêm [hiệu ứng âm thanh cho video YouTube](https://www.epidemicsound.com/sound-effects/playlists/youtube/) và [nhạc cho YouTube](https://www.epidemicsound.com/youtube/music-for-youtube/).
 
-Thumbnail kéo người xem vào, còn nội dung và âm thanh giữ họ ở lại. Nếu bạn ra video đều đặn, xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound hợp với kênh của mình.
+Thumbnail kéo người xem vào, còn nội dung và âm thanh giữ họ ở lại. Nếu bạn ra video đều đặn, xem [bảng giá](/bang-gia/) để chọn gói [Epidemic Sound cho nhà sáng tạo](/nha-sang-tao/) hợp với kênh của mình.

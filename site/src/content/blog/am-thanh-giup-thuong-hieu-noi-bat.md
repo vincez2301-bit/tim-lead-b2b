@@ -10,7 +10,7 @@ cover: "https://storage.ghost.io/c/1a/77/1a77bfe6-760f-4f36-af9a-11e9f3f20fd4/co
 
 Trên các nền tảng ngày nay, thương hiệu chỉ có vài giây để giữ chân khách hàng. Từng hình ảnh, từng tiêu đề, từng *chuyển động* trên màn hình đều tranh nhau sự chú ý. Thương hiệu dồn nhiều công sức vào hình ảnh để người xem dừng lướt, nhưng lại bỏ qua một trong những công cụ thu hút mạnh nhất: âm thanh.
 
-Nhạc nền, [logo âm thanh](/blog/sonic-branding-la-gi/#what-is-a-sound-logo) (sound logo), nhạc chủ đề, [giai điệu chủ đạo](https://www.epidemicsound.com/blog/what-is-a-leitmotif/) (leitmotif), nhạc phát trong cửa hàng. Âm thanh không chỉ là thứ thêm vào cho có. Dùng đúng cách, âm thanh là tài sản chiến lược, giúp định hình cách khách hàng nhìn nhận thương hiệu, tạo niềm tin và tác động tới hành vi.
+Nhạc nền, [logo âm thanh](/blog/sonic-branding-la-gi/#what-is-a-sound-logo) (sound logo), nhạc chủ đề, [giai điệu chủ đạo](https://www.epidemicsound.com/blog/what-is-a-leitmotif/) (leitmotif), [nhạc phát trong cửa hàng](/nhac-cho-cua-hang/). Âm thanh không chỉ là thứ thêm vào cho có. Dùng đúng cách, âm thanh là tài sản chiến lược, giúp định hình cách khách hàng nhìn nhận thương hiệu, tạo niềm tin và tác động tới hành vi.
 
 ## Khoa học và cảm xúc làm nên câu chuyện *thật*
 

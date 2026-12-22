@@ -12,6 +12,8 @@ import { SITE } from "../data/site";
 
 interface Props {
   title: string;
+  /** Thẻ <title> đầy đủ cho máy tìm kiếm; bỏ trống thì dùng "title | tên website". */
+  seoTitle?: string;
   description?: string;
   /** Ẩn khỏi máy tìm kiếm (trang lỗi). */
   noindex?: boolean;
@@ -20,8 +22,8 @@ interface Props {
   /** "article" cho bài blog. */
   ogType?: "website" | "article";
 }
-const { title, description = SITE.description, noindex = false, image, ogType = "website" } = Astro.props;
-const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
+const { title, seoTitle, description = SITE.description, noindex = false, image, ogType = "website" } = Astro.props;
+const fullTitle = seoTitle ?? (title === SITE.name ? title : `${title} | ${SITE.name}`);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = image ? new URL(image) : new URL("/og.png", Astro.site);
 ---

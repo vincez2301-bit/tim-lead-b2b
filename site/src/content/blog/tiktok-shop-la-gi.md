@@ -1,5 +1,6 @@
 ---
 title: "TikTok Shop là gì? Cách mở gian hàng và kiếm tiền cho nhà sáng tạo"
+seoTitle: "TikTok Shop là gì? Cách mở gian hàng và kiếm tiền"
 description: "TikTok Shop là gì, có ở những nước nào, cần bao nhiêu người theo dõi, cách đăng ký bán hàng và cách nhà sáng tạo kiếm tiền trên TikTok Shop."
 date: 2023-09-14
 updated: 2026-03-30
@@ -116,4 +117,4 @@ Video dài hơn một phút thì sao? Bạn có thể thêm nhạc Epidemic Soun
 
 Giấy phép đi kèm kho hơn 55.000 bài nhạc, gần như đủ các thể loại, cùng công cụ tìm kiếm nâng cao dùng không giới hạn.
 
-Dù bạn là nhà quảng cáo cần [nhạc cho chiến dịch TikTok](https://www.epidemicsound.com/tiktok/music-for-tiktok/) hay nhà sáng tạo đang làm quen với [TikTok](https://www.epidemicsound.com/tiktok/), bạn có thể dùng nhạc Epidemic Sound cho video của mình. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp.
+Dù bạn là nhà quảng cáo cần [nhạc cho chiến dịch TikTok](https://www.epidemicsound.com/tiktok/music-for-tiktok/) hay [nhà sáng tạo](/nha-sang-tao/) đang làm quen với [TikTok](https://www.epidemicsound.com/tiktok/), bạn có thể dùng nhạc Epidemic Sound cho video của mình. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp.

@@ -1,5 +1,6 @@
 ---
 title: "Thương hiệu dùng nhạc trên mạng xã hội: cần biết gì để không vi phạm bản quyền?"
+seoTitle: "Thương hiệu dùng nhạc trên mạng xã hội: cần biết gì?"
 description: "Điều khoản nhạc của TikTok, Instagram, Facebook, YouTube, LinkedIn và X cho doanh nghiệp, rủi ro khi dùng sai giấy phép và cách dùng nhạc an toàn."
 date: 2025-09-02
 updated: 2026-11-24
@@ -236,4 +237,4 @@ Từ Levi’s, Warner Bros. Discovery, The Telegraph đến Miami Dolphins đề
 
 Nếu cần mở rộng nội dung ở quy mô doanh nghiệp lớn, bạn có thể đọc [Playbook for Enterprise Soundtracking](/blog/cam-nang-dung-nhac-cho-doanh-nghiep-lon/) của Epidemic Sound. Tài liệu có các mẹo áp dụng được ngay, khung chấm điểm nhà cung cấp và ví dụ thực tế, giúp cả nhóm tự tin ra quyết định.
 
-Doanh nghiệp vừa và nhỏ có thể không cần gói Enterprise riêng, bạn có thể dùng gói Business. Xem [bảng giá](/bang-gia/) để so sánh các gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần giấy phép cho cả đội ngũ, KOL/KOC và chiến dịch trên nhiều nền tảng.
+Doanh nghiệp vừa và nhỏ có thể không cần gói Enterprise riêng, bạn có thể dùng gói Business. Xem [bảng giá](/bang-gia/) để so sánh các gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần [giấy phép cho cả đội ngũ, KOL/KOC](/doanh-nghiep/) và chiến dịch trên nhiều nền tảng.

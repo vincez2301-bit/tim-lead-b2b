@@ -1,5 +1,6 @@
 ---
 title: "Quảng cáo YouTube: chi phí, các loại quảng cáo và cách chạy trên Google Ads"
+seoTitle: "Quảng cáo YouTube: chi phí, các loại và cách chạy"
 description: "Quảng cáo YouTube hoạt động thế nào, tốn bao nhiêu, có những loại nào và cách tạo chiến dịch đầu tiên trong Google Ads theo từng bước."
 date: 2023-12-09
 updated: 2026-10-30
@@ -163,4 +164,4 @@ Nhắm đối tượng xong, bạn xem lại chiến dịch lần cuối rồi �
 
 Trên đây là cách chạy quảng cáo YouTube. Đây là sân chơi cạnh tranh và thay đổi nhanh, nhưng nếu bạn muốn đưa doanh nghiệp tới đúng người, Google Ads có thể giúp bạn.
 
-Quảng cáo YouTube là video nên thường cần nhạc nền, và nhạc đó cần có giấy phép rõ ràng để tránh rủi ro bị khiếu nại bản quyền (claim). Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, được cấp phép trực tiếp. Muốn biết gói nào hợp với các chiến dịch quảng cáo YouTube của doanh nghiệp, bạn có thể [nhận tư vấn](/lien-he/).
+Quảng cáo YouTube là video nên thường cần nhạc nền, và nhạc đó cần có giấy phép rõ ràng để tránh rủi ro bị khiếu nại bản quyền (claim). Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, được cấp phép trực tiếp. Muốn biết gói nào hợp với các [chiến dịch quảng cáo YouTube của doanh nghiệp](/doanh-nghiep/), bạn có thể [nhận tư vấn](/lien-he/).

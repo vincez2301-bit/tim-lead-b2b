@@ -1,5 +1,6 @@
 ---
 title: "Stems trong sản xuất âm nhạc là gì? Cách dùng stems khi dựng video"
+seoTitle: "Stems là gì? Cách dùng stems khi dựng video"
 description: "Stems là gì, khác multitrack ra sao, cách dùng stems để chỉnh nhạc khớp với video và tìm nhạc có stems ở đâu."
 date: 2023-03-21
 updated: 2026-03-30
@@ -68,4 +69,4 @@ Bạn thường tải stems về máy dưới dạng thư mục nén (zip). Có 
 
 Khi đã có stems trên máy, bạn có thể bắt đầu sáng tạo! Nếu dựng video, bạn đặt bốn stems lên bốn lớp âm thanh (audio track) trên timeline, mỗi lớp một stem, và sẽ nghe được bản master. Bạn nên thử cách này nếu thấy rối.
 
-Nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép. Kho nhạc có hơn 55.000 bài, và bạn có thể tải stems để chỉnh nhạc khớp với video. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp.
+Nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép. Kho nhạc có hơn 55.000 bài, và bạn có thể tải stems để chỉnh nhạc khớp với video. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp cho [nhà sáng tạo](/nha-sang-tao/) hoặc [doanh nghiệp](/doanh-nghiep/).

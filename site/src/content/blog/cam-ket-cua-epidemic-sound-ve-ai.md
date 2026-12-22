@@ -1,5 +1,6 @@
 ---
 title: "Cam kết của Epidemic Sound với nghệ sĩ và nhà sáng tạo trong thời AI"
+seoTitle: "Cam kết của Epidemic Sound với nghệ sĩ trong thời AI"
 description: "Ba cam kết của Epidemic Sound với nghệ sĩ và nhà sáng tạo nội dung trong thời AI, cùng các mốc chính trong cách công ty dùng công nghệ và trả công cho nghệ sĩ."
 date: 2025-09-16
 updated: 2026-10-14
@@ -56,4 +57,4 @@ Dù tin chắc AI có thể giúp con người sáng tạo tốt hơn, Epidemic 
 
 ## Chọn nhạc cho doanh nghiệp
 
-Với doanh nghiệp, cách một nhà cung cấp nhạc dùng AI và trả công cho nghệ sĩ cũng là điều nên cân nhắc khi chọn đối tác âm nhạc. Nếu muốn biết gói nhạc của Epidemic Sound phù hợp với nội dung của doanh nghiệp thế nào, bạn có thể [nhận tư vấn](/lien-he/).
+Với doanh nghiệp, cách một nhà cung cấp nhạc dùng AI và trả công cho nghệ sĩ cũng là điều nên cân nhắc khi chọn đối tác âm nhạc. Nếu muốn biết [gói nhạc cho doanh nghiệp](/doanh-nghiep/) của Epidemic Sound phù hợp với nội dung của bạn thế nào, bạn có thể [nhận tư vấn](/lien-he/).

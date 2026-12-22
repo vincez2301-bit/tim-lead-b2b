@@ -48,4 +48,4 @@ Kho nhạc của Epidemic Sound có chất lượng tốt, giá hợp lý và d�
 
 Nếu bạn làm YouTube, dù đã dựng thạo hay mới bắt đầu, bạn có thể xem trang [Epidemic Sound cho YouTube](https://www.epidemicsound.com/youtube/) và [nhạc cho YouTube](https://www.epidemicsound.com/music-for-youtube/).
 
-Thêm nhạc ngay từ khâu dựng giúp bạn chủ động chọn bài và chỉnh âm lượng. Nếu bạn đăng video đều đặn, xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound hợp với kênh của mình.
+Thêm nhạc ngay từ khâu dựng giúp bạn chủ động chọn bài và chỉnh âm lượng. Nếu bạn đăng video đều đặn, xem [bảng giá](/bang-gia/) để chọn gói [Epidemic Sound cho nhà sáng tạo](/nha-sang-tao/) hợp với kênh của mình.

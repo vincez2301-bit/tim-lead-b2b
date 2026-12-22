@@ -87,4 +87,4 @@ Video dài hơn một phút? Nếu đang dùng gói Epidemic Sound, bạn chỉ 
 
 Bạn cũng được dùng không giới hạn công cụ tìm kiếm nâng cao để tìm đúng bài nhạc mình cần.
 
-Dù bạn là nhà quảng cáo cần [nhạc cho chiến dịch TikTok](https://www.epidemicsound.com/tiktok/music-for-tiktok/) hay nhà sáng tạo mới làm quen với nền tảng, bạn có thể xem thêm trang [Epidemic Sound cho TikTok](https://www.epidemicsound.com/tiktok/). Nếu đăng video TikTok thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói phù hợp, hoặc [nhận tư vấn](/lien-he/) nếu thương hiệu của bạn cần dùng nhạc trên nhiều kênh.
+Dù bạn là nhà quảng cáo cần [nhạc cho chiến dịch TikTok](https://www.epidemicsound.com/tiktok/music-for-tiktok/) hay nhà sáng tạo mới làm quen với nền tảng, bạn có thể xem thêm trang [Epidemic Sound cho TikTok](https://www.epidemicsound.com/tiktok/). Nếu đăng video TikTok thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói phù hợp, hoặc [nhận tư vấn](/lien-he/) nếu thương hiệu của bạn cần [dùng nhạc trên nhiều kênh](/doanh-nghiep/).

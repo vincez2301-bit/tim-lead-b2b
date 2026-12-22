@@ -138,4 +138,4 @@ Dùng credit hay dùng kho nhạc? Nhạc chỉnh bằng AI hay bài gốc? Dù 
 
 Nếu doanh nghiệp cần làm nội dung ở quy mô lớn, bạn có thể đọc thêm [cẩm nang chọn nhạc cho doanh nghiệp lớn](/blog/cam-nang-dung-nhac-cho-doanh-nghiep-lon/) của Epidemic Sound, gồm mẹo thực tế, khung chấm điểm nhà cung cấp và ví dụ cụ thể để cả đội ra quyết định.
 
-Nếu thương hiệu của bạn đang cân nhắc dùng nhạc AI, nên kiểm tra kỹ giấy phép và điều khoản trách nhiệm trước khi đưa vào chiến dịch. [Nhận tư vấn](/lien-he/) để chọn gói phù hợp với nhu cầu nội dung của doanh nghiệp.
+Nếu thương hiệu của bạn đang cân nhắc dùng nhạc AI, nên kiểm tra kỹ giấy phép và điều khoản trách nhiệm trước khi đưa vào chiến dịch. [Nhận tư vấn](/lien-he/) để chọn [gói nhạc cho doanh nghiệp](/doanh-nghiep/) phù hợp với nhu cầu nội dung của bạn.

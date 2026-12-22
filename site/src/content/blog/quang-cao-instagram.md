@@ -1,5 +1,6 @@
 ---
 title: "Cách chạy quảng cáo Instagram: định dạng, chi phí và các bước trong Ads Manager"
+seoTitle: "Cách chạy quảng cáo Instagram: định dạng và chi phí"
 description: "Quảng cáo Instagram có đáng tiền không, có những định dạng nào, tốn bao nhiêu và cách tạo quảng cáo trong Meta Ads Manager theo từng bước."
 date: 2025-01-01
 updated: 2026-03-30
@@ -179,4 +180,4 @@ Sau đó, mở bài viết muốn quảng bá và bấm nút "Promote" bên dư�
 
 Trên đây là cách chạy quảng cáo Instagram. Đây là sân chơi cạnh tranh và thay đổi nhanh, nhưng nếu bạn muốn đưa doanh nghiệp tới đúng người, Meta Ads Manager có thể giúp bạn.
 
-Quảng cáo Reels cần có âm thanh, và nhạc dùng trong quảng cáo cũng cần có giấy phép rõ ràng. Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, được cấp phép trực tiếp. Muốn biết gói nào hợp với các chiến dịch quảng cáo của doanh nghiệp trên Instagram, bạn có thể [nhận tư vấn](/lien-he/).
+Quảng cáo Reels cần có âm thanh, và nhạc dùng trong quảng cáo cũng cần có giấy phép rõ ràng. Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, được cấp phép trực tiếp. Muốn biết gói nào hợp với các [chiến dịch quảng cáo của doanh nghiệp](/doanh-nghiep/) trên Instagram, bạn có thể [nhận tư vấn](/lien-he/).

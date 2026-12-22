@@ -107,4 +107,4 @@ Cách tìm nhạc Epidemic Sound bằng Perplexity:
 
 Tóm lại, ChatGPT, Google Gemini và Perplexity đều có điểm mạnh khi tìm nhạc, nhưng chúng không được làm *riêng* cho việc đó. Nếu muốn toàn quyền kiểm soát việc tìm nhạc, bạn có thể dùng Epidemic Sound. Công cụ tìm kiếm của Epidemic Sound giúp bạn tìm nhạc hợp với dự án, rồi chỉnh sửa, phối lại và điều chỉnh nhạc nền theo ý mình.
 
-Dù tìm nhạc bằng ChatGPT, Gemini hay ngay trên Epidemic Sound, bạn vẫn cần giấy phép phù hợp trước khi đưa nhạc vào video. Xem [bảng giá](/bang-gia/) để chọn gói Epidemic Sound hợp với nhu cầu của bạn.
+Dù tìm nhạc bằng ChatGPT, Gemini hay ngay trên Epidemic Sound, bạn vẫn cần giấy phép phù hợp trước khi đưa nhạc vào video. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp cho [nhà sáng tạo](/nha-sang-tao/) hoặc [doanh nghiệp](/doanh-nghiep/).

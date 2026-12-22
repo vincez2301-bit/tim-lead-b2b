@@ -68,4 +68,4 @@ Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://ww
 
 Nếu bạn dùng nhạc Epidemic Sound mà *vẫn* bị gửi yêu cầu gỡ bỏ sai, Epidemic Sound có đội ngũ quản lý quyền kỹ thuật số riêng để phản đối yêu cầu đó. Vì sở hữu độc quyền toàn bộ quyền với nhạc trong kho, Epidemic Sound có thể xử lý nhanh để yêu cầu gỡ sai sớm bị bác.
 
-Kho nhạc có gần như đủ thể loại bạn cần, kèm công cụ tìm kiếm nâng cao dùng không giới hạn. Nếu bạn làm nội dung thường xuyên và muốn bớt lo chuyện bị gỡ video vì bản quyền, giấy phép trực tiếp giúp bạn không phải tự kiểm tra quyền của từng bài nhạc. Xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần giấy phép cho doanh nghiệp.
+Kho nhạc có gần như đủ thể loại bạn cần, kèm công cụ tìm kiếm nâng cao dùng không giới hạn. Nếu bạn làm nội dung thường xuyên và muốn bớt lo chuyện bị gỡ video vì bản quyền, giấy phép trực tiếp giúp bạn không phải tự kiểm tra quyền của từng bài nhạc. Xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu bạn cần [giấy phép cho doanh nghiệp](/doanh-nghiep/).

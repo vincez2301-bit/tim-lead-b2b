@@ -66,4 +66,4 @@ Bạn vẫn theo dõi và kiểm soát được toàn bộ. Bạn xem được b
 
 ## Bắt đầu với Influencer Workflows
 
-Influencer Workflows hiện có cho khách hàng dùng gói Enterprise của Epidemic Sound. Nếu đã dùng gói Enterprise, bạn có thể nhờ người phụ trách tài khoản hướng dẫn bắt đầu. Nếu chưa dùng Epidemic Sound và đang hợp tác với nhiều KOL/KOC, bạn có thể [nhận tư vấn](/lien-he/) về cách cấp phép nhạc cho cả chương trình.
+Influencer Workflows hiện có cho khách hàng dùng [gói Enterprise của Epidemic Sound](/doanh-nghiep/). Nếu đã dùng gói Enterprise, bạn có thể nhờ người phụ trách tài khoản hướng dẫn bắt đầu. Nếu chưa dùng Epidemic Sound và đang hợp tác với nhiều KOL/KOC, bạn có thể [nhận tư vấn](/lien-he/) về cách cấp phép nhạc cho cả chương trình.

@@ -56,4 +56,4 @@ Phần lớn người hâm mộ gắn bó với một câu lạc bộ cả đờ
 
 Premier League, Miami Dolphins, câu lạc bộ bóng đá Aston Villa và nhiều đơn vị khác đã chọn Epidemic Sound cho bản sắc âm thanh, chiến dịch và nội dung của mình.
 
-Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu thương hiệu, đội thể thao hay giải đấu của bạn cần nhạc cho nội dung trên nhiều kênh và thị trường, bạn có thể [nhận tư vấn](/lien-he/).
+Doanh nghiệp vừa và nhỏ có thể xem gói Business trong [bảng giá](/bang-gia/). Nếu thương hiệu, đội thể thao hay giải đấu của bạn cần [nhạc cho nội dung trên nhiều kênh và thị trường](/doanh-nghiep/), bạn có thể [nhận tư vấn](/lien-he/).

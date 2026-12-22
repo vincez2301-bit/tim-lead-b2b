@@ -177,4 +177,4 @@ Nếu cần nhạc cho video quảng cáo, nhạc của Epidemic Sound có sẵn
 
 Video dài hơn một phút thì sao? Bạn ghép nhạc bằng ứng dụng bên ngoài như [CapCut](/blog/capcut-la-gi/) trước khi đăng, TikTok sẽ không tắt tiếng.
 
-Bạn cần nhạc cho quảng cáo TikTok của thương hiệu? Xem [bảng giá](/bang-gia/) để so sánh các gói, hoặc [nhận tư vấn](/lien-he/) để chọn gói hợp với kế hoạch quảng cáo của bạn.
+Bạn cần [nhạc cho quảng cáo TikTok của thương hiệu](/doanh-nghiep/)? Xem [bảng giá](/bang-gia/) để so sánh các gói, hoặc [nhận tư vấn](/lien-he/) để chọn gói hợp với kế hoạch quảng cáo của bạn.

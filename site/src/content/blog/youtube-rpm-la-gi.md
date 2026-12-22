@@ -131,4 +131,4 @@ Những việc này giúp thuật toán YouTube đánh giá tốt kênh của b�
 
 RPM là một phần quan trọng của việc kiếm tiền trên YouTube, nhưng không đảm bảo thành công, cũng không phải điều duy nhất bạn cần quan tâm. Làm nội dung bạn thật sự muốn xem, tìm đúng khán giả và chủ đề, rồi theo dõi RPM từ đó.
 
-Dù kênh của bạn có RPM cao hay thấp, nhiều khả năng video vẫn cần nhạc. Kho 55.000 bài nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép. Xem [bảng giá](/bang-gia/) để chọn gói phù hợp với kênh của bạn.
+Dù kênh của bạn có RPM cao hay thấp, nhiều khả năng video vẫn cần nhạc. Kho 55.000 bài nhạc của Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/), vì có giấy phép trực tiếp, nên bạn không phải tự lo chuyện cấp phép. Xem [bảng giá](/bang-gia/) để chọn gói [Epidemic Sound cho nhà sáng tạo](/nha-sang-tao/) phù hợp với kênh của bạn.

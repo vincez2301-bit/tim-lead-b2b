@@ -78,4 +78,4 @@ Bạn nên cân bằng giữa trend đang hot và những yếu tố ít phụ t
 
 Âm thanh không phải thứ tính sau. Âm thanh là thành phần chính giúp nội dung từ tốt trở thành khó quên. Dù bạn dựng không khí bằng một giai điệu rùng rợn hay dùng một hiệu ứng âm thanh nhỏ để báo hiệu tình tiết bất ngờ, nhạc phù hợp sẽ làm nên nội dung hay.
 
-Nếu thương hiệu của bạn làm nội dung trên nhiều kênh, từ video ngắn tới phim dài, kho nhạc có giấy phép rõ ràng giúp cả đội chọn nhạc nhanh hơn. Doanh nghiệp vừa và nhỏ có thể bắt đầu với gói Business. [Nhận tư vấn](/lien-he/) để chọn gói phù hợp với kế hoạch nội dung của bạn.
+Nếu thương hiệu của bạn làm nội dung trên nhiều kênh, từ video ngắn tới phim dài, [kho nhạc có giấy phép rõ ràng](/doanh-nghiep/) giúp cả đội chọn nhạc nhanh hơn. Doanh nghiệp vừa và nhỏ có thể bắt đầu với gói Business. [Nhận tư vấn](/lien-he/) để chọn gói phù hợp với kế hoạch nội dung của bạn.

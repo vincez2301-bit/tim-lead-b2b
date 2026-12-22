@@ -56,4 +56,4 @@ Với gói đăng ký Epidemic Sound, bạn không phải lo chuyện cấp phé
 
 Giấy phép đi kèm kho hơn 55.000 bài nhạc thuộc gần như đủ các thể loại. Bạn cũng được dùng không giới hạn [công cụ tìm nhạc](https://www.epidemicsound.com/tools/discover/) nâng cao và [tính năng tuỳ chỉnh nhạc](https://www.epidemicsound.com/tools/customize/).
 
-Muốn dùng nhạc Epidemic Sound cho video TikTok dài hơn một phút? Xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu thương hiệu của bạn cần giấy phép nhạc cho nhiều kênh và cả đội ngũ.
+Muốn dùng nhạc Epidemic Sound cho video TikTok dài hơn một phút? Xem [bảng giá](/bang-gia/) để chọn gói, hoặc [nhận tư vấn](/lien-he/) nếu thương hiệu của bạn cần [giấy phép nhạc cho nhiều kênh](/doanh-nghiep/) và cả đội ngũ.

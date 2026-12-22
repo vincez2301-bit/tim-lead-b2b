@@ -85,4 +85,4 @@ Nghệ sĩ cũng được trả công sòng phẳng. Tính đến quý 1/2026, E
 
 ## Bắt đầu với Epidemic Sound
 
-Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, cùng các công cụ giúp tìm, cắt và ghép nhạc vào video nhanh hơn. Giấy phép dùng được trên toàn cầu, không có khoản phí bất ngờ. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp.
+Epidemic Sound có hơn 55.000 bài nhạc do nghệ sĩ sáng tác, cùng các công cụ giúp tìm, cắt và ghép nhạc vào video nhanh hơn. Giấy phép dùng được trên toàn cầu, không có khoản phí bất ngờ. Xem [bảng giá](/bang-gia/) hoặc [nhận tư vấn](/lien-he/) để chọn gói phù hợp cho [nhà sáng tạo](/nha-sang-tao/) hoặc [doanh nghiệp](/doanh-nghiep/).

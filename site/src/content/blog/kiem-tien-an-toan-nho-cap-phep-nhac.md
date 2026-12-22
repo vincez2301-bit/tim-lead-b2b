@@ -60,4 +60,4 @@ Nếu ai đó dùng nhạc Epidemic Sound mà không có giấy phép, Epidemic 
 
 Trước khi kích hoạt claim, Epidemic Sound rà soát kỹ để xác minh người dùng bị cho là không có giấy phép *thực sự* có giấy phép hay không. Nếu có, Epidemic Sound đương nhiên không kích hoạt claim.
 
-Nhiều nhà sáng tạo chọn Epidemic Sound vì được dùng kho nhạc chất lượng cao mà không phải lo bản quyền. Nếu bạn cần nhạc cho kênh của mình, xem [bảng giá](/bang-gia/) để chọn gói. Nếu doanh nghiệp của bạn cần giấy phép riêng hoặc còn câu hỏi, bạn có thể [nhận tư vấn](/lien-he/).
+Nhiều [nhà sáng tạo chọn Epidemic Sound](/nha-sang-tao/) vì được dùng kho nhạc chất lượng cao mà không phải lo bản quyền. Nếu bạn cần nhạc cho kênh của mình, xem [bảng giá](/bang-gia/) để chọn gói. Nếu doanh nghiệp của bạn cần giấy phép riêng hoặc còn câu hỏi, bạn có thể [nhận tư vấn](/lien-he/).

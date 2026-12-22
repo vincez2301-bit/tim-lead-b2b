@@ -1,5 +1,6 @@
 ---
 title: "Dùng nhạc có bản quyền trên Instagram: quy định cho Reels, Stories và Live"
+seoTitle: "Dùng nhạc có bản quyền trên Instagram: Reels, Stories, Live"
 description: "Instagram cho dùng nhạc có bản quyền đến đâu, ghi nguồn hay chỉ dùng 30 giây có an toàn không, và cần làm gì khi video bị chặn."
 date: 2022-10-11
 updated: 2026-03-30
@@ -144,4 +145,4 @@ Nếu muốn dùng một bài cụ thể trong video, bạn luôn có thể xin 
 
 Gói đăng ký Epidemic Sound không chỉ là [nhạc royalty-free](https://www.epidemicsound.com/music/): bạn được cấp phép trực tiếp, không phải tự lo thủ tục cho từng bài. Kho nhạc có 55.000 bài, gần như đủ thể loại, kèm công cụ tìm kiếm nâng cao.
 
-Nếu bạn làm Reels, Stories hay video Instagram thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói. Nếu dùng nhạc cho thương hiệu, bạn có thể [nhận tư vấn](/lien-he/).
+Nếu bạn làm Reels, Stories hay video Instagram thường xuyên, xem [bảng giá](/bang-gia/) để chọn gói. Nếu dùng [nhạc cho thương hiệu](/doanh-nghiep/), bạn có thể [nhận tư vấn](/lien-he/).

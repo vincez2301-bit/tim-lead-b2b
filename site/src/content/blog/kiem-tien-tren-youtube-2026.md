@@ -1,5 +1,6 @@
 ---
 title: "Kiếm tiền trên YouTube 2026: điều kiện, cách đăng ký và thay đổi từ 2027"
+seoTitle: "Kiếm tiền trên YouTube 2026: điều kiện và cách đăng ký"
 description: "Điều kiện bật kiếm tiền YouTube năm 2026, cách đăng ký, thời gian xét duyệt và những thay đổi của Chương trình Đối tác YouTube từ ngày 1/2/2027."
 date: 2026-11-16
 updated: 2026-11-23

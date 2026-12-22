@@ -98,4 +98,4 @@ Nhạc của Epidemic Sound không thuộc tổ chức quản lý tập thể qu
 
 Dù pháp lý phức tạp, thương hiệu không nên ngừng thử nền tảng và định dạng mới để làm marketing. Điều thương hiệu cần là một giấy phép loại bỏ được rủi ro, để tập trung vào việc sáng tạo.
 
-Nếu doanh nghiệp của bạn đăng nội dung trên nhiều nền tảng hoặc làm việc với KOL/KOC, nên rà lại giấy phép nhạc đang dùng. [Nhận tư vấn](/lien-he/) để tìm hiểu gói Business Plus hoặc Enterprise của Epidemic Sound cho nhu cầu nội dung của doanh nghiệp.
+Nếu doanh nghiệp của bạn đăng nội dung trên nhiều nền tảng hoặc làm việc với KOL/KOC, nên rà lại giấy phép nhạc đang dùng. [Nhận tư vấn](/lien-he/) để tìm hiểu [gói Business Plus hoặc Enterprise của Epidemic Sound](/doanh-nghiep/) cho nhu cầu nội dung của doanh nghiệp.
